@@ -1,4 +1,4 @@
-import type { Question, GameConfig } from '../types';
+import type { Question, GameConfig, Category } from '../types';
 import animalsData from '../data/animals.json';
 import pokemonData from '../data/pokemon.json';
 import prehistoricData from '../data/prehistoric.json';
@@ -10,6 +10,7 @@ import harrypotterData from '../data/harrypotter.json';
 import minecraftData from '../data/minecraft.json';
 import dragonballzData from '../data/dragonballz.json';
 import bibleData from '../data/bible.json';
+import greekmythologyData from '../data/greekmythology.json';
 
 /**
  * Shuffles an array using Fisher-Yates algorithm
@@ -52,7 +53,7 @@ function getDifficultyDistributionByAge(age: number): [number, number, number] {
 /**
  * Get questions for a specific category
  */
-function getQuestionsByCategory(category: 'animals' | 'pokemon' | 'prehistoric' | 'comics' | 'disney' | 'mario' | 'starwars' | 'harrypotter' | 'minecraft' | 'dragonballz' | 'bible'): Question[] {
+function getQuestionsByCategory(category: Category): Question[] {
   switch (category) {
     case 'animals':
       return animalsData as Question[];
@@ -76,6 +77,8 @@ function getQuestionsByCategory(category: 'animals' | 'pokemon' | 'prehistoric' 
       return dragonballzData as Question[];
     case 'bible':
       return bibleData as Question[];
+    case 'greekmythology':
+      return greekmythologyData as Question[];
     default:
       return animalsData as Question[];
   }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import type { GameConfig, Player } from '../types';
+import type { Category, GameConfig, Player } from '../types';
 import './SetupScreen.css';
 
 interface SetupScreenProps {
@@ -14,12 +14,12 @@ export const SetupScreen: React.FC<SetupScreenProps> = ({
   onBack,
 }) => {
   const [questionsPerPlayer, setQuestionsPerPlayer] = useState<10 | 20 | 30 | 50>(10);
-  const [categories, setCategories] = useState<('animals' | 'pokemon' | 'prehistoric' | 'comics' | 'disney' | 'mario' | 'starwars' | 'harrypotter' | 'minecraft' | 'dragonballz' | 'bible')[]>(['animals']);
+  const [categories, setCategories] = useState<Category[]>(['animals']);
   const [scaleByAge, setScaleByAge] = useState<boolean>(false);
 
   const questionOptions: Array<10 | 20 | 30 | 50> = [10, 20, 30, 50];
 
-  const toggleCategory = (category: 'animals' | 'pokemon' | 'prehistoric' | 'comics' | 'disney' | 'mario' | 'starwars' | 'harrypotter' | 'minecraft' | 'dragonballz' | 'bible') => {
+  const toggleCategory = (category: Category) => {
     if (categories.includes(category)) {
       // Don't allow deselecting if it's the only one selected
       if (categories.length > 1) {
@@ -144,6 +144,12 @@ export const SetupScreen: React.FC<SetupScreenProps> = ({
               onClick={() => toggleCategory('bible')}
             >
               📖 Bible
+            </button>
+            <button
+              className={`category-option ${categories.includes('greekmythology') ? 'selected' : ''}`}
+              onClick={() => toggleCategory('greekmythology')}
+            >
+              🔱 Greek Mythology
             </button>
           </div>
         </div>

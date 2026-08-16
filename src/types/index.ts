@@ -1,3 +1,17 @@
+export type Category =
+  | 'animals'
+  | 'pokemon'
+  | 'prehistoric'
+  | 'comics'
+  | 'disney'
+  | 'mario'
+  | 'starwars'
+  | 'harrypotter'
+  | 'minecraft'
+  | 'dragonballz'
+  | 'bible'
+  | 'greekmythology';
+
 export interface Question {
   id: string;
   category: string;
@@ -17,7 +31,7 @@ export interface Player {
 export interface GameConfig {
   players: Player[];
   questionsPerPlayer: 10 | 20 | 30 | 50;
-  categories: ('animals' | 'pokemon' | 'prehistoric' | 'comics' | 'disney' | 'mario' | 'starwars' | 'harrypotter' | 'minecraft' | 'dragonballz' | 'bible')[];
+  categories: Category[];
   scaleByAge: boolean;
 }
 
