@@ -783,51 +783,51 @@
     "id": "greekmythology_e_0061",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Percy's godly father in Percy Jackson?",
+    "question": "Zeus's brothers Poseidon and Hades rule which two places?",
     "options": [
-      "Zeus",
-      "Hades",
-      "Ares",
-      "Poseidon"
+      "The sky and the moon",
+      "The sea and the Underworld",
+      "The forest and the desert",
+      "The sun and the stars"
     ],
-    "answerIndex": 3
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0062",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What is Percy's last name?",
+    "question": "What is a trident?",
     "options": [
-      "Chase",
-      "Grace",
-      "Jackson",
-      "di Angelo"
+      "A two-edged sword",
+      "A three-pronged spear",
+      "A round shield",
+      "A throwing net"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0063",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Where do Greek demigods train in Percy Jackson?",
+    "question": "On which island was the Minotaur's maze?",
     "options": [
-      "Camp Jupiter",
-      "Hogwarts",
-      "Camp Half-Blood",
-      "Olympus High"
+      "Ithaca",
+      "Crete",
+      "Delos",
+      "Sicily"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0064",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What is Percy's magic sword named?",
+    "question": "Who was the king of Crete that kept the Minotaur?",
     "options": [
-      "Backbiter",
-      "Riptide",
-      "Mastrai",
-      "Anaklusmos Jr."
+      "Agamemnon",
+      "Minos",
+      "Priam",
+      "Odysseus"
     ],
     "answerIndex": 1
   },
@@ -835,12 +835,12 @@
     "id": "greekmythology_e_0065",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What does Percy's sword look like when it is not a sword?",
+    "question": "How many heads does Cerberus usually have?",
     "options": [
-      "A coin",
-      "A necklace",
-      "A ballpoint pen",
-      "A ring"
+      "One",
+      "Two",
+      "Three",
+      "Ten"
     ],
     "answerIndex": 2
   },
@@ -848,64 +848,64 @@
     "id": "greekmythology_e_0066",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Percy's satyr friend and protector?",
+    "question": "Medusa is one of a group of snake-haired monsters called what?",
     "options": [
-      "Chiron",
-      "Tyson",
-      "Grover",
-      "Luke"
+      "Furies",
+      "Gorgons",
+      "Harpies",
+      "Nymphs"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0067",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Annabeth's godly mother?",
+    "question": "What instrument is Apollo often shown playing?",
     "options": [
-      "Hera",
-      "Artemis",
-      "Aphrodite",
-      "Athena"
+      "A drum",
+      "A lyre",
+      "A trumpet",
+      "Panpipes"
     ],
-    "answerIndex": 3
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0068",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What color are the Camp Half-Blood shirts?",
+    "question": "What weapon does Artemis usually carry?",
     "options": [
-      "Blue",
-      "Orange",
-      "Purple",
-      "Black"
+      "A trident",
+      "A hammer",
+      "A bow and arrows",
+      "A lightning bolt"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0069",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "In Percy Jackson, what is a half-blood?",
+    "question": "Who is Eros the Greek god of?",
     "options": [
-      "A vampire",
-      "A ghost",
-      "A demigod",
-      "A Titan"
+      "War",
+      "Love",
+      "The sea",
+      "The harvest"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0070",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What is the first Percy Jackson book called?",
+    "question": "What is the Roman name for the Greek god Eros?",
     "options": [
-      "The Sea of Monsters",
-      "The Lightning Thief",
-      "The Last Olympian",
-      "The Titan's Curse"
+      "Mars",
+      "Cupid",
+      "Janus",
+      "Mercury"
     ],
     "answerIndex": 1
   },
@@ -913,25 +913,25 @@
     "id": "greekmythology_e_0071",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Percy's mortal mother?",
+    "question": "What was Odysseus's home island?",
     "options": [
-      "May Castellan",
-      "Sally Jackson",
-      "Esperanza Valdez",
-      "Beryl Grace"
+      "Crete",
+      "Troy",
+      "Ithaca",
+      "Olympus"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0072",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Camp Half-Blood's grape-juice-loving director, Mr. D?",
+    "question": "The Trojan War was fought after Paris took whom to Troy?",
     "options": [
-      "Ares",
-      "Dionysus",
-      "Hermes",
-      "Apollo"
+      "Penelope",
+      "Helen",
+      "Athena",
+      "Artemis"
     ],
     "answerIndex": 1
   },
@@ -939,7 +939,7 @@
     "id": "greekmythology_e_0073",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What kind of creature is Chiron?",
+    "question": "In Greek myth, Chiron is what kind of creature?",
     "options": [
       "Satyr",
       "Cyclops",
@@ -952,51 +952,51 @@
     "id": "greekmythology_e_0074",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Which Poseidon cabin number is Percy's?",
+    "question": "Which city did the Greeks enter using the wooden horse?",
     "options": [
-      "Cabin 1",
-      "Cabin 3",
-      "Cabin 6",
-      "Cabin 11"
+      "Athens",
+      "Sparta",
+      "Troy",
+      "Thebes"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0075",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Which cabin belongs to Athena?",
+    "question": "What were Jason's crew members called?",
     "options": [
-      "Cabin 1",
-      "Cabin 3",
-      "Cabin 6",
-      "Cabin 10"
+      "Olympians",
+      "Argonauts",
+      "Myrmidons",
+      "Furies"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0076",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Which cabin belongs to Zeus?",
+    "question": "The Golden Fleece came from what animal?",
     "options": [
-      "Cabin 1",
-      "Cabin 3",
-      "Cabin 5",
-      "Cabin 13"
+      "A lion",
+      "A ram",
+      "A bull",
+      "An eagle"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0077",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Where does Mount Olympus stand in Percy Jackson?",
+    "question": "Persephone is queen of which place?",
     "options": [
-      "The Statue of Liberty",
-      "The Empire State Building",
-      "Mount Rushmore",
-      "The Golden Gate Bridge"
+      "Mount Olympus",
+      "The Underworld",
+      "The sea",
+      "Athens"
     ],
     "answerIndex": 1
   },
@@ -1004,38 +1004,38 @@
     "id": "greekmythology_e_0078",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Percy's Cyclops half-brother?",
+    "question": "Which river do many souls cross to enter the Underworld?",
     "options": [
-      "Luke",
-      "Nico",
-      "Tyson",
-      "Charles"
+      "The Nile",
+      "The Styx",
+      "The Amazon",
+      "The Tiber"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0079",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is the loud daughter of Ares often called Clarisse?",
+    "question": "The ancient Olympic Games honored which god?",
     "options": [
-      "Clarisse La Rue",
-      "Silena Beauregard",
-      "Katie Gardner",
-      "Piper McLean"
+      "Hades",
+      "Ares",
+      "Zeus",
+      "Hermes"
     ],
-    "answerIndex": 0
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0080",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What kind of metal is Percy's sword made of?",
+    "question": "Where were the original Olympic Games held?",
     "options": [
-      "Imperial gold",
-      "Stygian iron",
-      "Celestial bronze",
-      "Mortal steel"
+      "Athens",
+      "Sparta",
+      "Olympia",
+      "Troy"
     ],
     "answerIndex": 2
   },
@@ -1043,12 +1043,12 @@
     "id": "greekmythology_e_0081",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "In Percy Jackson, what hides the mythical world from regular people?",
+    "question": "The Parthenon in Athens is a temple to which goddess?",
     "options": [
-      "The Fog",
-      "The Mist",
-      "The Veil",
-      "The Shade"
+      "Hera",
+      "Athena",
+      "Aphrodite",
+      "Artemis"
     ],
     "answerIndex": 1
   },
@@ -1056,12 +1056,12 @@
     "id": "greekmythology_e_0082",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What food color does Percy love?",
+    "question": "Who turned Arachne into a spider?",
     "options": [
-      "Red",
-      "Green",
-      "Blue",
-      "Gold"
+      "Hera",
+      "Artemis",
+      "Athena",
+      "Aphrodite"
     ],
     "answerIndex": 2
   },
@@ -1069,12 +1069,12 @@
     "id": "greekmythology_e_0083",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What monster attacks Percy near the start of The Lightning Thief?",
+    "question": "What is a harpy?",
     "options": [
-      "Hydra",
-      "Minotaur",
-      "Chimera",
-      "Nemean Lion"
+      "A three-headed dog",
+      "A creature that is part woman and part bird",
+      "A one-eyed giant",
+      "A winged horse"
     ],
     "answerIndex": 1
   },
@@ -1082,51 +1082,51 @@
     "id": "greekmythology_e_0084",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Percy's mean stepdad in the first book?",
+    "question": "Polyphemus, who fought Odysseus, was what kind of creature?",
     "options": [
-      "Gabe Ugliano",
-      "Luke Castellan",
-      "Ares",
-      "Octavian"
+      "A minotaur",
+      "A cyclops",
+      "A hydra",
+      "A centaur"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0085",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What flying friend often carries Percy?",
+    "question": "Who is Hades's wife?",
     "options": [
-      "Porkpie",
-      "Blackjack",
-      "Arion",
-      "Guido"
+      "Hera",
+      "Athena",
+      "Persephone",
+      "Hestia"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0086",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What huge dog becomes Percy's friend?",
+    "question": "What does Hestia keep burning on Olympus?",
     "options": [
-      "Mrs. O'Leary",
-      "Cerberus",
-      "Argos",
-      "Orthrus"
+      "A war beacon",
+      "The sacred hearth fire",
+      "The sun chariot",
+      "A forge"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0087",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is the son of Hades known for a skull ring?",
+    "question": "A sudden lightning storm was often taken as a sign of which god?",
     "options": [
-      "Thalia Grace",
-      "Bianca di Angelo",
-      "Nico di Angelo",
-      "Will Solace"
+      "Poseidon",
+      "Hades",
+      "Zeus",
+      "Apollo"
     ],
     "answerIndex": 2
   },
@@ -1134,12 +1134,12 @@
     "id": "greekmythology_e_0088",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What tree stands at the top of Half-Blood Hill?",
+    "question": "Earthquakes were often blamed on which god?",
     "options": [
-      "An oak tree",
-      "A pine tree",
-      "A willow tree",
-      "An olive tree"
+      "Ares",
+      "Poseidon",
+      "Hermes",
+      "Hephaestus"
     ],
     "answerIndex": 1
   },
@@ -1147,25 +1147,25 @@
     "id": "greekmythology_e_0089",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who was turned into that pine tree?",
+    "question": "Which plant is special to Dionysus?",
     "options": [
-      "Annabeth Chase",
-      "Zoë Nightshade",
-      "Thalia Grace",
-      "Silena Beauregard"
+      "Olive tree",
+      "Grapevine",
+      "Oak tree",
+      "Wheat"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0090",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What magical item later heals the pine tree?",
+    "question": "Zeus, Poseidon, and Hades are what to each other?",
     "options": [
-      "Medusa's head",
-      "The Golden Fleece",
-      "Pandora's jar",
-      "The Helm of Darkness"
+      "Cousins",
+      "Brothers",
+      "Father and sons",
+      "Teacher and students"
     ],
     "answerIndex": 1
   },
@@ -1173,51 +1173,51 @@
     "id": "greekmythology_e_0091",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What does water do for Percy?",
+    "question": "What does the name Olympians refer to?",
     "options": [
-      "Burns him",
-      "Makes him sleepy",
-      "Heals and strengthens him",
-      "Turns him invisible"
+      "Only sea gods",
+      "The gods of Mount Olympus",
+      "Only underworld gods",
+      "Mortal kings"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0092",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is Luke Castellan's godly father?",
+    "question": "Who hunted in the wild with a band of maiden followers?",
     "options": [
-      "Ares",
-      "Hermes",
-      "Apollo",
-      "Zeus"
+      "Hera",
+      "Aphrodite",
+      "Artemis",
+      "Hestia"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_e_0093",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What hat can make Annabeth invisible?",
+    "question": "Chiron was famous in myth as a teacher of what?",
     "options": [
-      "A Yankees cap",
-      "A wizard hat",
-      "A laurel wreath",
-      "A war helmet"
+      "Sea monsters",
+      "Heroes",
+      "Titans",
+      "Roman emperors"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0094",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What is Camp Jupiter in the Percy Jackson world?",
+    "question": "What did Echo fade into after Narcissus ignored her?",
     "options": [
-      "A Titan prison",
-      "The Roman demigod camp",
-      "A monster zoo",
-      "Hades's palace"
+      "A tree",
+      "A voice",
+      "A fountain",
+      "A star"
     ],
     "answerIndex": 1
   },
@@ -1264,12 +1264,12 @@
     "id": "greekmythology_e_0098",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What do demigods collect on a necklace at Camp Half-Blood?",
+    "question": "Who is the Greek god of dreams?",
     "options": [
-      "Coins",
-      "Beads",
-      "Shells",
-      "Leaves"
+      "Ares",
+      "Morpheus",
+      "Pan",
+      "Atlas"
     ],
     "answerIndex": 1
   },
@@ -1277,25 +1277,25 @@
     "id": "greekmythology_e_0099",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who teaches sword fighting and is really a centaur?",
+    "question": "What do many Greek temples have along the outside?",
     "options": [
-      "Mr. D",
-      "Argus",
-      "Chiron",
-      "Quintus"
+      "Moats",
+      "Tall columns",
+      "Stained glass",
+      "Drawbridges"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_e_0100",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "In Percy Jackson, ADHD and dyslexia are signs of what?",
+    "question": "A long, adventure-filled journey is often called an odyssey after which hero?",
     "options": [
-      "A curse",
-      "Being a demigod",
-      "Being a Titan",
-      "Being mortal"
+      "Achilles",
+      "Odysseus",
+      "Hercules",
+      "Theseus"
     ],
     "answerIndex": 1
   },
@@ -2226,12 +2226,12 @@
     "id": "greekmythology_m_0072",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is Percy's Latin teacher that is secretly Chiron?",
+    "question": "Penelope delayed her suitors by weaving and then doing what at night?",
     "options": [
-      "Mr. D",
-      "Mr. Brunner",
-      "Mr. Chase",
-      "Mr. Blofis"
+      "Burning the cloth",
+      "Unweaving her work",
+      "Selling the cloth",
+      "Turning it to gold"
     ],
     "answerIndex": 1
   },
@@ -2239,12 +2239,12 @@
     "id": "greekmythology_m_0073",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is Riptide's Greek name?",
+    "question": "What was the name of Odysseus's faithful dog?",
     "options": [
-      "Kastor",
-      "Anaklusmos",
-      "Backbiter",
-      "Mastrai"
+      "Cerberus",
+      "Argos",
+      "Orthrus",
+      "Laelaps"
     ],
     "answerIndex": 1
   },
@@ -2252,12 +2252,12 @@
     "id": "greekmythology_m_0074",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What object was stolen in The Lightning Thief?",
+    "question": "Which god of winds gave Odysseus a bag of winds?",
     "options": [
-      "The Helm of Darkness",
-      "The Master Bolt",
-      "The Trident",
-      "The Golden Fleece"
+      "Poseidon",
+      "Aeolus",
+      "Boreas",
+      "Zeus"
     ],
     "answerIndex": 1
   },
@@ -2265,12 +2265,12 @@
     "id": "greekmythology_m_0075",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "In The Lightning Thief, who originally stole Zeus's master bolt?",
+    "question": "Odysseus's men got in trouble by eating the cattle of which god?",
     "options": [
-      "Hades",
+      "Zeus",
       "Ares",
-      "Luke",
-      "Kronos"
+      "Helios",
+      "Hades"
     ],
     "answerIndex": 2
   },
@@ -2278,12 +2278,12 @@
     "id": "greekmythology_m_0076",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What Las Vegas place traps Percy, Annabeth, and Grover with time magic?",
+    "question": "What plant did Hermes give Odysseus so Circe's magic would not work?",
     "options": [
-      "The Big House",
-      "The Lotus Hotel and Casino",
-      "Mount Olympus",
-      "Aunty Em's Garden Gnome Emporium"
+      "Laurel",
+      "Moly",
+      "Olive",
+      "Lotus"
     ],
     "answerIndex": 1
   },
@@ -2291,12 +2291,12 @@
     "id": "greekmythology_m_0077",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Aunty Em is secretly who?",
+    "question": "Charybdis is dangerous because she is what?",
     "options": [
-      "Circe",
-      "Medusa",
-      "Echidna",
-      "A Fury"
+      "A giant crab",
+      "A deadly whirlpool",
+      "A singing bird",
+      "A wall of fire"
     ],
     "answerIndex": 1
   },
@@ -2304,12 +2304,12 @@
     "id": "greekmythology_m_0078",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Mrs. Dodds, Percy's math teacher, is secretly what?",
+    "question": "Who is the mother of Achilles?",
     "options": [
-      "A Hydra",
-      "A Fury",
-      "An empousa",
-      "A harpy"
+      "Hera",
+      "Thetis",
+      "Leto",
+      "Maia"
     ],
     "answerIndex": 1
   },
@@ -2317,12 +2317,12 @@
     "id": "greekmythology_m_0079",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Where is the entrance to the Underworld in The Lightning Thief?",
+    "question": "Achilles's soldiers were called what?",
     "options": [
-      "New York",
-      "Los Angeles",
-      "San Francisco",
-      "Denver"
+      "Argonauts",
+      "Myrmidons",
+      "Hoplites",
+      "Spartoi"
     ],
     "answerIndex": 1
   },
@@ -2330,25 +2330,25 @@
     "id": "greekmythology_m_0080",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What pearls help Percy, Annabeth, and Grover leave the Underworld?",
+    "question": "Who led the Greek army at Troy?",
     "options": [
-      "Nereid pearls",
-      "Hades's coins",
-      "Poseidon's pearls",
-      "Athena's marbles"
+      "Odysseus",
+      "Agamemnon",
+      "Menelaus",
+      "Ajax"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0081",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "In The Sea of Monsters, where is the Golden Fleece?",
+    "question": "Who was Helen's husband, the king of Sparta?",
     "options": [
-      "Mount Tam",
-      "Polyphemus's island",
-      "Alcatraz",
-      "The Sea of Monsters museum"
+      "Paris",
+      "Menelaus",
+      "Priam",
+      "Hector"
     ],
     "answerIndex": 1
   },
@@ -2356,12 +2356,12 @@
     "id": "greekmythology_m_0082",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What cruise ship is a Titan base in later Percy Jackson books?",
+    "question": "The wedding of Peleus and Thetis was ruined when which goddess was not invited?",
     "options": [
-      "The Argo II",
-      "The Princess Andromeda",
-      "The CSS Birmingham",
-      "The Queen Anne's Revenge"
+      "Athena",
+      "Eris",
+      "Hestia",
+      "Nike"
     ],
     "answerIndex": 1
   },
@@ -2369,12 +2369,12 @@
     "id": "greekmythology_m_0083",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who becomes the new Oracle after the old one is freed?",
+    "question": "Who warned the Trojans not to trust the wooden horse, saying 'beware of Greeks bearing gifts'?",
     "options": [
-      "Annabeth Chase",
-      "Rachel Elizabeth Dare",
-      "Clarisse La Rue",
-      "Piper McLean"
+      "Paris",
+      "Laocoon",
+      "Priam",
+      "Helen"
     ],
     "answerIndex": 1
   },
@@ -2382,38 +2382,38 @@
     "id": "greekmythology_m_0084",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is Annabeth's fatal flaw?",
+    "question": "Ariadne later married which god after helping Theseus?",
     "options": [
-      "Greed",
-      "Hubris (pride)",
-      "Fear",
-      "Wrath"
+      "Apollo",
+      "Ares",
+      "Dionysus",
+      "Hermes"
     ],
-    "answerIndex": 1
+    "answerIndex": 2
   },
   {
     "id": "greekmythology_m_0085",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is Percy's fatal flaw?",
+    "question": "Theseus's father was which king of Athens?",
     "options": [
-      "Ambition",
-      "Holding grudges",
-      "Excessive loyalty",
-      "Curiosity"
+      "Minos",
+      "Aegeus",
+      "Priam",
+      "Pelias"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0086",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "The Hunters of Artemis never do what?",
+    "question": "Procrustes was a bandit who did what to travelers?",
     "options": [
-      "Fight monsters",
-      "Grow older",
-      "Use bows",
-      "Travel"
+      "Turned them to stone",
+      "Made them fit an iron bed by stretching or cutting",
+      "Fed them to a hydra",
+      "Sold them as statues"
     ],
     "answerIndex": 1
   },
@@ -2421,12 +2421,12 @@
     "id": "greekmythology_m_0087",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is the lieutenant of Artemis in The Titan's Curse?",
+    "question": "The Calydonian Boar was hunted by many heroes, including which famous runner?",
     "options": [
-      "Thalia Grace",
-      "Zoë Nightshade",
-      "Bianca di Angelo",
-      "Reyna"
+      "Helen",
+      "Atalanta",
+      "Penelope",
+      "Andromeda"
     ],
     "answerIndex": 1
   },
@@ -2434,12 +2434,12 @@
     "id": "greekmythology_m_0088",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What creature can destroy Olympus if sacrificed, in The Titan's Curse?",
+    "question": "Castor and Pollux are also called what?",
     "options": [
-      "Nemean Lion",
-      "Ophiotaurus",
-      "Manticore",
-      "Drakon"
+      "The Furies",
+      "The Dioscuri",
+      "The Graces",
+      "The Fates"
     ],
     "answerIndex": 1
   },
@@ -2447,12 +2447,12 @@
     "id": "greekmythology_m_0089",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is forced to hold up the sky in The Titan's Curse until Percy takes over?",
+    "question": "Who is Leto?",
     "options": [
-      "Luke",
-      "Atlas",
-      "Kronos",
-      "Ares"
+      "Goddess of victory",
+      "Mother of Apollo and Artemis",
+      "Queen of the Amazons",
+      "A Fate"
     ],
     "answerIndex": 1
   },
@@ -2460,38 +2460,38 @@
     "id": "greekmythology_m_0090",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Bianca di Angelo is the daughter of which god?",
+    "question": "The Greeks pretended the wooden horse was an offering to which goddess?",
     "options": [
-      "Zeus",
-      "Poseidon",
-      "Hades",
-      "Ares"
+      "Hera",
+      "Athena",
+      "Aphrodite",
+      "Artemis"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0091",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "In The Battle of the Labyrinth, Quintus is secretly who?",
+    "question": "Who slew the serpent Python near Delphi?",
     "options": [
-      "Daedalus",
-      "Cacus",
-      "Antaeus",
-      "Kronos"
+      "Zeus",
+      "Apollo",
+      "Hercules",
+      "Athena"
     ],
-    "answerIndex": 0
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0092",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is Camp Jupiter's official city called?",
+    "question": "Who is Maia in Greek myth?",
     "options": [
-      "New Rome",
-      "New Troy",
-      "New Olympus",
-      "New Athens"
+      "Mother of Hermes",
+      "Mother of Apollo",
+      "Queen of Troy",
+      "A gorgon"
     ],
     "answerIndex": 0
   },
@@ -2499,12 +2499,12 @@
     "id": "greekmythology_m_0093",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What are Roman demigod weapons often made of?",
+    "question": "Who is Alcmene?",
     "options": [
-      "Celestial bronze",
-      "Imperial gold",
-      "Stygian iron",
-      "Adamantine"
+      "Mother of Perseus",
+      "Mother of Heracles (Hercules)",
+      "Mother of Achilles",
+      "Mother of Athena"
     ],
     "answerIndex": 1
   },
@@ -2512,51 +2512,51 @@
     "id": "greekmythology_m_0094",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What metal is tied to Underworld weapons like Nico's sword?",
+    "question": "Who is Danae, locked in a bronze chamber in one famous myth?",
     "options": [
-      "Celestial bronze",
-      "Imperial gold",
-      "Stygian iron",
-      "Silver"
+      "Mother of Perseus",
+      "Mother of Theseus",
+      "Wife of Hades",
+      "A muse"
     ],
-    "answerIndex": 2
+    "answerIndex": 0
   },
   {
     "id": "greekmythology_m_0095",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is the name of Percy's flying friend the black pegasus?",
+    "question": "Hephaestus was thrown from Olympus and later lived on which island in some stories?",
     "options": [
-      "Guido",
-      "Porkpie",
-      "Blackjack",
-      "Arion"
+      "Ithaca",
+      "Lemnos",
+      "Delos",
+      "Crete"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0096",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is Hazel Levesque's godly father?",
+    "question": "Who is Aeneas?",
     "options": [
-      "Jupiter",
-      "Mars",
-      "Pluto",
-      "Neptune"
+      "A Greek king of Sparta",
+      "A Trojan hero later linked with the Romans",
+      "A titan of fire",
+      "A judge of the dead"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_m_0097",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is Frank Zhang's godly father?",
+    "question": "Orion was a giant hunter placed where after death in many stories?",
     "options": [
-      "Jupiter",
-      "Mars",
-      "Apollo",
-      "Vulcan"
+      "In Tartarus",
+      "Among the stars as a constellation",
+      "On Mount Olympus as a god",
+      "In Poseidon's palace"
     ],
     "answerIndex": 1
   },
@@ -2564,12 +2564,12 @@
     "id": "greekmythology_m_0098",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What talking warship do the seven sail in Heroes of Olympus?",
+    "question": "Deucalion and Pyrrha survived which disaster?",
     "options": [
-      "The Andromeda",
-      "The Argo II",
-      "The CSS Birmingham",
-      "The Pax"
+      "The fall of Troy",
+      "A great flood",
+      "The Titan war",
+      "The Minotaur's maze"
     ],
     "answerIndex": 1
   },
@@ -2577,12 +2577,12 @@
     "id": "greekmythology_m_0099",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is Gaea's title in Heroes of Olympus?",
+    "question": "Baucis and Philemon were rewarded for showing what virtue to disguised gods?",
     "options": [
-      "Queen of the Gods",
-      "Earth Mother",
-      "Lady of Victory",
-      "Goddess of Discord"
+      "Courage in battle",
+      "Hospitality",
+      "Great wealth",
+      "Fast running"
     ],
     "answerIndex": 1
   },
@@ -2590,12 +2590,12 @@
     "id": "greekmythology_m_0100",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "What is the name of Percy's sword when it is a pen, besides Riptide?",
+    "question": "The Golden Age was said to be the time when which Titan ruled?",
     "options": [
-      "Kastor",
-      "Anaklusmos",
-      "Backbiter",
-      "Ivlivs"
+      "Atlas",
+      "Cronus",
+      "Prometheus",
+      "Oceanus"
     ],
     "answerIndex": 1
   },
@@ -3383,12 +3383,12 @@
     "id": "greekmythology_h_0061",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Lightning Thief, the Oracle's first Great Prophecy says Percy will go west and face whom?",
+    "question": "Who is Metis, whom Zeus swallowed in one famous story?",
     "options": [
-      "The Titan lord",
-      "The god who has turned",
-      "The eldest god",
-      "The Earth Mother"
+      "Goddess of the hearth",
+      "Titaness of wisdom and the mother of Athena",
+      "Queen of the Amazons",
+      "A gorgon sister"
     ],
     "answerIndex": 1
   },
@@ -3396,12 +3396,12 @@
     "id": "greekmythology_h_0062",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "What does the first Great Prophecy say Percy will fail to save?",
+    "question": "Who is Semele?",
     "options": [
-      "Olympus",
-      "What matters most in the end",
-      "His friends",
-      "The Golden Fleece"
+      "A muse of dance",
+      "The mortal mother of Dionysus",
+      "A queen of the Amazons",
+      "The nurse of Zeus"
     ],
     "answerIndex": 1
   },
@@ -3409,12 +3409,12 @@
     "id": "greekmythology_h_0063",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Who was the host of Kronos in The Last Olympian?",
+    "question": "Ixion was punished in the Underworld by being bound to what?",
     "options": [
-      "Ethan Nakamura",
-      "Luke Castellan",
-      "Silena Beauregard",
-      "Octavian"
+      "A boulder",
+      "A fiery wheel",
+      "A hungry eagle",
+      "A leaking jar"
     ],
     "answerIndex": 1
   },
@@ -3422,12 +3422,12 @@
     "id": "greekmythology_h_0064",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Ethan Nakamura served which goddess after losing an eye?",
+    "question": "The Danaids were punished by forever trying to do what?",
     "options": [
-      "Hecate",
-      "Nemesis",
-      "Nyx",
-      "Eris"
+      "Hold up the sky",
+      "Fill leaking jars with water",
+      "Chase a rolling cheese",
+      "Weave a finished robe"
     ],
     "answerIndex": 1
   },
@@ -3435,12 +3435,12 @@
     "id": "greekmythology_h_0065",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Silena Beauregard was a spy for the Titans and a daughter of which goddess?",
+    "question": "Meleager's life was tied to what object in myth?",
     "options": [
-      "Athena",
-      "Aphrodite",
-      "Demeter",
-      "Iris"
+      "A golden apple",
+      "A piece of firewood",
+      "A bronze spear",
+      "A lion skin"
     ],
     "answerIndex": 1
   },
@@ -3448,12 +3448,12 @@
     "id": "greekmythology_h_0066",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "What curse did Percy take on in The Last Olympian to fight in the river?",
+    "question": "Who burned that brand and ended Meleager's life?",
     "options": [
-      "The Curse of the Sphinx",
-      "The Curse of Achilles",
-      "The Curse of Medusa",
-      "The Curse of Atlas"
+      "Atalanta",
+      "His mother Althaea",
+      "Artemis",
+      "Hera"
     ],
     "answerIndex": 1
   },
@@ -3461,12 +3461,12 @@
     "id": "greekmythology_h_0067",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Where was Percy's weak spot after the Achilles dip, in the books?",
+    "question": "Who is Peleus?",
     "options": [
-      "His heel",
-      "The small of his back",
-      "His neck",
-      "His left hand"
+      "King of Troy",
+      "Father of Achilles",
+      "The smith of the gods",
+      "A river god"
     ],
     "answerIndex": 1
   },
@@ -3474,12 +3474,12 @@
     "id": "greekmythology_h_0068",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Lost Hero, where is Hera imprisoned?",
+    "question": "What protective statue of Athena was said to keep Troy safe while it stayed in the city?",
     "options": [
-      "Alcatraz",
-      "The Wolf House",
-      "Mount Tam",
-      "Camp Jupiter"
+      "The Omphalos",
+      "The Palladium",
+      "The Aegis",
+      "The Caduceus"
     ],
     "answerIndex": 1
   },
@@ -3487,25 +3487,25 @@
     "id": "greekmythology_h_0069",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Lost Hero, Jason Grace is a son of which Roman god?",
+    "question": "Who is Andromache in the Trojan War stories?",
     "options": [
-      "Neptune",
-      "Mars",
-      "Jupiter",
-      "Pluto"
+      "Helen of Troy's sister",
+      "Hector's wife",
+      "A goddess of victory",
+      "The queen of the Amazons"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_h_0070",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Piper McLean is a daughter of which goddess?",
+    "question": "Who killed Patroclus?",
     "options": [
-      "Athena",
-      "Aphrodite",
-      "Hecate",
-      "Iris"
+      "Paris",
+      "Hector",
+      "Ajax",
+      "Menelaus"
     ],
     "answerIndex": 1
   },
@@ -3513,12 +3513,12 @@
     "id": "greekmythology_h_0071",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Leo Valdez is a son of which god?",
+    "question": "Who is Ajax the Great?",
     "options": [
-      "Mars",
-      "Vulcan (Hephaestus)",
-      "Mercury",
-      "Apollo"
+      "A Trojan prince",
+      "A huge Greek warrior who fought at Troy",
+      "The ferryman of the dead",
+      "A titan who holds the sky"
     ],
     "answerIndex": 1
   },
@@ -3526,12 +3526,12 @@
     "id": "greekmythology_h_0072",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "What is Festus?",
+    "question": "Who is Hecuba?",
     "options": [
-      "A talking statue",
-      "A bronze dragon that becomes the Argo II's figurehead",
-      "A Roman eagle",
-      "A mechanical spider only"
+      "Queen of the Amazons",
+      "Queen of Troy and wife of Priam",
+      "A muse",
+      "Mother of Zeus"
     ],
     "answerIndex": 1
   },
@@ -3539,7 +3539,7 @@
     "id": "greekmythology_h_0073",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Son of Neptune, Terminus is the god of what?",
+    "question": "Terminus is the Roman god of what?",
     "options": [
       "War",
       "Boundaries",
@@ -3552,12 +3552,12 @@
     "id": "greekmythology_h_0074",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Frank Zhang can shapeshift because of which ancestor blessed by Poseidon?",
+    "question": "The Capitoline Triad of Rome is Jupiter, Juno, and whom?",
     "options": [
-      "Hercules",
-      "Periclymenus",
-      "Daedalus",
-      "Nestor"
+      "Venus",
+      "Minerva",
+      "Diana",
+      "Vesta"
     ],
     "answerIndex": 1
   },
@@ -3565,12 +3565,12 @@
     "id": "greekmythology_h_0075",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Frank's life is tied to what object?",
+    "question": "What is Cronus's Roman name?",
     "options": [
-      "A golden apple",
-      "A piece of firewood",
-      "A pendant of Mars",
-      "A Roman coin"
+      "Pluto",
+      "Saturn",
+      "Janus",
+      "Uranus"
     ],
     "answerIndex": 1
   },
@@ -3578,12 +3578,12 @@
     "id": "greekmythology_h_0076",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Hazel once lived in which American city in the 1940s storyline?",
+    "question": "What is Persephone's Roman name?",
     "options": [
-      "New York",
-      "New Orleans",
-      "San Francisco",
-      "Chicago"
+      "Ceres",
+      "Proserpina",
+      "Vesta",
+      "Trivia"
     ],
     "answerIndex": 1
   },
@@ -3604,12 +3604,12 @@
     "id": "greekmythology_h_0078",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Who is Reyna Avila Ramírez-Arellano?",
+    "question": "Who is Janus in Roman myth?",
     "options": [
-      "Greek cabin counselor",
-      "P<fim-middle>raetor of Camp Jupiter",
-      "Hunter of Artemis only",
-      "Oracle of Delphi"
+      "God of the sea",
+      "God of doorways and beginnings, shown with two faces",
+      "God of thieves",
+      "God of the forge"
     ],
     "answerIndex": 1
   },
@@ -3617,12 +3617,12 @@
     "id": "greekmythology_h_0079",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Octavian at Camp Jupiter reads omens by cutting open what?",
+    "question": "Hecate's Roman name is often given as what?",
     "options": [
-      "Olive leaves",
-      "Stuffed animals",
-      "Lightning rods",
-      "Scrolls only"
+      "Vesta",
+      "Trivia",
+      "Ceres",
+      "Fortuna"
     ],
     "answerIndex": 1
   },
@@ -3630,12 +3630,12 @@
     "id": "greekmythology_h_0080",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Mark of Athena, Annabeth must follow the mark to recover what giant statue?",
+    "question": "Who is Harmonia in Greek myth?",
     "options": [
-      "The Omphalos",
-      "The Athena Parthenos",
-      "The Colossus of Rhodes",
-      "The Palladium of Troy"
+      "Goddess of the dawn",
+      "Daughter of Ares and Aphrodite",
+      "A gorgon sister",
+      "Queen of the Amazons"
     ],
     "answerIndex": 1
   },
@@ -3643,12 +3643,12 @@
     "id": "greekmythology_h_0081",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Bob the Titan is really which Titan, cleaned of memories?",
+    "question": "Niobe was punished after boasting she had more children than whom?",
     "options": [
-      "Kronos",
-      "Iapetus",
-      "Hyperion",
-      "Krios"
+      "Hera",
+      "Leto",
+      "Athena",
+      "Demeter"
     ],
     "answerIndex": 1
   },
@@ -3656,12 +3656,12 @@
     "id": "greekmythology_h_0082",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In The Son of Neptune, Percy becomes a praetor of New Rome after helping win what?",
+    "question": "Chrysaor, brother of Pegasus, sprang from whose blood?",
     "options": [
-      "Capture the Flag",
-      "A war game and the giant Polybotes battle",
-      "A chariot race",
-      "A Senate vote only"
+      "Hydra",
+      "Medusa",
+      "Chimera",
+      "Python"
     ],
     "answerIndex": 1
   },
@@ -3695,7 +3695,7 @@
     "id": "greekmythology_h_0085",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Who is the eldest of the Three Elder Gods in Percy's world, born first of Kronos?",
+    "question": "Among the three brothers Zeus, Poseidon, and Hades, who is the eldest?",
     "options": [
       "Zeus",
       "Poseidon",
@@ -3721,12 +3721,12 @@
     "id": "greekmythology_h_0087",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Jason Grace's coin Ivlivs can turn into a sword or what else?",
+    "question": "Who is Iapetus in Greek myth?",
     "options": [
-      "A pen",
-      "A javelin",
-      "A bow",
-      "A shield"
+      "A river of forgetfulness",
+      "A Titan, father of Prometheus and Atlas",
+      "A judge of the dead",
+      "The smith of Zeus's bolts"
     ],
     "answerIndex": 1
   },
@@ -3734,25 +3734,25 @@
     "id": "greekmythology_h_0088",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "The Doors of Death in Heroes of Olympus connect the mortal world to where?",
+    "question": "Tartarus in early myth is both a deep pit and sometimes what else?",
     "options": [
-      "Olympus",
-      "The Underworld",
-      "Tartarus",
-      "Camp Jupiter"
+      "A mountain on Crete",
+      "A primordial being",
+      "A Roman emperor",
+      "Athena's temple"
     ],
-    "answerIndex": 2
+    "answerIndex": 1
   },
   {
     "id": "greekmythology_h_0089",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Who fights through Tartarus to reach the Doors of Death?",
+    "question": "Who is Hebe?",
     "options": [
-      "Hazel and Frank",
-      "Percy and Annabeth",
-      "Jason and Piper",
-      "Leo and Calypso"
+      "Goddess of the hunt",
+      "Goddess of youth",
+      "Goddess of victory",
+      "Goddess of the hearth"
     ],
     "answerIndex": 1
   },
@@ -3760,12 +3760,12 @@
     "id": "greekmythology_h_0090",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In House of Hades, which goddess trains Hazel to use the Mist more strongly?",
+    "question": "Who is Chaos in the oldest Greek creation stories?",
     "options": [
-      "Iris",
-      "Hecate",
-      "Nemesis",
-      "Nyx"
+      "The first king of Troy",
+      "The first gap or void from which other beings arise",
+      "A hundred-handed giant",
+      "Zeus's tutor"
     ],
     "answerIndex": 1
   },
@@ -3773,12 +3773,12 @@
     "id": "greekmythology_h_0091",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "In House of Hades, Tartarus is not only a place but also what?",
+    "question": "What is the Titanomachy?",
     "options": [
-      "A Titan lord",
-      "A primordial being",
-      "A Cyclops king",
-      "A Roman emperor"
+      "The war with the Giants",
+      "The war between Olympians and Titans",
+      "The Trojan War",
+      "The quest for the Fleece"
     ],
     "answerIndex": 1
   },
