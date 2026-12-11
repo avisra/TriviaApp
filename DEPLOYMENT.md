@@ -1,156 +1,36 @@
-# 🚀 Quick Deployment Guide - Azure Static Web Apps
+# Trivia deployment
 
-This guide will help you deploy the Trivia Time app to Azure Static Web Apps with CI/CD in about 10 minutes.
+The production app is [trivia.avisra.com](https://trivia.avisra.com). Its Azure Static Web Apps hostname is [thankful-plant-03f11e20f.6.azurestaticapps.net](https://thankful-plant-03f11e20f.6.azurestaticapps.net).
 
-## Prerequisites
+The source repository is [avisra/TriviaApp](https://github.com/avisra/TriviaApp), with production deployments from `main`. The existing Azure deployment credential is stored in the repository's Actions secret `AZURE_STATIC_WEB_APPS_API_TOKEN_THANKFUL_PLANT_03F11E20F`; its value is never part of the app or source code.
 
-✅ Azure account (sign up for free at https://azure.com/free)  
-✅ GitHub account  
-✅ This code pushed to a GitHub repository
+## Release workflow
 
-## Step 1: Push to GitHub (if not already done)
+`.github/workflows/azure-static-web-apps-thankful-plant-03f11e20f.yml` runs on pushes to `main`, same-repository pull requests, and manual dispatch. Pull requests from forks do not receive a deployment job. Closing a same-repository pull request removes its preview environment.
 
-```bash
-# Initialize git if needed
-git init
-git add .
-git commit -m "Initial commit - Trivia Time PWA"
+Each deployment:
 
-# Create a new repo on GitHub, then:
-git remote add origin https://github.com/YOUR_USERNAME/trivia-app.git
-git branch -M main
-git push -u origin main
-```
+1. Checks out the source and sets up Node.js 22.
+2. Installs the lockfile with `npm ci`.
+3. Runs `npm test` for the game/session tests and full question-bank validation.
+4. Runs `npm run build` for content validation, TypeScript, the production PWA, and hosting configuration.
+5. Uploads the already-built `dist` directory using `Azure/static-web-apps-deploy@v1` with `skip_app_build: true`.
 
-## Step 2: Create Azure Static Web App
+Use `npm test` and `npm run build` locally before pushing a release. `npm audit` checks the dependency lockfile against the current advisory database. The Workbox-specific `glob` override keeps its build dependency patched without changing unrelated dependency trees.
 
-1. **Open Azure Portal**: https://portal.azure.com
+## Hosting configuration
 
-2. **Create Resource**:
-   - Click "+ Create a resource"
-   - Search for "Static Web App"
-   - Click "Create"
+The root `staticwebapp.config.json` is the source of truth for Azure routes, MIME types, and cache headers. `scripts/copy-hosting-config.mjs` includes it in `dist` after every production build so the prebuilt deployment contains the configuration.
 
-3. **Fill in Details**:
-   ```
-   Subscription: Your Azure subscription
-   Resource Group: Create new → "trivia-app-rg"
-   Name: trivia-time (or your choice)
-   Plan type: Free ⭐
-   Region: Choose closest (e.g., East US 2)
-   ```
+Hashed files under `/assets/` can be cached indefinitely. The document, manifest, service worker, and registration script revalidate so returning players can receive app updates. The PWA service worker provides offline access after the assets have been cached during an online visit.
 
-4. **GitHub Integration**:
-   - Source: GitHub
-   - Click "Sign in with GitHub" and authorize
-   - Organization: Your GitHub username
-   - Repository: Select your trivia app repo
-   - Branch: main
+## Verify production
 
-5. **Build Configuration**:
-   ```
-   Build Presets: React
-   App location: /
-   Api location: (leave empty)
-   Output location: dist
-   ```
+After [GitHub Actions](https://github.com/avisra/TriviaApp/actions) reports a successful release:
 
-6. **Review + Create**:
-   - Click "Review + create"
-   - Click "Create"
-   - Wait ~1 minute for deployment
+- Open [trivia.avisra.com](https://trivia.avisra.com) over HTTPS and confirm the expected welcome screen and question count.
+- Start a quick game, answer or skip, and continue to the results.
+- Check category selection, multiplayer handoff, pause/resume, and the answer recap on a portrait phone or tablet.
+- Refresh an existing installed/open app to let its service worker pick up the new build if it still shows an older release.
 
-## Step 3: Watch Deployment
-
-1. **GitHub Actions**:
-   - Go to your GitHub repo
-   - Click "Actions" tab
-   - Watch the workflow run (takes ~2-3 minutes)
-
-2. **Get Your URL**:
-   - Once complete, go back to Azure Portal
-   - Open your Static Web App resource
-   - Copy the URL (looks like: `https://happy-xxx-123.azurestaticapps.net`)
-
-3. **Test Your App**:
-   - Visit the URL
-   - Test the PWA: Install on mobile, test offline mode
-   - Share with friends! 🎉
-
-## What Just Happened?
-
-✅ Azure created a Static Web App resource (Free tier)  
-✅ GitHub Actions workflow was added to your repo  
-✅ App was built and deployed automatically  
-✅ You got a free HTTPS URL with auto-SSL  
-✅ CI/CD is configured - every push to `main` triggers deployment  
-✅ Pull requests get preview environments automatically  
-
-## Next Steps
-
-### Add Custom Domain (Optional)
-
-1. In Azure Portal → Your Static Web App → "Custom domains"
-2. Click "Add"
-3. Follow wizard to add your domain
-4. Azure provides free SSL certificate
-
-### Monitor Usage
-
-- Azure Portal → Your Static Web App → "Metrics"
-- View bandwidth, requests, errors
-- Free tier includes 100 GB/month bandwidth
-
-### Future Deployments
-
-Just push to main:
-```bash
-git add .
-git commit -m "Added more trivia questions"
-git push origin main
-```
-
-GitHub Actions automatically builds and deploys! 🚀
-
-## Cost Breakdown
-
-**Azure Static Web Apps Free Tier:**
-- ✅ FREE hosting
-- ✅ FREE 100 GB bandwidth/month
-- ✅ FREE SSL certificate
-- ✅ FREE custom domain support
-- ✅ FREE GitHub Actions integration
-- ✅ FREE global CDN
-
-**This app should stay in free tier unless you have massive traffic!**
-
-## Troubleshooting
-
-### Deployment Failed?
-- Check GitHub Actions logs for errors
-- Verify `npm run build` works locally
-- Ensure `package.json` has correct scripts
-
-### 404 Errors?
-- Check `staticwebapp.config.json` exists in root
-- Should redirect all routes to index.html for SPA
-
-### PWA Not Installing?
-- PWA requires HTTPS (Azure provides automatically)
-- Check manifest.webmanifest is accessible
-- Clear cache and try again
-
-### Still Stuck?
-- Check Azure logs: Portal → Static Web App → "Log stream"
-- Review GitHub Actions workflow output
-- Ensure all files committed and pushed
-
-## Support
-
-- Azure Static Web Apps Docs: https://docs.microsoft.com/azure/static-web-apps/
-- GitHub Actions: https://github.com/features/actions
-- Issues: Open an issue in your GitHub repo
-
----
-
-Enjoy your deployed Trivia Time app! 🎮🎉
+The Azure subscription and resource group for this existing deployment are not recorded here because they were not visible to the Azure CLI account used for this release. The existing GitHub deployment credential targets the original app; no replacement hosting or DNS changes are part of this workflow.

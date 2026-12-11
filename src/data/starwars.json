@@ -4,7 +4,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Luke Skywalker's first lightsaber?",
-    "options": ["Green", "Blue", "Red", "Purple"],
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Purple"
+    ],
     "answerIndex": 1
   },
   {
@@ -12,7 +17,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Luke Skywalker's father?",
-    "options": ["Obi-Wan Kenobi", "Darth Vader", "Han Solo", "Emperor Palpatine"],
+    "options": [
+      "Obi-Wan Kenobi",
+      "Darth Vader",
+      "Han Solo",
+      "Emperor Palpatine"
+    ],
     "answerIndex": 1
   },
   {
@@ -20,7 +30,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of Han Solo's ship?",
-    "options": ["X-Wing", "Millennium Falcon", "Star Destroyer", "Death Star"],
+    "options": [
+      "X-Wing",
+      "Millennium Falcon",
+      "Star Destroyer",
+      "Death Star"
+    ],
     "answerIndex": 1
   },
   {
@@ -28,7 +43,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Darth Vader's lightsaber?",
-    "options": ["Blue", "Green", "Red", "Purple"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Purple"
+    ],
     "answerIndex": 2
   },
   {
@@ -36,7 +56,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the small green Jedi Master?",
-    "options": ["Yoda", "Yidu", "Yoga", "Yondo"],
+    "options": [
+      "Yoda",
+      "Yidu",
+      "Yoga",
+      "Yondo"
+    ],
     "answerIndex": 0
   },
   {
@@ -44,7 +69,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Princess Leia's brother?",
-    "options": ["Han Solo", "Luke Skywalker", "Obi-Wan", "Anakin"],
+    "options": [
+      "Han Solo",
+      "Luke Skywalker",
+      "Obi-Wan",
+      "Anakin"
+    ],
     "answerIndex": 1
   },
   {
@@ -52,7 +82,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the furry creature that helps the rebels?",
-    "options": ["Wookiee", "Ewok", "Jawa", "Tusken"],
+    "options": [
+      "Wookiee",
+      "Ewok",
+      "Jawa",
+      "Tusken"
+    ],
     "answerIndex": 1
   },
   {
@@ -60,7 +95,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Chewbacca's species?",
-    "options": ["Ewok", "Jawa", "Wookiee", "Human"],
+    "options": [
+      "Ewok",
+      "Jawa",
+      "Wookiee",
+      "Human"
+    ],
     "answerIndex": 2
   },
   {
@@ -68,7 +108,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Yoda?",
-    "options": ["Blue", "Green", "Brown", "Gray"],
+    "options": [
+      "Blue",
+      "Green",
+      "Brown",
+      "Gray"
+    ],
     "answerIndex": 1
   },
   {
@@ -76,7 +121,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do Jedi use for weapons?",
-    "options": ["Swords", "Guns", "Lightsabers", "Staffs"],
+    "options": [
+      "Swords",
+      "Guns",
+      "Lightsabers",
+      "Staffs"
+    ],
     "answerIndex": 2
   },
   {
@@ -84,7 +134,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the golden droid?",
-    "options": ["R2-D2", "C-3PO", "BB-8", "K-2SO"],
+    "options": [
+      "R2-D2",
+      "C-3PO",
+      "BB-8",
+      "K-2SO"
+    ],
     "answerIndex": 1
   },
   {
@@ -92,7 +147,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the small round droid?",
-    "options": ["C-3PO", "R2-D2", "BB-8", "D-O"],
+    "options": [
+      "C-3PO",
+      "R2-D2",
+      "BB-8",
+      "D-O"
+    ],
     "answerIndex": 1
   },
   {
@@ -100,7 +160,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the evil empire's leader called?",
-    "options": ["Emperor", "King", "President", "Darth Vader"],
+    "options": [
+      "Emperor",
+      "King",
+      "President",
+      "Darth Vader"
+    ],
     "answerIndex": 0
   },
   {
@@ -108,7 +173,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet is covered in sand?",
-    "options": ["Hoth", "Endor", "Tatooine", "Dagobah"],
+    "options": [
+      "Hoth",
+      "Endor",
+      "Tatooine",
+      "Dagobah"
+    ],
     "answerIndex": 2
   },
   {
@@ -116,7 +186,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet is covered in ice and snow?",
-    "options": ["Tatooine", "Hoth", "Endor", "Naboo"],
+    "options": [
+      "Tatooine",
+      "Hoth",
+      "Endor",
+      "Naboo"
+    ],
     "answerIndex": 1
   },
   {
@@ -124,7 +199,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do stormtroopers wear?",
-    "options": ["Black armor", "White armor", "Red armor", "Blue armor"],
+    "options": [
+      "Black armor",
+      "White armor",
+      "Red armor",
+      "Blue armor"
+    ],
     "answerIndex": 1
   },
   {
@@ -132,7 +212,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the power that Jedi use?",
-    "options": ["Magic", "The Force", "Power", "Energy"],
+    "options": [
+      "Magic",
+      "The Force",
+      "Power",
+      "Energy"
+    ],
     "answerIndex": 1
   },
   {
@@ -140,7 +225,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Darth Vader's boss?",
-    "options": ["Grand Moff Tarkin", "Emperor Palpatine", "Count Dooku", "Darth Maul"],
+    "options": [
+      "Grand Moff Tarkin",
+      "Emperor Palpatine",
+      "Count Dooku",
+      "Darth Maul"
+    ],
     "answerIndex": 1
   },
   {
@@ -148,7 +238,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the huge space station that can destroy planets?",
-    "options": ["Star Destroyer", "Death Star", "Space Station", "Battle Station"],
+    "options": [
+      "Star Destroyer",
+      "Death Star",
+      "Space Station",
+      "Battle Station"
+    ],
     "answerIndex": 1
   },
   {
@@ -156,7 +251,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who trained Luke Skywalker first?",
-    "options": ["Yoda", "Obi-Wan Kenobi", "Qui-Gon Jinn", "Mace Windu"],
+    "options": [
+      "Yoda",
+      "Obi-Wan Kenobi",
+      "Qui-Gon Jinn",
+      "Mace Windu"
+    ],
     "answerIndex": 1
   },
   {
@@ -164,7 +264,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Princess Leia's hairstyle?",
-    "options": ["Braids", "Buns", "Ponytail", "Short hair"],
+    "options": [
+      "Braids",
+      "Buns",
+      "Ponytail",
+      "Short hair"
+    ],
     "answerIndex": 1
   },
   {
@@ -172,7 +277,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What does R2-D2 say?",
-    "options": ["English", "Beeps and whistles", "Nothing", "Binary"],
+    "options": [
+      "English",
+      "Beeps and whistles",
+      "Nothing",
+      "Binary"
+    ],
     "answerIndex": 1
   },
   {
@@ -180,7 +290,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the bad guys' army called?",
-    "options": ["Republic", "Rebels", "Empire", "Resistance"],
+    "options": [
+      "Republic",
+      "Rebels",
+      "Empire",
+      "Resistance"
+    ],
     "answerIndex": 2
   },
   {
@@ -188,7 +303,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the good guys' group called in the original trilogy?",
-    "options": ["Jedi", "Rebels", "Republic", "Resistance"],
+    "options": [
+      "Jedi",
+      "Rebels",
+      "Republic",
+      "Resistance"
+    ],
     "answerIndex": 1
   },
   {
@@ -196,7 +316,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who saves Princess Leia?",
-    "options": ["Luke and Han", "Yoda", "Obi-Wan", "Chewbacca"],
+    "options": [
+      "Luke and Han",
+      "Yoda",
+      "Obi-Wan",
+      "Chewbacca"
+    ],
     "answerIndex": 0
   },
   {
@@ -204,7 +329,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet has Ewoks?",
-    "options": ["Tatooine", "Hoth", "Endor", "Naboo"],
+    "options": [
+      "Tatooine",
+      "Hoth",
+      "Endor",
+      "Naboo"
+    ],
     "answerIndex": 2
   },
   {
@@ -212,7 +342,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Luke's second lightsaber?",
-    "options": ["Blue", "Green", "Red", "Purple"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Purple"
+    ],
     "answerIndex": 1
   },
   {
@@ -220,7 +355,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Darth Vader's real name?",
-    "options": ["Luke", "Anakin", "Ben", "Owen"],
+    "options": [
+      "Luke",
+      "Anakin",
+      "Ben",
+      "Owen"
+    ],
     "answerIndex": 1
   },
   {
@@ -228,7 +368,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet does Yoda live on when Luke finds him?",
-    "options": ["Tatooine", "Hoth", "Dagobah", "Endor"],
+    "options": [
+      "Tatooine",
+      "Hoth",
+      "Dagobah",
+      "Endor"
+    ],
     "answerIndex": 2
   },
   {
@@ -236,7 +381,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What sound does a lightsaber make?",
-    "options": ["Vroom", "Buzz", "Whoosh", "Humming sound"],
+    "options": [
+      "Vroom",
+      "Buzz",
+      "Whoosh",
+      "Humming sound"
+    ],
     "answerIndex": 3
   },
   {
@@ -244,7 +394,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Han Solo's co-pilot?",
-    "options": ["Luke", "Chewbacca", "Leia", "R2-D2"],
+    "options": [
+      "Luke",
+      "Chewbacca",
+      "Leia",
+      "R2-D2"
+    ],
     "answerIndex": 1
   },
   {
@@ -252,7 +407,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Jabba the Hutt?",
-    "options": ["A human", "A giant slug", "A robot", "An alien soldier"],
+    "options": [
+      "A human",
+      "A giant slug",
+      "A robot",
+      "An alien soldier"
+    ],
     "answerIndex": 1
   },
   {
@@ -260,7 +420,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Anakin's son?",
-    "options": ["Han Solo", "Luke Skywalker", "Obi-Wan", "Rey"],
+    "options": [
+      "Han Solo",
+      "Luke Skywalker",
+      "Obi-Wan",
+      "Rey"
+    ],
     "answerIndex": 1
   },
   {
@@ -268,7 +433,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Anakin's daughter?",
-    "options": ["Rey", "Princess Leia", "Padmé", "Ahsoka"],
+    "options": [
+      "Rey",
+      "Princess Leia",
+      "Padmé",
+      "Ahsoka"
+    ],
     "answerIndex": 1
   },
   {
@@ -276,7 +446,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color are stormtrooper armor?",
-    "options": ["Black", "White", "Gray", "Silver"],
+    "options": [
+      "Black",
+      "White",
+      "Gray",
+      "Silver"
+    ],
     "answerIndex": 1
   },
   {
@@ -284,7 +459,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What starfighter does Luke fly?",
-    "options": ["TIE Fighter", "X-Wing", "A-Wing", "Y-Wing"],
+    "options": [
+      "TIE Fighter",
+      "X-Wing",
+      "A-Wing",
+      "Y-Wing"
+    ],
     "answerIndex": 1
   },
   {
@@ -292,7 +472,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do evil force users have red lightsabers called?",
-    "options": ["Jedi", "Sith", "Dark Force", "Evil Jedi"],
+    "options": [
+      "Jedi",
+      "Sith",
+      "Dark Force",
+      "Evil Jedi"
+    ],
     "answerIndex": 1
   },
   {
@@ -300,7 +485,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the sound a TIE Fighter makes?",
-    "options": ["Beep beep", "Screaming sound", "Whoosh", "Silent"],
+    "options": [
+      "Beep beep",
+      "Screaming sound",
+      "Whoosh",
+      "Silent"
+    ],
     "answerIndex": 1
   },
   {
@@ -308,7 +498,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who tells Luke he is his father?",
-    "options": ["Obi-Wan", "Yoda", "Darth Vader", "Emperor"],
+    "options": [
+      "Obi-Wan",
+      "Yoda",
+      "Darth Vader",
+      "Emperor"
+    ],
     "answerIndex": 2
   },
   {
@@ -316,7 +511,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is C-3PO worried about?",
-    "options": ["Nothing", "Everything", "Fighting", "Flying"],
+    "options": [
+      "Nothing",
+      "Everything",
+      "Fighting",
+      "Flying"
+    ],
     "answerIndex": 1
   },
   {
@@ -324,7 +524,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet is Padmé from?",
-    "options": ["Tatooine", "Naboo", "Coruscant", "Alderaan"],
+    "options": [
+      "Tatooine",
+      "Naboo",
+      "Coruscant",
+      "Alderaan"
+    ],
     "answerIndex": 1
   },
   {
@@ -332,7 +537,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is young Anakin's mother?",
-    "options": ["Leia", "Padmé", "Shmi", "Ahsoka"],
+    "options": [
+      "Leia",
+      "Padmé",
+      "Shmi",
+      "Ahsoka"
+    ],
     "answerIndex": 2
   },
   {
@@ -340,7 +550,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What can Force users move with their mind?",
-    "options": ["Nothing", "Only lightsabers", "Objects", "Everything"],
+    "options": [
+      "Nothing",
+      "Only lightsabers",
+      "Objects",
+      "Everything"
+    ],
     "answerIndex": 2
   },
   {
@@ -348,7 +563,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Mace Windu's lightsaber?",
-    "options": ["Blue", "Green", "Purple", "Red"],
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Red"
+    ],
     "answerIndex": 2
   },
   {
@@ -356,7 +576,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Jedi's weapon called?",
-    "options": ["Laser sword", "Lightsaber", "Light sword", "Energy blade"],
+    "options": [
+      "Laser sword",
+      "Lightsaber",
+      "Light sword",
+      "Energy blade"
+    ],
     "answerIndex": 1
   },
   {
@@ -364,7 +589,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who trained Obi-Wan Kenobi?",
-    "options": ["Yoda", "Qui-Gon Jinn", "Mace Windu", "Luke"],
+    "options": [
+      "Yoda",
+      "Qui-Gon Jinn",
+      "Mace Windu",
+      "Luke"
+    ],
     "answerIndex": 1
   },
   {
@@ -372,7 +602,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who trained Anakin Skywalker?",
-    "options": ["Yoda", "Qui-Gon Jinn", "Obi-Wan Kenobi", "Mace Windu"],
+    "options": [
+      "Yoda",
+      "Qui-Gon Jinn",
+      "Obi-Wan Kenobi",
+      "Mace Windu"
+    ],
     "answerIndex": 2
   },
   {
@@ -380,7 +615,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do Jawas collect?",
-    "options": ["Food", "Droids and scrap", "Weapons", "Water"],
+    "options": [
+      "Food",
+      "Droids and scrap",
+      "Weapons",
+      "Water"
+    ],
     "answerIndex": 1
   },
   {
@@ -388,7 +628,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet has two suns?",
-    "options": ["Hoth", "Endor", "Tatooine", "Naboo"],
+    "options": [
+      "Hoth",
+      "Endor",
+      "Tatooine",
+      "Naboo"
+    ],
     "answerIndex": 2
   },
   {
@@ -396,7 +641,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Kylo Ren's real name?",
-    "options": ["Luke", "Ben Solo", "Anakin", "Han"],
+    "options": [
+      "Luke",
+      "Ben Solo",
+      "Anakin",
+      "Han"
+    ],
     "answerIndex": 1
   },
   {
@@ -404,7 +654,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who are Kylo Ren's parents?",
-    "options": ["Luke and Leia", "Han and Leia", "Obi-Wan and Leia", "Luke and Padmé"],
+    "options": [
+      "Luke and Leia",
+      "Han and Leia",
+      "Obi-Wan and Leia",
+      "Luke and Padmé"
+    ],
     "answerIndex": 1
   },
   {
@@ -412,7 +667,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Rey's lightsaber at the end?",
-    "options": ["Blue", "Green", "Yellow", "Purple"],
+    "options": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Purple"
+    ],
     "answerIndex": 2
   },
   {
@@ -420,7 +680,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is BB-8?",
-    "options": ["A droid", "A ship", "A planet", "A weapon"],
+    "options": [
+      "A droid",
+      "A ship",
+      "A planet",
+      "A weapon"
+    ],
     "answerIndex": 0
   },
   {
@@ -428,7 +693,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What shape is BB-8?",
-    "options": ["Square", "Round ball", "Triangle", "Cylinder"],
+    "options": [
+      "Square",
+      "Round ball",
+      "Triangle",
+      "Cylinder"
+    ],
     "answerIndex": 1
   },
   {
@@ -436,7 +706,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Finn?",
-    "options": ["A Jedi", "A former stormtrooper", "A pilot", "A droid"],
+    "options": [
+      "A Jedi",
+      "A former stormtrooper",
+      "A pilot",
+      "A droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -444,7 +719,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Poe Dameron?",
-    "options": ["A pilot", "A Jedi", "A stormtrooper", "A droid"],
+    "options": [
+      "A pilot",
+      "A Jedi",
+      "A stormtrooper",
+      "A droid"
+    ],
     "answerIndex": 0
   },
   {
@@ -452,7 +732,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the First Order?",
-    "options": ["Good guys", "Bad guys", "Neutral", "Jedi"],
+    "options": [
+      "Good guys",
+      "Bad guys",
+      "Neutral",
+      "Jedi"
+    ],
     "answerIndex": 1
   },
   {
@@ -460,7 +745,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is the scavenger from Jakku?",
-    "options": ["Leia", "Rey", "Padmé", "Ahsoka"],
+    "options": [
+      "Leia",
+      "Rey",
+      "Padmé",
+      "Ahsoka"
+    ],
     "answerIndex": 1
   },
   {
@@ -468,7 +758,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What weapon does Chewbacca use?",
-    "options": ["Lightsaber", "Bowcaster", "Blaster", "Rifle"],
+    "options": [
+      "Lightsaber",
+      "Bowcaster",
+      "Blaster",
+      "Rifle"
+    ],
     "answerIndex": 1
   },
   {
@@ -476,7 +771,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What does Han Solo do?",
-    "options": ["Jedi Knight", "Smuggler", "Pilot only", "Bounty hunter"],
+    "options": [
+      "Jedi Knight",
+      "Smuggler",
+      "Pilot only",
+      "Bounty hunter"
+    ],
     "answerIndex": 1
   },
   {
@@ -484,7 +784,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What animal does Luke ride on Hoth?",
-    "options": ["Horse", "Tauntaun", "Yeti", "Bantha"],
+    "options": [
+      "Horse",
+      "Tauntaun",
+      "Yeti",
+      "Bantha"
+    ],
     "answerIndex": 1
   },
   {
@@ -492,7 +797,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What are the AT-AT walkers?",
-    "options": ["Ships", "Droids", "Giant walking vehicles", "Weapons"],
+    "options": [
+      "Ships",
+      "Droids",
+      "Giant walking vehicles",
+      "Weapons"
+    ],
     "answerIndex": 2
   },
   {
@@ -500,7 +810,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Darth Maul's lightsaber special feature?",
-    "options": ["It's red", "Double-bladed", "Very long", "It floats"],
+    "options": [
+      "It's red",
+      "Double-bladed",
+      "Very long",
+      "It floats"
+    ],
     "answerIndex": 1
   },
   {
@@ -508,7 +823,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is Darth Maul's skin?",
-    "options": ["Red and black", "Green", "Blue", "Gray"],
+    "options": [
+      "Red and black",
+      "Green",
+      "Blue",
+      "Gray"
+    ],
     "answerIndex": 0
   },
   {
@@ -516,7 +836,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Clone Army?",
-    "options": ["Droids", "Clone soldiers", "Jedi", "Aliens"],
+    "options": [
+      "Droids",
+      "Clone soldiers",
+      "Jedi",
+      "Aliens"
+    ],
     "answerIndex": 1
   },
   {
@@ -524,7 +849,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who are the clones based on?",
-    "options": ["Anakin", "Obi-Wan", "Jango Fett", "Yoda"],
+    "options": [
+      "Anakin",
+      "Obi-Wan",
+      "Jango Fett",
+      "Yoda"
+    ],
     "answerIndex": 2
   },
   {
@@ -532,7 +862,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Trade Federation?",
-    "options": ["Good guys", "Bad guys", "Neutral traders", "Jedi"],
+    "options": [
+      "Good guys",
+      "Bad guys",
+      "Neutral traders",
+      "Jedi"
+    ],
     "answerIndex": 1
   },
   {
@@ -540,7 +875,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Count Dooku?",
-    "options": ["Jedi", "Sith", "Clone", "Droid"],
+    "options": [
+      "Jedi",
+      "Sith",
+      "Clone",
+      "Droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -548,7 +888,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is General Grievous?",
-    "options": ["Human", "Droid", "Cyborg", "Alien"],
+    "options": [
+      "Human",
+      "Droid",
+      "Cyborg",
+      "Alien"
+    ],
     "answerIndex": 2
   },
   {
@@ -556,7 +901,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "How many lightsabers can General Grievous use?",
-    "options": ["1", "2", "3", "4"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
     "answerIndex": 3
   },
   {
@@ -564,7 +914,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet is the capital of the Republic?",
-    "options": ["Naboo", "Tatooine", "Coruscant", "Alderaan"],
+    "options": [
+      "Naboo",
+      "Tatooine",
+      "Coruscant",
+      "Alderaan"
+    ],
     "answerIndex": 2
   },
   {
@@ -572,7 +927,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Jedi Temple?",
-    "options": ["A school", "A church", "Jedi headquarters", "A library"],
+    "options": [
+      "A school",
+      "A church",
+      "Jedi headquarters",
+      "A library"
+    ],
     "answerIndex": 2
   },
   {
@@ -580,7 +940,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What weapon do stormtroopers use?",
-    "options": ["Lightsaber", "Blaster", "Sword", "Bow"],
+    "options": [
+      "Lightsaber",
+      "Blaster",
+      "Sword",
+      "Bow"
+    ],
     "answerIndex": 1
   },
   {
@@ -588,7 +953,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is the Supreme Leader of the First Order?",
-    "options": ["Kylo Ren", "Snoke", "Hux", "Phasma"],
+    "options": [
+      "Kylo Ren",
+      "Snoke",
+      "Hux",
+      "Phasma"
+    ],
     "answerIndex": 1
   },
   {
@@ -596,7 +966,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet was destroyed by the Death Star?",
-    "options": ["Naboo", "Tatooine", "Alderaan", "Hoth"],
+    "options": [
+      "Naboo",
+      "Tatooine",
+      "Alderaan",
+      "Hoth"
+    ],
     "answerIndex": 2
   },
   {
@@ -604,7 +979,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who is Boba Fett?",
-    "options": ["Jedi", "Bounty hunter", "Pilot", "Clone"],
+    "options": [
+      "Jedi",
+      "Bounty hunter",
+      "Pilot",
+      "Clone"
+    ],
     "answerIndex": 1
   },
   {
@@ -612,7 +992,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is special about Mandalorian armor?",
-    "options": ["It's red", "Very strong", "It flies", "It's invisible"],
+    "options": [
+      "It's red",
+      "Very strong",
+      "It flies",
+      "It's invisible"
+    ],
     "answerIndex": 1
   },
   {
@@ -620,7 +1005,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do you become when you turn to the dark side?",
-    "options": ["Jedi", "Sith", "Clone", "Droid"],
+    "options": [
+      "Jedi",
+      "Sith",
+      "Clone",
+      "Droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -628,7 +1018,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the dark side of the Force?",
-    "options": ["Good", "Evil", "Neutral", "Mysterious"],
+    "options": [
+      "Good",
+      "Evil",
+      "Neutral",
+      "Mysterious"
+    ],
     "answerIndex": 1
   },
   {
@@ -636,7 +1031,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What emotion leads to the dark side?",
-    "options": ["Love", "Joy", "Fear and anger", "Sadness"],
+    "options": [
+      "Love",
+      "Joy",
+      "Fear and anger",
+      "Sadness"
+    ],
     "answerIndex": 2
   },
   {
@@ -644,7 +1044,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Can droids use the Force?",
-    "options": ["Yes", "No", "Sometimes", "Only special ones"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only special ones"
+    ],
     "answerIndex": 1
   },
   {
@@ -652,7 +1057,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is hyperspace?",
-    "options": ["A planet", "Fast space travel", "A weapon", "A force power"],
+    "options": [
+      "A planet",
+      "Fast space travel",
+      "A weapon",
+      "A force power"
+    ],
     "answerIndex": 1
   },
   {
@@ -660,7 +1070,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Resistance fighting against?",
-    "options": ["Empire", "First Order", "Republic", "Jedi"],
+    "options": [
+      "Empire",
+      "First Order",
+      "Republic",
+      "Jedi"
+    ],
     "answerIndex": 1
   },
   {
@@ -668,7 +1083,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who leads the Resistance?",
-    "options": ["Rey", "Leia", "Poe", "Finn"],
+    "options": [
+      "Rey",
+      "Leia",
+      "Poe",
+      "Finn"
+    ],
     "answerIndex": 1
   },
   {
@@ -676,7 +1096,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is The Mandalorian's nickname?",
-    "options": ["Boba", "Mando", "Hunter", "Bounty"],
+    "options": [
+      "Boba",
+      "Mando",
+      "Hunter",
+      "Bounty"
+    ],
     "answerIndex": 1
   },
   {
@@ -684,7 +1109,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is Baby Yoda's real name?",
-    "options": ["Yoda", "Grogu", "Yodling", "Yaddle"],
+    "options": [
+      "Yoda",
+      "Grogu",
+      "Yodling",
+      "Yaddle"
+    ],
     "answerIndex": 1
   },
   {
@@ -692,7 +1122,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color is the Mandalorian's armor?",
-    "options": ["Black", "Silver", "Gold", "Blue"],
+    "options": [
+      "Black",
+      "Silver",
+      "Gold",
+      "Blue"
+    ],
     "answerIndex": 1
   },
   {
@@ -700,7 +1135,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What does the Mandalorian do for work?",
-    "options": ["Jedi", "Bounty hunter", "Pilot", "Soldier"],
+    "options": [
+      "Jedi",
+      "Bounty hunter",
+      "Pilot",
+      "Soldier"
+    ],
     "answerIndex": 1
   },
   {
@@ -708,7 +1148,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Can Grogu use the Force?",
-    "options": ["Yes", "No", "Sometimes", "Not yet"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Not yet"
+    ],
     "answerIndex": 0
   },
   {
@@ -716,7 +1161,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What weapon does Ahsoka Tano use?",
-    "options": ["Blaster", "Two lightsabers", "Bow", "Staff"],
+    "options": [
+      "Blaster",
+      "Two lightsabers",
+      "Bow",
+      "Staff"
+    ],
     "answerIndex": 1
   },
   {
@@ -724,7 +1174,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What color are Ahsoka's lightsabers?",
-    "options": ["Blue and green", "White", "Blue", "Green"],
+    "options": [
+      "Blue and green",
+      "White",
+      "Blue",
+      "Green"
+    ],
     "answerIndex": 1
   },
   {
@@ -732,7 +1187,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What species is Ahsoka?",
-    "options": ["Human", "Togruta", "Twi'lek", "Zabrak"],
+    "options": [
+      "Human",
+      "Togruta",
+      "Twi'lek",
+      "Zabrak"
+    ],
     "answerIndex": 1
   },
   {
@@ -740,7 +1200,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What planet do Wookiees come from?",
-    "options": ["Tatooine", "Kashyyyk", "Endor", "Naboo"],
+    "options": [
+      "Tatooine",
+      "Kashyyyk",
+      "Endor",
+      "Naboo"
+    ],
     "answerIndex": 1
   },
   {
@@ -748,7 +1213,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is a Padawan?",
-    "options": ["A master Jedi", "A Jedi in training", "A Sith", "A planet"],
+    "options": [
+      "A master Jedi",
+      "A Jedi in training",
+      "A Sith",
+      "A planet"
+    ],
     "answerIndex": 1
   },
   {
@@ -756,7 +1226,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What do you call a fully trained Jedi?",
-    "options": ["Master", "Jedi Knight", "Padawan", "Grandmaster"],
+    "options": [
+      "Master",
+      "Jedi Knight",
+      "Padawan",
+      "Grandmaster"
+    ],
     "answerIndex": 1
   },
   {
@@ -764,7 +1239,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is a lightsaber made of?",
-    "options": ["Metal", "Plasma/energy", "Light", "Crystal light"],
+    "options": [
+      "Metal",
+      "Plasma/energy",
+      "Light",
+      "Crystal light"
+    ],
     "answerIndex": 1
   },
   {
@@ -772,7 +1252,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Can a lightsaber cut through anything?",
-    "options": ["Yes", "No, some materials resist it", "Only metal", "Only organic things"],
+    "options": [
+      "Yes",
+      "No, some materials resist it",
+      "Only metal",
+      "Only organic things"
+    ],
     "answerIndex": 1
   },
   {
@@ -780,7 +1265,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Sarlacc?",
-    "options": ["A ship", "A desert monster", "A droid", "A weapon"],
+    "options": [
+      "A ship",
+      "A desert monster",
+      "A droid",
+      "A weapon"
+    ],
     "answerIndex": 1
   },
   {
@@ -788,7 +1278,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the Rancor?",
-    "options": ["A ship", "A large monster", "A droid", "A weapon"],
+    "options": [
+      "A ship",
+      "A large monster",
+      "A droid",
+      "A weapon"
+    ],
     "answerIndex": 1
   },
   {
@@ -796,7 +1291,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "Who owns the Rancor in Jabba's palace?",
-    "options": ["Boba Fett", "Jabba the Hutt", "Leia", "Han Solo"],
+    "options": [
+      "Boba Fett",
+      "Jabba the Hutt",
+      "Leia",
+      "Han Solo"
+    ],
     "answerIndex": 1
   },
   {
@@ -804,7 +1304,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Darth Vader's real first name?",
-    "options": ["Luke", "Anakin", "Ben", "Owen"],
+    "options": [
+      "Luke",
+      "Anakin",
+      "Ben",
+      "Owen"
+    ],
     "answerIndex": 1
   },
   {
@@ -812,7 +1317,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Padmé Amidala?",
-    "options": ["Queen then Senator", "Just a queen", "Just a senator", "Princess"],
+    "options": [
+      "Queen then Senator",
+      "Just a queen",
+      "Just a senator",
+      "Princess"
+    ],
     "answerIndex": 0
   },
   {
@@ -820,7 +1330,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who are Luke and Leia's mother?",
-    "options": ["Shmi", "Padmé", "Breha", "Mon Mothma"],
+    "options": [
+      "Shmi",
+      "Padmé",
+      "Breha",
+      "Mon Mothma"
+    ],
     "answerIndex": 1
   },
   {
@@ -828,7 +1343,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Obi-Wan's nickname for Anakin?",
-    "options": ["Padawan", "Young one", "Ani", "Skywalker"],
+    "options": [
+      "Padawan",
+      "Young one",
+      "Ani",
+      "Skywalker"
+    ],
     "answerIndex": 2
   },
   {
@@ -836,7 +1356,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Order 66?",
-    "options": ["Attack the Jedi", "Defend the Republic", "Retreat", "Protect the Emperor"],
+    "options": [
+      "Attack the Jedi",
+      "Defend the Republic",
+      "Retreat",
+      "Protect the Emperor"
+    ],
     "answerIndex": 0
   },
   {
@@ -844,7 +1369,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What council does Yoda lead?",
-    "options": ["Senate", "Jedi Council", "Republic Council", "War Council"],
+    "options": [
+      "Senate",
+      "Jedi Council",
+      "Republic Council",
+      "War Council"
+    ],
     "answerIndex": 1
   },
   {
@@ -852,7 +1382,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Separatist droid army leader's name?",
-    "options": ["Count Dooku", "General Grievous", "Darth Sidious", "Battle Droid"],
+    "options": [
+      "Count Dooku",
+      "General Grievous",
+      "Darth Sidious",
+      "Battle Droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -860,7 +1395,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Chancellor Palpatine's Sith name?",
-    "options": ["Darth Vader", "Darth Sidious", "Darth Tyranus", "Darth Maul"],
+    "options": [
+      "Darth Vader",
+      "Darth Sidious",
+      "Darth Tyranus",
+      "Darth Maul"
+    ],
     "answerIndex": 1
   },
   {
@@ -868,7 +1408,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Count Dooku's Sith name?",
-    "options": ["Darth Sidious", "Darth Vader", "Darth Tyranus", "Darth Maul"],
+    "options": [
+      "Darth Sidious",
+      "Darth Vader",
+      "Darth Tyranus",
+      "Darth Maul"
+    ],
     "answerIndex": 2
   },
   {
@@ -876,7 +1421,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Anakin's Padawan?",
-    "options": ["Luke", "Ahsoka Tano", "Obi-Wan", "No one"],
+    "options": [
+      "Luke",
+      "Ahsoka Tano",
+      "Obi-Wan",
+      "No one"
+    ],
     "answerIndex": 1
   },
   {
@@ -884,7 +1434,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the weapon of a Tusken Raider?",
-    "options": ["Blaster", "Gaderffii stick", "Spear", "Club"],
+    "options": [
+      "Blaster",
+      "Gaderffii stick",
+      "Spear",
+      "Club"
+    ],
     "answerIndex": 1
   },
   {
@@ -892,7 +1447,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Trade Federation blockading at the start of Episode I?",
-    "options": ["Tatooine", "Naboo", "Coruscant", "Alderaan"],
+    "options": [
+      "Tatooine",
+      "Naboo",
+      "Coruscant",
+      "Alderaan"
+    ],
     "answerIndex": 1
   },
   {
@@ -900,7 +1460,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Gungan city called?",
-    "options": ["Theed", "Otoh Gunga", "Gungan City", "Naboo City"],
+    "options": [
+      "Theed",
+      "Otoh Gunga",
+      "Gungan City",
+      "Naboo City"
+    ],
     "answerIndex": 1
   },
   {
@@ -908,7 +1473,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Jar Jar Binks?",
-    "options": ["Human", "Gungan", "Ewok", "Wookiee"],
+    "options": [
+      "Human",
+      "Gungan",
+      "Ewok",
+      "Wookiee"
+    ],
     "answerIndex": 1
   },
   {
@@ -916,7 +1486,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is a midi-chlorian?",
-    "options": ["A ship", "Microscopic life form in blood", "A weapon", "A planet"],
+    "options": [
+      "A ship",
+      "Microscopic life form in blood",
+      "A weapon",
+      "A planet"
+    ],
     "answerIndex": 1
   },
   {
@@ -924,7 +1499,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Anakin's pod racer number?",
-    "options": ["1", "7", "11", "The number varies"],
+    "options": [
+      "1",
+      "7",
+      "11",
+      "The number varies"
+    ],
     "answerIndex": 2
   },
   {
@@ -932,7 +1512,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who owns Anakin as a slave?",
-    "options": ["Jabba", "Watto", "A Hutt", "No one"],
+    "options": [
+      "Jabba",
+      "Watto",
+      "A Hutt",
+      "No one"
+    ],
     "answerIndex": 1
   },
   {
@@ -940,7 +1525,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What did young Anakin build?",
-    "options": ["A ship", "C-3PO", "A lightsaber", "A pod racer"],
+    "options": [
+      "A ship",
+      "C-3PO",
+      "A lightsaber",
+      "A pod racer"
+    ],
     "answerIndex": 1
   },
   {
@@ -948,7 +1538,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Clone Wars?",
-    "options": ["Civil war", "War with clones and droids", "Galactic war", "Rebellion"],
+    "options": [
+      "Civil war",
+      "War with clones and droids",
+      "Galactic war",
+      "Rebellion"
+    ],
     "answerIndex": 1
   },
   {
@@ -956,7 +1551,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who created the clone army?",
-    "options": ["Jedi", "Kaminoans", "Republic", "Palpatine secretly"],
+    "options": [
+      "Jedi",
+      "Kaminoans",
+      "Republic",
+      "Palpatine secretly"
+    ],
     "answerIndex": 3
   },
   {
@@ -964,7 +1564,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet are the clones created on?",
-    "options": ["Coruscant", "Kamino", "Geonosis", "Naboo"],
+    "options": [
+      "Coruscant",
+      "Kamino",
+      "Geonosis",
+      "Naboo"
+    ],
     "answerIndex": 1
   },
   {
@@ -972,7 +1577,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Jango Fett's son?",
-    "options": ["Boba Fett", "No son", "Rex", "Cody"],
+    "options": [
+      "Boba Fett",
+      "No son",
+      "Rex",
+      "Cody"
+    ],
     "answerIndex": 0
   },
   {
@@ -980,7 +1590,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is special about Boba Fett?",
-    "options": ["He's a Jedi", "Unaltered clone", "Force sensitive", "A droid"],
+    "options": [
+      "He's a Jedi",
+      "Unaltered clone",
+      "Force sensitive",
+      "A droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -988,7 +1603,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet has the droid factories?",
-    "options": ["Kamino", "Geonosis", "Mustafar", "Utapau"],
+    "options": [
+      "Kamino",
+      "Geonosis",
+      "Mustafar",
+      "Utapau"
+    ],
     "answerIndex": 1
   },
   {
@@ -996,7 +1616,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the first battle of the Clone Wars?",
-    "options": ["Battle of Naboo", "Battle of Geonosis", "Battle of Coruscant", "Battle of Kamino"],
+    "options": [
+      "Battle of Naboo",
+      "Battle of Geonosis",
+      "Battle of Coruscant",
+      "Battle of Kamino"
+    ],
     "answerIndex": 1
   },
   {
@@ -1004,7 +1629,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who killed Qui-Gon Jinn?",
-    "options": ["Count Dooku", "General Grievous", "Darth Maul", "Darth Vader"],
+    "options": [
+      "Count Dooku",
+      "General Grievous",
+      "Darth Maul",
+      "Darth Vader"
+    ],
     "answerIndex": 2
   },
   {
@@ -1012,7 +1642,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who killed Darth Maul in Episode I?",
-    "options": ["Qui-Gon", "Obi-Wan", "Anakin", "Yoda"],
+    "options": [
+      "Qui-Gon",
+      "Obi-Wan",
+      "Anakin",
+      "Yoda"
+    ],
     "answerIndex": 1
   },
   {
@@ -1020,7 +1655,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Rule of Two?",
-    "options": ["Two Jedi", "Only two Sith at a time", "Two lightsabers", "Two apprentices"],
+    "options": [
+      "Two Jedi",
+      "Only two Sith at a time",
+      "Two lightsabers",
+      "Two apprentices"
+    ],
     "answerIndex": 1
   },
   {
@@ -1028,7 +1668,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who are the two Sith in Episode I?",
-    "options": ["Sidious and Vader", "Sidious and Maul", "Sidious and Tyranus", "Maul and Tyranus"],
+    "options": [
+      "Sidious and Vader",
+      "Sidious and Maul",
+      "Sidious and Tyranus",
+      "Maul and Tyranus"
+    ],
     "answerIndex": 1
   },
   {
@@ -1036,7 +1681,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet is the Wookiee homeworld?",
-    "options": ["Endor", "Kashyyyk", "Tatooine", "Hoth"],
+    "options": [
+      "Endor",
+      "Kashyyyk",
+      "Tatooine",
+      "Hoth"
+    ],
     "answerIndex": 1
   },
   {
@@ -1044,7 +1694,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Where does Anakin fight Obi-Wan?",
-    "options": ["Tatooine", "Mustafar", "Coruscant", "Geonosis"],
+    "options": [
+      "Tatooine",
+      "Mustafar",
+      "Coruscant",
+      "Geonosis"
+    ],
     "answerIndex": 1
   },
   {
@@ -1052,7 +1707,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet is covered in lava?",
-    "options": ["Tatooine", "Mustafar", "Geonosis", "Sullust"],
+    "options": [
+      "Tatooine",
+      "Mustafar",
+      "Geonosis",
+      "Sullust"
+    ],
     "answerIndex": 1
   },
   {
@@ -1060,7 +1720,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "How does Anakin get his suit?",
-    "options": ["Born with it", "Badly burned", "Fashion choice", "Gift"],
+    "options": [
+      "Born with it",
+      "Badly burned",
+      "Fashion choice",
+      "Gift"
+    ],
     "answerIndex": 1
   },
   {
@@ -1068,7 +1733,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who saves Anakin on Mustafar?",
-    "options": ["Obi-Wan", "Palpatine", "Padmé", "Yoda"],
+    "options": [
+      "Obi-Wan",
+      "Palpatine",
+      "Padmé",
+      "Yoda"
+    ],
     "answerIndex": 1
   },
   {
@@ -1076,7 +1746,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who adopts Leia?",
-    "options": ["Obi-Wan", "Organa family", "Owen and Beru", "Yoda"],
+    "options": [
+      "Obi-Wan",
+      "Organa family",
+      "Owen and Beru",
+      "Yoda"
+    ],
     "answerIndex": 1
   },
   {
@@ -1084,7 +1759,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who raises Luke?",
-    "options": ["Obi-Wan", "Yoda", "Owen and Beru Lars", "Bail Organa"],
+    "options": [
+      "Obi-Wan",
+      "Yoda",
+      "Owen and Beru Lars",
+      "Bail Organa"
+    ],
     "answerIndex": 2
   },
   {
@@ -1092,7 +1772,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Leia's fake last name?",
-    "options": ["Skywalker", "Organa", "Amidala", "Solo"],
+    "options": [
+      "Skywalker",
+      "Organa",
+      "Amidala",
+      "Solo"
+    ],
     "answerIndex": 1
   },
   {
@@ -1100,7 +1785,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What does the Empire replace the Republic?",
-    "options": ["Democracy", "Dictatorship", "Monarchy", "Council"],
+    "options": [
+      "Democracy",
+      "Dictatorship",
+      "Monarchy",
+      "Council"
+    ],
     "answerIndex": 1
   },
   {
@@ -1108,7 +1798,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who destroys the first Death Star?",
-    "options": ["Han Solo", "Luke Skywalker", "Leia", "Obi-Wan"],
+    "options": [
+      "Han Solo",
+      "Luke Skywalker",
+      "Leia",
+      "Obi-Wan"
+    ],
     "answerIndex": 1
   },
   {
@@ -1116,7 +1811,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Rebel base on Hoth called?",
-    "options": ["Ice Base", "Echo Base", "Hoth Base", "Cold Base"],
+    "options": [
+      "Ice Base",
+      "Echo Base",
+      "Hoth Base",
+      "Cold Base"
+    ],
     "answerIndex": 1
   },
   {
@@ -1124,7 +1824,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What does AT-AT stand for?",
-    "options": ["Armed Terrain Armored Transport", "All Terrain Armored Transport", "Attack Transport Armored Tank", "All Terrain Attack Transport"],
+    "options": [
+      "Armed Terrain Armored Transport",
+      "All Terrain Armored Transport",
+      "Attack Transport Armored Tank",
+      "All Terrain Attack Transport"
+    ],
     "answerIndex": 1
   },
   {
@@ -1132,7 +1837,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What creature attacks Luke on Hoth?",
-    "options": ["Tauntaun", "Wampa", "Yeti", "Ice Monster"],
+    "options": [
+      "Tauntaun",
+      "Wampa",
+      "Yeti",
+      "Ice Monster"
+    ],
     "answerIndex": 1
   },
   {
@@ -1140,7 +1850,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who appears as a ghost to Luke on Hoth?",
-    "options": ["Yoda", "Anakin", "Obi-Wan", "Qui-Gon"],
+    "options": [
+      "Yoda",
+      "Anakin",
+      "Obi-Wan",
+      "Qui-Gon"
+    ],
     "answerIndex": 2
   },
   {
@@ -1148,7 +1863,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What city is in the clouds?",
-    "options": ["Sky City", "Cloud City", "Bespin", "Mining Colony"],
+    "options": [
+      "Sky City",
+      "Cloud City",
+      "Bespin",
+      "Mining Colony"
+    ],
     "answerIndex": 1
   },
   {
@@ -1156,7 +1876,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who runs Cloud City?",
-    "options": ["Han Solo", "Lando Calrissian", "Boba Fett", "Vader"],
+    "options": [
+      "Han Solo",
+      "Lando Calrissian",
+      "Boba Fett",
+      "Vader"
+    ],
     "answerIndex": 1
   },
   {
@@ -1164,7 +1889,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What happens to Han Solo at the end of Empire?",
-    "options": ["Dies", "Frozen in carbonite", "Escapes", "Captured"],
+    "options": [
+      "Dies",
+      "Frozen in carbonite",
+      "Escapes",
+      "Captured"
+    ],
     "answerIndex": 1
   },
   {
@@ -1172,7 +1902,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who takes Han Solo in carbonite?",
-    "options": ["Vader", "Boba Fett", "Jabba", "Stormtroopers"],
+    "options": [
+      "Vader",
+      "Boba Fett",
+      "Jabba",
+      "Stormtroopers"
+    ],
     "answerIndex": 1
   },
   {
@@ -1180,7 +1915,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Where does Boba Fett take Han?",
-    "options": ["Death Star", "Jabba's Palace", "Tatooine prison", "Empire"],
+    "options": [
+      "Death Star",
+      "Jabba's Palace",
+      "Tatooine prison",
+      "Empire"
+    ],
     "answerIndex": 1
   },
   {
@@ -1188,7 +1928,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who infiltrates Jabba's palace as a bounty hunter?",
-    "options": ["Luke", "Leia", "Lando", "Chewie"],
+    "options": [
+      "Luke",
+      "Leia",
+      "Lando",
+      "Chewie"
+    ],
     "answerIndex": 1
   },
   {
@@ -1196,7 +1941,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who kills Jabba the Hutt?",
-    "options": ["Luke", "Han", "Leia", "Chewbacca"],
+    "options": [
+      "Luke",
+      "Han",
+      "Leia",
+      "Chewbacca"
+    ],
     "answerIndex": 2
   },
   {
@@ -1204,7 +1954,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the second Death Star's status?",
-    "options": ["Complete", "Under construction", "Destroyed", "Abandoned"],
+    "options": [
+      "Complete",
+      "Under construction",
+      "Destroyed",
+      "Abandoned"
+    ],
     "answerIndex": 1
   },
   {
@@ -1212,7 +1967,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What moon has the shield generator?",
-    "options": ["Endor", "Yavin", "Hoth", "Tatooine's moon"],
+    "options": [
+      "Endor",
+      "Yavin",
+      "Hoth",
+      "Tatooine's moon"
+    ],
     "answerIndex": 0
   },
   {
@@ -1220,7 +1980,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who helps destroy the shield generator?",
-    "options": ["Ewoks", "Wookiees", "Gungans", "Jawas"],
+    "options": [
+      "Ewoks",
+      "Wookiees",
+      "Gungans",
+      "Jawas"
+    ],
     "answerIndex": 0
   },
   {
@@ -1228,7 +1993,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who redeems Darth Vader?",
-    "options": ["Leia", "Luke", "Obi-Wan", "Yoda"],
+    "options": [
+      "Leia",
+      "Luke",
+      "Obi-Wan",
+      "Yoda"
+    ],
     "answerIndex": 1
   },
   {
@@ -1236,7 +2006,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who kills Emperor Palpatine in Return of the Jedi?",
-    "options": ["Luke", "Vader", "Leia", "No one"],
+    "options": [
+      "Luke",
+      "Vader",
+      "Leia",
+      "No one"
+    ],
     "answerIndex": 1
   },
   {
@@ -1244,7 +2019,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who destroys the second Death Star?",
-    "options": ["Luke", "Lando", "Han", "Wedge"],
+    "options": [
+      "Luke",
+      "Lando",
+      "Han",
+      "Wedge"
+    ],
     "answerIndex": 1
   },
   {
@@ -1252,7 +2032,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What happens to Anakin at the end of Return of the Jedi?",
-    "options": ["Lives", "Dies redeemed", "Stays evil", "Disappears"],
+    "options": [
+      "Lives",
+      "Dies redeemed",
+      "Stays evil",
+      "Disappears"
+    ],
     "answerIndex": 1
   },
   {
@@ -1260,7 +2045,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who are the Force ghosts at the end?",
-    "options": ["Obi-Wan, Yoda, Anakin", "Just Obi-Wan", "Yoda and Qui-Gon", "All the Jedi"],
+    "options": [
+      "Obi-Wan, Yoda, Anakin",
+      "Just Obi-Wan",
+      "Yoda and Qui-Gon",
+      "All the Jedi"
+    ],
     "answerIndex": 0
   },
   {
@@ -1268,7 +2058,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Kylo Ren's weapon?",
-    "options": ["Normal lightsaber", "Crossguard lightsaber", "Double-bladed", "No lightsaber"],
+    "options": [
+      "Normal lightsaber",
+      "Crossguard lightsaber",
+      "Double-bladed",
+      "No lightsaber"
+    ],
     "answerIndex": 1
   },
   {
@@ -1276,23 +2071,25 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What makes Kylo's lightsaber special?",
-    "options": ["It's red", "Unstable with crossguards", "Very long", "Double blade"],
+    "options": [
+      "It's red",
+      "Unstable with crossguards",
+      "Very long",
+      "Double blade"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_m_0061",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "Who trained Kylo Ren?",
-    "options": ["Luke Skywalker", "Snoke", "Both Luke then Snoke", "Han Solo"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_m_0062",
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Starkiller Base?",
-    "options": ["A ship", "Planet weapon", "Space station", "Death Star 3"],
+    "options": [
+      "A ship",
+      "Planet weapon",
+      "Space station",
+      "Death Star 3"
+    ],
     "answerIndex": 1
   },
   {
@@ -1300,7 +2097,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What does Starkiller Base destroy?",
-    "options": ["One planet", "Multiple planets", "A sun", "Moons"],
+    "options": [
+      "One planet",
+      "Multiple planets",
+      "A sun",
+      "Moons"
+    ],
     "answerIndex": 1
   },
   {
@@ -1308,7 +2110,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who destroys Starkiller Base?",
-    "options": ["Rey", "Poe and resistance", "Luke", "Kylo"],
+    "options": [
+      "Rey",
+      "Poe and resistance",
+      "Luke",
+      "Kylo"
+    ],
     "answerIndex": 1
   },
   {
@@ -1316,7 +2123,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What happens to Han Solo in Force Awakens?",
-    "options": ["Retires", "Dies", "Captured", "Escapes"],
+    "options": [
+      "Retires",
+      "Dies",
+      "Captured",
+      "Escapes"
+    ],
     "answerIndex": 1
   },
   {
@@ -1324,7 +2136,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who kills Han Solo?",
-    "options": ["Snoke", "Kylo Ren", "Stormtrooper", "Hux"],
+    "options": [
+      "Snoke",
+      "Kylo Ren",
+      "Stormtrooper",
+      "Hux"
+    ],
     "answerIndex": 1
   },
   {
@@ -1332,7 +2149,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Where does Rey find Luke?",
-    "options": ["Tatooine", "Dagobah", "Ahch-To", "Jakku"],
+    "options": [
+      "Tatooine",
+      "Dagobah",
+      "Ahch-To",
+      "Jakku"
+    ],
     "answerIndex": 2
   },
   {
@@ -1340,7 +2162,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Luke doing when Rey finds him?",
-    "options": ["Training", "Hiding in exile", "Fighting", "Meditating"],
+    "options": [
+      "Training",
+      "Hiding in exile",
+      "Fighting",
+      "Meditating"
+    ],
     "answerIndex": 1
   },
   {
@@ -1348,7 +2175,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What creatures live on Luke's island?",
-    "options": ["Ewoks", "Porgs", "Wookiees", "Jawas"],
+    "options": [
+      "Ewoks",
+      "Porgs",
+      "Wookiees",
+      "Jawas"
+    ],
     "answerIndex": 1
   },
   {
@@ -1356,7 +2188,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who are the Praetorian Guards?",
-    "options": ["Stormtroopers", "Snoke's elite guards", "Kylo's guards", "First Order soldiers"],
+    "options": [
+      "Stormtroopers",
+      "Snoke's elite guards",
+      "Kylo's guards",
+      "First Order soldiers"
+    ],
     "answerIndex": 1
   },
   {
@@ -1364,7 +2201,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who kills Supreme Leader Snoke?",
-    "options": ["Rey", "Luke", "Kylo Ren", "Hux"],
+    "options": [
+      "Rey",
+      "Luke",
+      "Kylo Ren",
+      "Hux"
+    ],
     "answerIndex": 2
   },
   {
@@ -1372,7 +2214,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet has the battle with AT-M6 walkers?",
-    "options": ["Hoth", "Endor", "Crait", "Tatooine"],
+    "options": [
+      "Hoth",
+      "Endor",
+      "Crait",
+      "Tatooine"
+    ],
     "answerIndex": 2
   },
   {
@@ -1380,7 +2227,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is special about Crait?",
-    "options": ["Ice planet", "Salt planet with red soil", "Desert", "Ocean world"],
+    "options": [
+      "Ice planet",
+      "Salt planet with red soil",
+      "Desert",
+      "Ocean world"
+    ],
     "answerIndex": 1
   },
   {
@@ -1388,7 +2240,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "How does Luke appear on Crait?",
-    "options": ["He flies there", "Force projection", "Hologram", "He doesn't"],
+    "options": [
+      "He flies there",
+      "Force projection",
+      "Hologram",
+      "He doesn't"
+    ],
     "answerIndex": 1
   },
   {
@@ -1396,7 +2253,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What happens to Luke at the end of Last Jedi?",
-    "options": ["Lives", "Becomes one with Force", "captured", "Escapes"],
+    "options": [
+      "Lives",
+      "Becomes one with Force",
+      "captured",
+      "Escapes"
+    ],
     "answerIndex": 1
   },
   {
@@ -1404,7 +2266,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who leads the First Order after Snoke?",
-    "options": ["Hux", "Kylo Ren", "Phasma", "Pryde"],
+    "options": [
+      "Hux",
+      "Kylo Ren",
+      "Phasma",
+      "Pryde"
+    ],
     "answerIndex": 1
   },
   {
@@ -1412,7 +2279,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is revealed to be Palpatine's granddaughter?",
-    "options": ["Leia", "Rey", "Jannah", "No one"],
+    "options": [
+      "Leia",
+      "Rey",
+      "Jannah",
+      "No one"
+    ],
     "answerIndex": 1
   },
   {
@@ -1420,7 +2292,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who returns in Rise of Skywalker?",
-    "options": ["Vader", "Emperor Palpatine", "Snoke", "Maul"],
+    "options": [
+      "Vader",
+      "Emperor Palpatine",
+      "Snoke",
+      "Maul"
+    ],
     "answerIndex": 1
   },
   {
@@ -1428,7 +2305,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Palpatine's secret fleet called?",
-    "options": ["Final Order", "First Order", "Empire", "Sith Fleet"],
+    "options": [
+      "Final Order",
+      "First Order",
+      "Empire",
+      "Sith Fleet"
+    ],
     "answerIndex": 0
   },
   {
@@ -1436,7 +2318,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Where is Palpatine hiding?",
-    "options": ["Death Star", "Exegol", "Coruscant", "Mustafar"],
+    "options": [
+      "Death Star",
+      "Exegol",
+      "Coruscant",
+      "Mustafar"
+    ],
     "answerIndex": 1
   },
   {
@@ -1444,7 +2331,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What does Rey do at the end of Rise of Skywalker?",
-    "options": ["Dies", "Lives and takes Skywalker name", "Becomes a Sith", "Disappears"],
+    "options": [
+      "Dies",
+      "Lives and takes Skywalker name",
+      "Becomes a Sith",
+      "Disappears"
+    ],
     "answerIndex": 1
   },
   {
@@ -1452,7 +2344,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who helps Rey defeat Palpatine?",
-    "options": ["Kylo", "Spirits of past Jedi", "Finn", "Poe"],
+    "options": [
+      "Kylo",
+      "Spirits of past Jedi",
+      "Finn",
+      "Poe"
+    ],
     "answerIndex": 1
   },
   {
@@ -1460,7 +2357,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Ben Solo's fate?",
-    "options": ["Lives", "Dies saving Rey", "Stays evil", "Captured"],
+    "options": [
+      "Lives",
+      "Dies saving Rey",
+      "Stays evil",
+      "Captured"
+    ],
     "answerIndex": 1
   },
   {
@@ -1468,7 +2370,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Mandalorian's real name?",
-    "options": ["Boba", "Din Djarin", "Mando", "Never revealed"],
+    "options": [
+      "Boba",
+      "Din Djarin",
+      "Mando",
+      "Never revealed"
+    ],
     "answerIndex": 1
   },
   {
@@ -1476,7 +2383,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Mandalorian's ship called?",
-    "options": ["Razor Crest", "Slave I", "Falcon", "Star Cruiser"],
+    "options": [
+      "Razor Crest",
+      "Slave I",
+      "Falcon",
+      "Star Cruiser"
+    ],
     "answerIndex": 0
   },
   {
@@ -1484,7 +2396,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What weapon does the Mandalorian use?",
-    "options": ["Lightsaber", "Blaster and various weapons", "Bowcaster", "Staff"],
+    "options": [
+      "Lightsaber",
+      "Blaster and various weapons",
+      "Bowcaster",
+      "Staff"
+    ],
     "answerIndex": 1
   },
   {
@@ -1492,7 +2409,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Grogu's age?",
-    "options": ["5 years old", "10 years old", "50 years old", "100 years old"],
+    "options": [
+      "5 years old",
+      "10 years old",
+      "50 years old",
+      "100 years old"
+    ],
     "answerIndex": 2
   },
   {
@@ -1500,7 +2422,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Darksaber?",
-    "options": ["Red lightsaber", "Black-bladed lightsaber", "Double blade", "Broken saber"],
+    "options": [
+      "Red lightsaber",
+      "Black-bladed lightsaber",
+      "Double blade",
+      "Broken saber"
+    ],
     "answerIndex": 1
   },
   {
@@ -1508,7 +2435,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who created the Darksaber?",
-    "options": ["Sith", "First Mandalorian Jedi", "Palpatine", "Darth Maul"],
+    "options": [
+      "Sith",
+      "First Mandalorian Jedi",
+      "Palpatine",
+      "Darth Maul"
+    ],
     "answerIndex": 1
   },
   {
@@ -1516,23 +2448,25 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What material can resist lightsabers?",
-    "options": ["Nothing", "Beskar", "Durasteel", "Cortosis"],
+    "options": [
+      "Nothing",
+      "Beskar",
+      "Durasteel",
+      "Cortosis"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_m_0091",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What is special about Beskar?",
-    "options": ["Lightsaber resistant", "Very strong", "Mandalorian metal", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_m_0092",
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who takes Grogu to train him?",
-    "options": ["Yoda", "Ahsoka", "Luke Skywalker", "Mace Windu"],
+    "options": [
+      "Yoda",
+      "Ahsoka",
+      "Luke Skywalker",
+      "Mace Windu"
+    ],
     "answerIndex": 2
   },
   {
@@ -1540,7 +2474,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Boba Fett's ship called?",
-    "options": ["Slave I", "Slave II", "Bounty Hunter", "Firespray"],
+    "options": [
+      "Slave I",
+      "Slave II",
+      "Bounty Hunter",
+      "Firespray"
+    ],
     "answerIndex": 0
   },
   {
@@ -1548,7 +2487,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Fennec Shand?",
-    "options": ["Jedi", "Assassin", "Pilot", "Droid"],
+    "options": [
+      "Jedi",
+      "Assassin",
+      "Pilot",
+      "Droid"
+    ],
     "answerIndex": 1
   },
   {
@@ -1556,7 +2500,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What color are Ahsoka Tano's lightsabers originally?",
-    "options": ["Green", "Blue", "White", "Yellow"],
+    "options": [
+      "Green",
+      "Blue",
+      "White",
+      "Yellow"
+    ],
     "answerIndex": 1
   },
   {
@@ -1564,7 +2513,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Why are Ahsoka's sabers white later?",
-    "options": ["She painted them", "Purified corrupted crystals", "New crystals", "Gift from Anakin"],
+    "options": [
+      "She painted them",
+      "Purified corrupted crystals",
+      "New crystals",
+      "Gift from Anakin"
+    ],
     "answerIndex": 1
   },
   {
@@ -1572,7 +2526,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What species is Grand Admiral Thrawn?",
-    "options": ["Human", "Chiss", "Twi'lek", "Zabrak"],
+    "options": [
+      "Human",
+      "Chiss",
+      "Twi'lek",
+      "Zabrak"
+    ],
     "answerIndex": 1
   },
   {
@@ -1580,7 +2539,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What color is Thrawn's skin?",
-    "options": ["Red", "Blue", "Green", "Gray"],
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Gray"
+    ],
     "answerIndex": 1
   },
   {
@@ -1588,7 +2552,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What are kyber crystals?",
-    "options": ["Jewelry", "Power source for lightsabers", "Currency", "Decorations"],
+    "options": [
+      "Jewelry",
+      "Power source for lightsabers",
+      "Currency",
+      "Decorations"
+    ],
     "answerIndex": 1
   },
   {
@@ -1596,7 +2565,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What determines a lightsaber's color?",
-    "options": ["Random", "The kyber crystal and Force connection", "User's choice", "Weapon type"],
+    "options": [
+      "Random",
+      "The kyber crystal and Force connection",
+      "User's choice",
+      "Weapon type"
+    ],
     "answerIndex": 1
   },
   {
@@ -1604,7 +2578,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What year was the first Star Wars movie released?",
-    "options": ["1975", "1976", "1977", "1978"],
+    "options": [
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
     "answerIndex": 2
   },
   {
@@ -1612,7 +2591,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What was the original title of A New Hope?",
-    "options": ["Star Wars Episode IV", "Star Wars", "A New Hope", "The Star Wars"],
+    "options": [
+      "Star Wars Episode IV",
+      "Star Wars",
+      "A New Hope",
+      "The Star Wars"
+    ],
     "answerIndex": 1
   },
   {
@@ -1620,7 +2604,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who created Star Wars?",
-    "options": ["Steven Spielberg", "George Lucas", "J.J. Abrams", "James Cameron"],
+    "options": [
+      "Steven Spielberg",
+      "George Lucas",
+      "J.J. Abrams",
+      "James Cameron"
+    ],
     "answerIndex": 1
   },
   {
@@ -1628,7 +2617,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Darth Vader's full Sith title?",
-    "options": ["Lord Vader", "Darth Vader, Dark Lord of the Sith", "Sith Lord Vader", "Supreme Commander Vader"],
+    "options": [
+      "Lord Vader",
+      "Darth Vader, Dark Lord of the Sith",
+      "Sith Lord Vader",
+      "Supreme Commander Vader"
+    ],
     "answerIndex": 1
   },
   {
@@ -1636,23 +2630,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How many midi-chlorians does Anakin have?",
-    "options": ["15,000", "20,000", "Over 20,000", "10,000"],
+    "options": [
+      "15,000",
+      "20,000",
+      "Over 20,000",
+      "10,000"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "starwars_h_0006",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is Obi-Wan's fake name on Tatooine?",
-    "options": ["Ben", "Ben Kenobi", "Old Ben", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0007",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Millennium Falcon's model?",
-    "options": ["X-70", "YT-1300", "YT-2400", "YT-1000"],
+    "options": [
+      "X-70",
+      "YT-1300",
+      "YT-2400",
+      "YT-1000"
+    ],
     "answerIndex": 1
   },
   {
@@ -1660,7 +2656,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Kessel Run distance Han claims?",
-    "options": ["Less than 12 parsecs", "Less than 14 parsecs", "10 parsecs", "Less than 15 parsecs"],
+    "options": [
+      "Less than 12 parsecs",
+      "Less than 14 parsecs",
+      "10 parsecs",
+      "Less than 15 parsecs"
+    ],
     "answerIndex": 0
   },
   {
@@ -1668,7 +2669,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is a parsec?",
-    "options": ["Time measurement", "Distance measurement", "Speed measurement", "Both time and distance"],
+    "options": [
+      "Time measurement",
+      "Distance measurement",
+      "Speed measurement",
+      "Both time and distance"
+    ],
     "answerIndex": 1
   },
   {
@@ -1676,7 +2682,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How many forms of lightsaber combat are there?",
-    "options": ["5", "7", "10", "12"],
+    "options": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
     "answerIndex": 1
   },
   {
@@ -1684,7 +2695,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Obi-Wan's lightsaber form?",
-    "options": ["Form I", "Form III (Soresu)", "Form V", "Form VII"],
+    "options": [
+      "Form I",
+      "Form III (Soresu)",
+      "Form V",
+      "Form VII"
+    ],
     "answerIndex": 1
   },
   {
@@ -1692,7 +2708,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Anakin's lightsaber form?",
-    "options": ["Form IV", "Form V (Djem So)", "Form VII", "Form III"],
+    "options": [
+      "Form IV",
+      "Form V (Djem So)",
+      "Form VII",
+      "Form III"
+    ],
     "answerIndex": 1
   },
   {
@@ -1700,7 +2721,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Darth Maul's lightsaber form?",
-    "options": ["Form VII (Juyo)", "Form VI", "Form V", "Form IV"],
+    "options": [
+      "Form VII (Juyo)",
+      "Form VI",
+      "Form V",
+      "Form IV"
+    ],
     "answerIndex": 0
   },
   {
@@ -1708,7 +2734,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the most aggressive lightsaber form?",
-    "options": ["Form V", "Form VI", "Form VII (Juyo/Vaapad)", "Form IV"],
+    "options": [
+      "Form V",
+      "Form VI",
+      "Form VII (Juyo/Vaapad)",
+      "Form IV"
+    ],
     "answerIndex": 2
   },
   {
@@ -1716,7 +2747,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who invented Form VII Vaapad?",
-    "options": ["Yoda", "Mace Windu", "Anakin", "Obi-Wan"],
+    "options": [
+      "Yoda",
+      "Mace Windu",
+      "Anakin",
+      "Obi-Wan"
+    ],
     "answerIndex": 1
   },
   {
@@ -1724,7 +2760,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Jedi Code's first line?",
-    "options": ["There is no emotion", "Peace is a lie", "A Jedi uses the Force", "I am one with the Force"],
+    "options": [
+      "There is no emotion",
+      "Peace is a lie",
+      "A Jedi uses the Force",
+      "I am one with the Force"
+    ],
     "answerIndex": 0
   },
   {
@@ -1732,7 +2773,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Sith Code's first line?",
-    "options": ["There is no peace", "Peace is a lie", "Through passion I gain strength", "The dark side is power"],
+    "options": [
+      "There is no peace",
+      "Peace is a lie",
+      "Through passion I gain strength",
+      "The dark side is power"
+    ],
     "answerIndex": 1
   },
   {
@@ -1740,7 +2786,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How many members are on the Jedi Council?",
-    "options": ["10", "12", "15", "20"],
+    "options": [
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
     "answerIndex": 1
   },
   {
@@ -1748,7 +2799,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What planet is the Jedi Temple on?",
-    "options": ["Naboo", "Coruscant", "Alderaan", "Chandrila"],
+    "options": [
+      "Naboo",
+      "Coruscant",
+      "Alderaan",
+      "Chandrila"
+    ],
     "answerIndex": 1
   },
   {
@@ -1756,7 +2812,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What Sith temple is under the Jedi Temple?",
-    "options": ["None", "Ancient Sith shrine", "Darth Bane's tomb", "Palpatine's lair"],
+    "options": [
+      "None",
+      "Ancient Sith shrine",
+      "Darth Bane's tomb",
+      "Palpatine's lair"
+    ],
     "answerIndex": 1
   },
   {
@@ -1764,7 +2825,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Galactic Republic's capital?",
-    "options": ["Naboo", "Alderaan", "Coruscant", "Chandrila"],
+    "options": [
+      "Naboo",
+      "Alderaan",
+      "Coruscant",
+      "Chandrila"
+    ],
     "answerIndex": 2
   },
   {
@@ -1772,7 +2838,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Senate building called?",
-    "options": ["The Senate", "Senate Rotunda", "Republic Tower", "Government Plaza"],
+    "options": [
+      "The Senate",
+      "Senate Rotunda",
+      "Republic Tower",
+      "Government Plaza"
+    ],
     "answerIndex": 1
   },
   {
@@ -1780,7 +2851,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How many levels does Coruscant have?",
-    "options": ["1000", "5000", "Thousands", "Unknown exact number"],
+    "options": [
+      "1000",
+      "5000",
+      "Thousands",
+      "Unknown exact number"
+    ],
     "answerIndex": 3
   },
   {
@@ -1788,7 +2864,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the lowest level of Coruscant called?",
-    "options": ["The Underground", "Level 0", "The Underworld", "The Depths"],
+    "options": [
+      "The Underground",
+      "Level 0",
+      "The Underworld",
+      "The Depths"
+    ],
     "answerIndex": 2
   },
   {
@@ -1796,7 +2877,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What species is Yoda?",
-    "options": ["Unknown", "Yoda species", "Ancient species", "The species has no name"],
+    "options": [
+      "Unknown",
+      "Yoda species",
+      "Ancient species",
+      "The species has no name"
+    ],
     "answerIndex": 0
   },
   {
@@ -1804,7 +2890,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How old is Yoda when he dies?",
-    "options": ["800", "850", "900", "950"],
+    "options": [
+      "800",
+      "850",
+      "900",
+      "950"
+    ],
     "answerIndex": 2
   },
   {
@@ -1812,7 +2903,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who trained Yoda?",
-    "options": ["No one", "Unknown ancient Jedi", "N'Kata Del Gormo", "Not revealed in films"],
+    "options": [
+      "No one",
+      "Unknown ancient Jedi",
+      "N'Kata Del Gormo",
+      "Not revealed in films"
+    ],
     "answerIndex": 3
   },
   {
@@ -1820,15 +2916,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Count Dooku's first name?",
-    "options": ["Christopher", "Dooku", "His title IS Count", "Never revealed"],
-    "answerIndex": 2
-  },
-  {
-    "id": "starwars_h_0029",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "Who trained Count Dooku?",
-    "options": ["Palpatine", "Yoda", "Both Yoda then Palpatine", "Qui-Gon"],
+    "options": [
+      "Christopher",
+      "Dooku",
+      "His title IS Count",
+      "Never revealed"
+    ],
     "answerIndex": 2
   },
   {
@@ -1836,7 +2929,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who did Count Dooku train?",
-    "options": ["Anakin", "Qui-Gon Jinn", "Obi-Wan", "General Grievous"],
+    "options": [
+      "Anakin",
+      "Qui-Gon Jinn",
+      "Obi-Wan",
+      "General Grievous"
+    ],
     "answerIndex": 1
   },
   {
@@ -1844,7 +2942,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of Dooku's lightsaber hilt style?",
-    "options": ["Straight", "Curved", "Double", "Standard"],
+    "options": [
+      "Straight",
+      "Curved",
+      "Double",
+      "Standard"
+    ],
     "answerIndex": 1
   },
   {
@@ -1852,7 +2955,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What species is Darth Maul?",
-    "options": ["Sith Pureblood", "Zabrak", "Dathomirian", "Nightbrother"],
+    "options": [
+      "Sith Pureblood",
+      "Zabrak",
+      "Dathomirian",
+      "Nightbrother"
+    ],
     "answerIndex": 1
   },
   {
@@ -1860,7 +2968,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What planet is Darth Maul from?",
-    "options": ["Iridonia", "Dathomir", "Mustafar", "Korriban"],
+    "options": [
+      "Iridonia",
+      "Dathomir",
+      "Mustafar",
+      "Korriban"
+    ],
     "answerIndex": 1
   },
   {
@@ -1868,7 +2981,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Darth Maul's real name?",
-    "options": ["Maul", "Just Maul", "Never revealed", "Maul is his birth name"],
+    "options": [
+      "Maul",
+      "Just Maul",
+      "Never revealed",
+      "Maul is his birth name"
+    ],
     "answerIndex": 1
   },
   {
@@ -1876,7 +2994,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who trained Darth Maul?",
-    "options": ["Darth Sidious", "Count Dooku", "Darth Plagueis", "Mother Talzin"],
+    "options": [
+      "Darth Sidious",
+      "Count Dooku",
+      "Darth Plagueis",
+      "Mother Talzin"
+    ],
     "answerIndex": 0
   },
   {
@@ -1884,7 +3007,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is General Grievous's species originally?",
-    "options": ["Droid", "Kaleesh", "Cyborg species", "Unknown"],
+    "options": [
+      "Droid",
+      "Kaleesh",
+      "Cyborg species",
+      "Unknown"
+    ],
     "answerIndex": 1
   },
   {
@@ -1892,7 +3020,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How did Grievous become a cyborg?",
-    "options": ["Born that way", "Accident", "Chosen modification", "Ship crash arranged by Dooku"],
+    "options": [
+      "Born that way",
+      "Accident",
+      "Chosen modification",
+      "Ship crash arranged by Dooku"
+    ],
     "answerIndex": 3
   },
   {
@@ -1900,7 +3033,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Can General Grievous use the Force?",
-    "options": ["Yes", "No", "Partially", "With technology"],
+    "options": [
+      "Yes",
+      "No",
+      "Partially",
+      "With technology"
+    ],
     "answerIndex": 1
   },
   {
@@ -1908,7 +3046,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who killed General Grievous?",
-    "options": ["Anakin", "Obi-Wan Kenobi", "Yoda", "Clone troopers"],
+    "options": [
+      "Anakin",
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "Clone troopers"
+    ],
     "answerIndex": 1
   },
   {
@@ -1916,7 +3059,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What planet does Obi-Wan kill Grievous on?",
-    "options": ["Geonosis", "Mustafar", "Utapau", "Mygeeto"],
+    "options": [
+      "Geonosis",
+      "Mustafar",
+      "Utapau",
+      "Mygeeto"
+    ],
     "answerIndex": 2
   },
   {
@@ -1924,7 +3072,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the Clone Wars animated series creator?",
-    "options": ["George Lucas", "Dave Filoni", "J.J. Abrams", "Jon Favreau"],
+    "options": [
+      "George Lucas",
+      "Dave Filoni",
+      "J.J. Abrams",
+      "Jon Favreau"
+    ],
     "answerIndex": 1
   },
   {
@@ -1932,7 +3085,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Captain Rex's CT number?",
-    "options": ["CT-7567", "CT-5555", "CT-2187", "CT-1138"],
+    "options": [
+      "CT-7567",
+      "CT-5555",
+      "CT-2187",
+      "CT-1138"
+    ],
     "answerIndex": 0
   },
   {
@@ -1940,7 +3098,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What clone battalion has blue markings?",
-    "options": ["212th", "501st", "91st", "104th"],
+    "options": [
+      "212th",
+      "501st",
+      "91st",
+      "104th"
+    ],
     "answerIndex": 1
   },
   {
@@ -1948,7 +3111,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Anakin's 501st nickname?",
-    "options": ["Vader's Fist", "Skywalker's Legion", "Blue Battalion", "Clone Force"],
+    "options": [
+      "Vader's Fist",
+      "Skywalker's Legion",
+      "Blue Battalion",
+      "Clone Force"
+    ],
     "answerIndex": 0
   },
   {
@@ -1956,7 +3124,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What battalion does Obi-Wan command?",
-    "options": ["501st", "212th Attack Battalion", "104th", "327th"],
+    "options": [
+      "501st",
+      "212th Attack Battalion",
+      "104th",
+      "327th"
+    ],
     "answerIndex": 1
   },
   {
@@ -1964,7 +3137,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Commander Cody's CT number?",
-    "options": ["CT-2224", "CT-7567", "CT-5555", "CT-1138"],
+    "options": [
+      "CT-2224",
+      "CT-7567",
+      "CT-5555",
+      "CT-1138"
+    ],
     "answerIndex": 0
   },
   {
@@ -1972,23 +3150,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What species is Ahsoka Tano?",
-    "options": ["Human", "Togruta", "Twi'lek", "Zabrak"],
+    "options": [
+      "Human",
+      "Togruta",
+      "Twi'lek",
+      "Zabrak"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_h_0048",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What are Ahsoka's head appendages called?",
-    "options": ["Lekku", "Montrals", "Both lekku and montrals", "Horns"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_h_0049",
     "category": "starwars",
     "difficulty": "hard",
     "question": "Why did Ahsoka leave the Jedi Order?",
-    "options": ["Turned dark", "Falsely accused", "Disagreed with Council", "To help Mandalore"],
+    "options": [
+      "Turned dark",
+      "Falsely accused",
+      "Disagreed with Council",
+      "To help Mandalore"
+    ],
     "answerIndex": 1
   },
   {
@@ -1996,7 +3176,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Ahsoka's nickname?",
-    "options": ["Snips", "Soka", "Ash", "Young one"],
+    "options": [
+      "Snips",
+      "Soka",
+      "Ash",
+      "Young one"
+    ],
     "answerIndex": 0
   },
   {
@@ -2004,7 +3189,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the World Between Worlds?",
-    "options": ["A planet", "Dimension connecting time/space", "Force realm", "Hyperspace route"],
+    "options": [
+      "A planet",
+      "Dimension connecting time/space",
+      "Force realm",
+      "Hyperspace route"
+    ],
     "answerIndex": 1
   },
   {
@@ -2012,7 +3202,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who found the World Between Worlds?",
-    "options": ["Ahsoka", "Ezra Bridger", "Luke", "Yoda"],
+    "options": [
+      "Ahsoka",
+      "Ezra Bridger",
+      "Luke",
+      "Yoda"
+    ],
     "answerIndex": 1
   },
   {
@@ -2020,23 +3215,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Mortis?",
-    "options": ["Planet", "Realm in the Force", "Space station", "Ancient temple"],
+    "options": [
+      "Planet",
+      "Realm in the Force",
+      "Space station",
+      "Ancient temple"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_h_0054",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "Who are the Mortis Gods?",
-    "options": ["Ancient Sith", "Father, Son, Daughter", "Force beings", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0055",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What does the Son represent?",
-    "options": ["Light side", "Dark side", "Balance", "Chaos"],
+    "options": [
+      "Light side",
+      "Dark side",
+      "Balance",
+      "Chaos"
+    ],
     "answerIndex": 1
   },
   {
@@ -2044,7 +3241,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What does the Daughter represent?",
-    "options": ["Dark side", "Light side", "Balance", "Order"],
+    "options": [
+      "Dark side",
+      "Light side",
+      "Balance",
+      "Order"
+    ],
     "answerIndex": 1
   },
   {
@@ -2052,7 +3254,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Chosen One prophecy?",
-    "options": ["Destroy the Sith", "Bring balance to Force", "Rule galaxy", "Rebuild Jedi"],
+    "options": [
+      "Destroy the Sith",
+      "Bring balance to Force",
+      "Rule galaxy",
+      "Rebuild Jedi"
+    ],
     "answerIndex": 1
   },
   {
@@ -2060,7 +3267,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who is the Chosen One?",
-    "options": ["Luke", "Anakin Skywalker", "Rey", "Unclear"],
+    "options": [
+      "Luke",
+      "Anakin Skywalker",
+      "Rey",
+      "Unclear"
+    ],
     "answerIndex": 1
   },
   {
@@ -2068,7 +3280,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Prophecy of the Chosen One from?",
-    "options": ["Ancient Jedi texts", "Sith prophecy", "Whills", "Unknown origin"],
+    "options": [
+      "Ancient Jedi texts",
+      "Sith prophecy",
+      "Whills",
+      "Unknown origin"
+    ],
     "answerIndex": 0
   },
   {
@@ -2076,7 +3293,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What are the Whills?",
-    "options": ["Ancient species", "Force-sensitive beings", "Chroniclers of the Force", "Mysterious cosmic entities"],
+    "options": [
+      "Ancient species",
+      "Force-sensitive beings",
+      "Chroniclers of the Force",
+      "Mysterious cosmic entities"
+    ],
     "answerIndex": 2
   },
   {
@@ -2084,7 +3306,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is a Force dyad?",
-    "options": ["Two Force users", "Force bond", "Two Force users as one in Force", "Master and apprentice"],
+    "options": [
+      "Two Force users",
+      "Force bond",
+      "Two Force users as one in Force",
+      "Master and apprentice"
+    ],
     "answerIndex": 2
   },
   {
@@ -2092,7 +3319,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who are the dyad in the sequel trilogy?",
-    "options": ["Rey and Finn", "Rey and Kylo", "Luke and Leia", "Kylo and Luke"],
+    "options": [
+      "Rey and Finn",
+      "Rey and Kylo",
+      "Luke and Leia",
+      "Kylo and Luke"
+    ],
     "answerIndex": 1
   },
   {
@@ -2100,7 +3332,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Force healing?",
-    "options": ["Healing wounds with Force", "Healing diseases", "Bringing back from death", "All healing abilities"],
+    "options": [
+      "Healing wounds with Force",
+      "Healing diseases",
+      "Bringing back from death",
+      "All healing abilities"
+    ],
     "answerIndex": 0
   },
   {
@@ -2108,7 +3345,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Can Force healing bring people back from death?",
-    "options": ["Yes", "No", "Only immediately after death", "With life force transfer"],
+    "options": [
+      "Yes",
+      "No",
+      "Only immediately after death",
+      "With life force transfer"
+    ],
     "answerIndex": 3
   },
   {
@@ -2116,7 +3358,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the ancient Sith homeworld?",
-    "options": ["Korriban/Moraband", "Exegol", "Dromund Kaas", "Mustafar"],
+    "options": [
+      "Korriban/Moraband",
+      "Exegol",
+      "Dromund Kaas",
+      "Mustafar"
+    ],
     "answerIndex": 0
   },
   {
@@ -2124,7 +3371,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the secret Sith planet in Rise of Skywalker?",
-    "options": ["Korriban", "Exegol", "Moraband", "Ziost"],
+    "options": [
+      "Korriban",
+      "Exegol",
+      "Moraband",
+      "Ziost"
+    ],
     "answerIndex": 1
   },
   {
@@ -2132,7 +3384,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How many Star Destroyers does Palpatine's Final Order have?",
-    "options": ["100", "1000", "10,000", "Over 1000"],
+    "options": [
+      "100",
+      "1000",
+      "10,000",
+      "Over 1000"
+    ],
     "answerIndex": 3
   },
   {
@@ -2140,31 +3397,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is special about Final Order Star Destroyers?",
-    "options": ["Bigger", "Planet-destroying weapons", "Red color", "Cloaking"],
+    "options": [
+      "Bigger",
+      "Planet-destroying weapons",
+      "Red color",
+      "Cloaking"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_h_0069",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the ancient Jedi temple planet?",
-    "options": ["Coruscant", "Ahch-To", "Both have temples", "Jedha"],
-    "answerIndex": 2
-  },
-  {
-    "id": "starwars_h_0070",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is Jedha known for?",
-    "options": ["Jedi temple", "Kyber crystals", "Force pilgrimage site", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0071",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What partially destroys Jedha?",
-    "options": ["Empire", "Death Star test", "Civil war", "Natural disaster"],
+    "options": [
+      "Empire",
+      "Death Star test",
+      "Civil war",
+      "Natural disaster"
+    ],
     "answerIndex": 1
   },
   {
@@ -2172,7 +3423,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the Death Star plans mission?",
-    "options": ["Operation Stardust", "Rogue One", "Project Stardust", "Scarif Mission"],
+    "options": [
+      "Operation Stardust",
+      "Rogue One",
+      "Project Stardust",
+      "Scarif Mission"
+    ],
     "answerIndex": 1
   },
   {
@@ -2180,31 +3436,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who designed the Death Star?",
-    "options": ["Tarkin", "Palpatine", "Galen Erso", "Krennic"],
+    "options": [
+      "Tarkin",
+      "Palpatine",
+      "Galen Erso",
+      "Krennic"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "starwars_h_0074",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the Death Star's weakness?",
-    "options": ["Thermal exhaust port", "Reactor flaw", "Intentional weakness by Galen", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "starwars_h_0075",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "Who is Jyn Erso?",
-    "options": ["Rebel soldier", "Galen Erso's daughter", "Rogue One leader", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0076",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What droid helps in Rogue One?",
-    "options": ["R2-D2", "C-3PO", "K-2SO", "BB-8"],
+    "options": [
+      "R2-D2",
+      "C-3PO",
+      "K-2SO",
+      "BB-8"
+    ],
     "answerIndex": 2
   },
   {
@@ -2212,7 +3462,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What happens to the Rogue One crew?",
-    "options": ["They survive", "All die heroes", "Some survive", "Captured"],
+    "options": [
+      "They survive",
+      "All die heroes",
+      "Some survive",
+      "Captured"
+    ],
     "answerIndex": 1
   },
   {
@@ -2220,7 +3475,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the blind warrior's name in Rogue One?",
-    "options": ["Baze Malbus", "Chirrut Îmwe", "Saw Gerrera", "Bodhi Rook"],
+    "options": [
+      "Baze Malbus",
+      "Chirrut Îmwe",
+      "Saw Gerrera",
+      "Bodhi Rook"
+    ],
     "answerIndex": 1
   },
   {
@@ -2228,7 +3488,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Chirrut's mantra?",
-    "options": ["May the Force be with you", "I am one with the Force", "Trust in the Force", "The Force guides me"],
+    "options": [
+      "May the Force be with you",
+      "I am one with the Force",
+      "Trust in the Force",
+      "The Force guides me"
+    ],
     "answerIndex": 1
   },
   {
@@ -2236,7 +3501,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is a Star Destroyer's length approximately?",
-    "options": ["500 meters", "900 meters", "1,600 meters", "2,000 meters"],
+    "options": [
+      "500 meters",
+      "900 meters",
+      "1,600 meters",
+      "2,000 meters"
+    ],
     "answerIndex": 2
   },
   {
@@ -2244,7 +3514,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is a Super Star Destroyer's name?",
-    "options": ["Executor-class", "Imperial-class", "Victory-class", "Venator-class"],
+    "options": [
+      "Executor-class",
+      "Imperial-class",
+      "Victory-class",
+      "Venator-class"
+    ],
     "answerIndex": 0
   },
   {
@@ -2252,7 +3527,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Vader's flagship?",
-    "options": ["Devastator", "Executor", "Avenger", "Chimaera"],
+    "options": [
+      "Devastator",
+      "Executor",
+      "Avenger",
+      "Chimaera"
+    ],
     "answerIndex": 1
   },
   {
@@ -2260,7 +3540,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "How long is the Executor?",
-    "options": ["5km", "19km", "8km", "12km"],
+    "options": [
+      "5km",
+      "19km",
+      "8km",
+      "12km"
+    ],
     "answerIndex": 1
   },
   {
@@ -2268,7 +3553,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What class is the Millennium Falcon?",
-    "options": ["Corellian freighter", "YT-1300 light freighter", "Smuggler ship", "Modified freighter"],
+    "options": [
+      "Corellian freighter",
+      "YT-1300 light freighter",
+      "Smuggler ship",
+      "Modified freighter"
+    ],
     "answerIndex": 1
   },
   {
@@ -2276,7 +3566,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who owned the Falcon before Han?",
-    "options": ["Lando Calrissian", "Unknown smuggler", "Han stole it", "Lando lost it gambling"],
+    "options": [
+      "Lando Calrissian",
+      "Unknown smuggler",
+      "Han stole it",
+      "Lando lost it gambling"
+    ],
     "answerIndex": 0
   },
   {
@@ -2284,7 +3579,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Razor Crest's fate?",
-    "options": ["Still flying", "Destroyed", "Abandoned", "Lost"],
+    "options": [
+      "Still flying",
+      "Destroyed",
+      "Abandoned",
+      "Lost"
+    ],
     "answerIndex": 1
   },
   {
@@ -2292,7 +3592,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What destroyed the Razor Crest?",
-    "options": ["First Order", "Moff Gideon's cruiser", "Pirates", "Accident"],
+    "options": [
+      "First Order",
+      "Moff Gideon's cruiser",
+      "Pirates",
+      "Accident"
+    ],
     "answerIndex": 1
   },
   {
@@ -2300,7 +3605,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Moff Gideon's weapon?",
-    "options": ["Blaster", "Darksaber", "Lightsaber", "Staff"],
+    "options": [
+      "Blaster",
+      "Darksaber",
+      "Lightsaber",
+      "Staff"
+    ],
     "answerIndex": 1
   },
   {
@@ -2308,7 +3618,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "Who wins the Darksaber from Gideon?",
-    "options": ["Bo-Katan", "Din Djarin", "Ahsoka", "Luke"],
+    "options": [
+      "Bo-Katan",
+      "Din Djarin",
+      "Ahsoka",
+      "Luke"
+    ],
     "answerIndex": 1
   },
   {
@@ -2316,7 +3631,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the rule for wielding the Darksaber?",
-    "options": ["Be Mandalorian", "Win it in combat", "Be Force sensitive", "No special rule"],
+    "options": [
+      "Be Mandalorian",
+      "Win it in combat",
+      "Be Force sensitive",
+      "No special rule"
+    ],
     "answerIndex": 1
   },
   {
@@ -2324,7 +3644,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the first rule of Mandalorian culture Din follows?",
-    "options": ["Never remove helmet", "Protect foundlings", "Strength above all", "Loyalty to clan"],
+    "options": [
+      "Never remove helmet",
+      "Protect foundlings",
+      "Strength above all",
+      "Loyalty to clan"
+    ],
     "answerIndex": 0
   },
   {
@@ -2332,7 +3657,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Din Djarin's creed?",
-    "options": ["This is the Way", "Mandalorians never surrender", "Strength and honor", "For Mandalore"],
+    "options": [
+      "This is the Way",
+      "Mandalorians never surrender",
+      "Strength and honor",
+      "For Mandalore"
+    ],
     "answerIndex": 0
   },
   {
@@ -2340,23 +3670,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is a foundling?",
-    "options": ["Orphan adopted by Mandalorians", "Lost Mandalorian", "Exile", "New recruit"],
+    "options": [
+      "Orphan adopted by Mandalorians",
+      "Lost Mandalorian",
+      "Exile",
+      "New recruit"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "starwars_h_0094",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "Who is Bo-Katan Kryze?",
-    "options": ["Mandalorian leader", "Former ruler of Mandalore", "Death Watch member", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0095",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What happened to Mandalore?",
-    "options": ["Destroyed", "Empire purged it", "Civil war", "Abandoned"],
+    "options": [
+      "Destroyed",
+      "Empire purged it",
+      "Civil war",
+      "Abandoned"
+    ],
     "answerIndex": 1
   },
   {
@@ -2364,7 +3696,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Great Purge?",
-    "options": ["Sith purge", "Empire's attack on Mandalore", "Jedi extinction", "Clone purge"],
+    "options": [
+      "Sith purge",
+      "Empire's attack on Mandalore",
+      "Jedi extinction",
+      "Clone purge"
+    ],
     "answerIndex": 1
   },
   {
@@ -2372,7 +3709,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Living Waters of Mandalore?",
-    "options": ["Healing spring", "Sacred Mandalorian site", "Myth", "Redemption ritual site"],
+    "options": [
+      "Healing spring",
+      "Sacred Mandalorian site",
+      "Myth",
+      "Redemption ritual site"
+    ],
     "answerIndex": 3
   },
   {
@@ -2380,7 +3722,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What creature lives in the Living Waters?",
-    "options": ["Dragon", "Mythosaur", "Sea monster", "Nothing"],
+    "options": [
+      "Dragon",
+      "Mythosaur",
+      "Sea monster",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -2388,7 +3735,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Mythosaur?",
-    "options": ["Myth", "Ancient Mandalorian beast", "Dragon", "Extinct creature"],
+    "options": [
+      "Myth",
+      "Ancient Mandalorian beast",
+      "Dragon",
+      "Extinct creature"
+    ],
     "answerIndex": 1
   },
   {
@@ -2396,7 +3748,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Armorer's role?",
-    "options": ["Leader", "Makes Mandalorian armor", "Warrior", "All of these"],
+    "options": [
+      "Leader",
+      "Makes Mandalorian armor",
+      "Warrior",
+      "All of these"
+    ],
     "answerIndex": 1
   },
   {
@@ -2404,7 +3761,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the desert planet where Luke Skywalker grew up?",
-    "options": ["Hoth", "Tatooine", "Endor", "Naboo"],
+    "options": [
+      "Hoth",
+      "Tatooine",
+      "Endor",
+      "Naboo"
+    ],
     "answerIndex": 1
   },
   {
@@ -2412,7 +3774,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of Darth Vader's master?",
-    "options": ["Emperor Palpatine", "Darth Maul", "Count Dooku", "Kylo Ren"],
+    "options": [
+      "Emperor Palpatine",
+      "Darth Maul",
+      "Count Dooku",
+      "Kylo Ren"
+    ],
     "answerIndex": 0
   },
   {
@@ -2420,39 +3787,25 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What spaceship does Luke fly in the Death Star battle?",
-    "options": ["TIE Fighter", "Millennium Falcon", "X-Wing", "Star Destroyer"],
+    "options": [
+      "TIE Fighter",
+      "Millennium Falcon",
+      "X-Wing",
+      "Star Destroyer"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "starwars_e_0104",
-    "category": "starwars",
-    "difficulty": "easy",
-    "question": "What planet is covered in ice and snow?",
-    "options": ["Tatooine", "Hoth", "Naboo", "Coruscant"],
-    "answerIndex": 1
   },
   {
     "id": "starwars_e_0105",
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the invisible energy field that Jedi use?",
-    "options": ["The Power", "The Force", "The Magic", "The Energy"],
-    "answerIndex": 1
-  },
-  {
-    "id": "starwars_e_0106",
-    "category": "starwars",
-    "difficulty": "easy",
-    "question": "What color is Mace Windu's lightsaber?",
-    "options": ["Red", "Blue", "Purple", "Green"],
-    "answerIndex": 2
-  },
-  {
-    "id": "starwars_e_0107",
-    "category": "starwars",
-    "difficulty": "easy",
-    "question": "What do stormtroopers wear?",
-    "options": ["Black suits", "White armor", "Brown robes", "Red capes"],
+    "options": [
+      "The Power",
+      "The Force",
+      "The Magic",
+      "The Energy"
+    ],
     "answerIndex": 1
   },
   {
@@ -2460,7 +3813,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the orange and white rolling droid?",
-    "options": ["R2-D2", "C-3PO", "BB-8", "K-2SO"],
+    "options": [
+      "R2-D2",
+      "C-3PO",
+      "BB-8",
+      "K-2SO"
+    ],
     "answerIndex": 2
   },
   {
@@ -2468,7 +3826,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What weapon does a Jedi carry?",
-    "options": ["Blaster", "Lightsaber", "Sword", "Staff"],
+    "options": [
+      "Blaster",
+      "Lightsaber",
+      "Sword",
+      "Staff"
+    ],
     "answerIndex": 1
   },
   {
@@ -2476,7 +3839,12 @@
     "category": "starwars",
     "difficulty": "easy",
     "question": "What is the name of the ice planet?",
-    "options": ["Hoth", "Tatooine", "Endor", "Dagobah"],
+    "options": [
+      "Hoth",
+      "Tatooine",
+      "Endor",
+      "Dagobah"
+    ],
     "answerIndex": 0
   },
   {
@@ -2484,47 +3852,38 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What type of starfighter does Poe Dameron pilot?",
-    "options": ["X-Wing", "TIE Fighter", "A-Wing", "Y-Wing"],
+    "options": [
+      "X-Wing",
+      "TIE Fighter",
+      "A-Wing",
+      "Y-Wing"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "starwars_m_0102",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "Who trained Obi-Wan Kenobi?",
-    "options": ["Yoda", "Mace Windu", "Qui-Gon Jinn", "Count Dooku"],
-    "answerIndex": 2
-  },
-  {
-    "id": "starwars_m_0103",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What planet is the capital of the Republic?",
-    "options": ["Naboo", "Alderaan", "Coruscant", "Tatooine"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_m_0104",
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Boba Fett's father?",
-    "options": ["Cad Bane", "Jango Fett", "Greedo", "Din Djarin"],
+    "options": [
+      "Cad Bane",
+      "Jango Fett",
+      "Greedo",
+      "Din Djarin"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_m_0105",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What is Count Dooku's Sith name?",
-    "options": ["Darth Maul", "Darth Sidious", "Darth Tyranus", "Darth Vader"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_m_0106",
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the swamp planet where Yoda lives?",
-    "options": ["Kashyyyk", "Felucia", "Dagobah", "Mustafar"],
+    "options": [
+      "Kashyyyk",
+      "Felucia",
+      "Dagobah",
+      "Mustafar"
+    ],
     "answerIndex": 2
   },
   {
@@ -2532,7 +3891,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the planet of the Wookiees?",
-    "options": ["Kashyyyk", "Endor", "Hoth", "Tatooine"],
+    "options": [
+      "Kashyyyk",
+      "Endor",
+      "Hoth",
+      "Tatooine"
+    ],
     "answerIndex": 0
   },
   {
@@ -2540,7 +3904,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What type of ship is the Slave I?",
-    "options": ["Freighter", "Bounty hunter ship", "Fighter", "Transport"],
+    "options": [
+      "Freighter",
+      "Bounty hunter ship",
+      "Fighter",
+      "Transport"
+    ],
     "answerIndex": 1
   },
   {
@@ -2548,7 +3917,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "Who is Darth Maul's master?",
-    "options": ["Darth Vader", "Darth Sidious", "Count Dooku", "Darth Plagueis"],
+    "options": [
+      "Darth Vader",
+      "Darth Sidious",
+      "Count Dooku",
+      "Darth Plagueis"
+    ],
     "answerIndex": 1
   },
   {
@@ -2556,7 +3930,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What color was Anakin's lightsaber before becoming Darth Vader?",
-    "options": ["Red", "Green", "Blue", "Purple"],
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Purple"
+    ],
     "answerIndex": 2
   },
   {
@@ -2564,7 +3943,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the spaceport city on Tatooine?",
-    "options": ["Mos Espa", "Mos Eisley", "Mos Pelgo", "Anchorhead"],
+    "options": [
+      "Mos Espa",
+      "Mos Eisley",
+      "Mos Pelgo",
+      "Anchorhead"
+    ],
     "answerIndex": 1
   },
   {
@@ -2572,31 +3956,25 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Jedi Council's main location?",
-    "options": ["Jedi Temple on Coruscant", "Yavin 4", "Ilum", "Ahch-To"],
+    "options": [
+      "Jedi Temple on Coruscant",
+      "Yavin 4",
+      "Ilum",
+      "Ahch-To"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "starwars_m_0113",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What is Kylo Ren's real name?",
-    "options": ["Luke Solo", "Ben Solo", "Han Skywalker", "Ben Skywalker"],
-    "answerIndex": 1
-  },
-  {
-    "id": "starwars_m_0114",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What species is Ahsoka Tano?",
-    "options": ["Human", "Togruta", "Twi'lek", "Zabrak"],
-    "answerIndex": 1
   },
   {
     "id": "starwars_m_0115",
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the Emperor's Royal Guards' home base?",
-    "options": ["Death Star", "Coruscant", "Exegol", "Mustafar"],
+    "options": [
+      "Death Star",
+      "Coruscant",
+      "Exegol",
+      "Mustafar"
+    ],
     "answerIndex": 1
   },
   {
@@ -2604,7 +3982,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the crystal that powers a lightsaber?",
-    "options": ["Force crystal", "Kyber crystal", "Light crystal", "Saber crystal"],
+    "options": [
+      "Force crystal",
+      "Kyber crystal",
+      "Light crystal",
+      "Saber crystal"
+    ],
     "answerIndex": 1
   },
   {
@@ -2612,7 +3995,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet was Princess Leia from?",
-    "options": ["Naboo", "Alderaan", "Coruscant", "Corellia"],
+    "options": [
+      "Naboo",
+      "Alderaan",
+      "Coruscant",
+      "Corellia"
+    ],
     "answerIndex": 1
   },
   {
@@ -2620,7 +4008,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What creature lives in the garbage compactor on the Death Star?",
-    "options": ["Rancor", "Dianoga", "Sarlacc", "Wampa"],
+    "options": [
+      "Rancor",
+      "Dianoga",
+      "Sarlacc",
+      "Wampa"
+    ],
     "answerIndex": 1
   },
   {
@@ -2628,7 +4021,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Jabba's palace band leader?",
-    "options": ["Max Rebo", "Figrin D'an", "Sy Snootles", "Droopy McCool"],
+    "options": [
+      "Max Rebo",
+      "Figrin D'an",
+      "Sy Snootles",
+      "Droopy McCool"
+    ],
     "answerIndex": 0
   },
   {
@@ -2636,7 +4034,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What type of creature is a Tauntaun?",
-    "options": ["Desert animal", "Snow beast", "Forest creature", "Space animal"],
+    "options": [
+      "Desert animal",
+      "Snow beast",
+      "Forest creature",
+      "Space animal"
+    ],
     "answerIndex": 1
   },
   {
@@ -2644,7 +4047,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the bounty hunter droid in Rogue One?",
-    "options": ["IG-88", "K-2SO", "HK-47", "4-LOM"],
+    "options": [
+      "IG-88",
+      "K-2SO",
+      "HK-47",
+      "4-LOM"
+    ],
     "answerIndex": 1
   },
   {
@@ -2652,7 +4060,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Han Solo's home planet?",
-    "options": ["Tatooine", "Alderaan", "Corellia", "Naboo"],
+    "options": [
+      "Tatooine",
+      "Alderaan",
+      "Corellia",
+      "Naboo"
+    ],
     "answerIndex": 2
   },
   {
@@ -2660,7 +4073,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the weapon of choice for Tusken Raiders?",
-    "options": ["Blaster", "Gaffi stick", "Lightsaber", "Bowcaster"],
+    "options": [
+      "Blaster",
+      "Gaffi stick",
+      "Lightsaber",
+      "Bowcaster"
+    ],
     "answerIndex": 1
   },
   {
@@ -2668,7 +4086,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Padmé Amidala's home planet?",
-    "options": ["Alderaan", "Coruscant", "Naboo", "Chandrila"],
+    "options": [
+      "Alderaan",
+      "Coruscant",
+      "Naboo",
+      "Chandrila"
+    ],
     "answerIndex": 2
   },
   {
@@ -2676,7 +4099,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the volcanic planet where Anakin fought Obi-Wan?",
-    "options": ["Mustafar", "Sullust", "Geonosis", "Tatooine"],
+    "options": [
+      "Mustafar",
+      "Sullust",
+      "Geonosis",
+      "Tatooine"
+    ],
     "answerIndex": 0
   },
   {
@@ -2684,7 +4112,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What species is Chewbacca's co-pilot Nien Nunb?",
-    "options": ["Rodian", "Sullustan", "Mon Calamari", "Bothan"],
+    "options": [
+      "Rodian",
+      "Sullustan",
+      "Mon Calamari",
+      "Bothan"
+    ],
     "answerIndex": 1
   },
   {
@@ -2692,15 +4125,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the Empire's elite soldiers?",
-    "options": ["Clone Troopers", "Stormtroopers", "Death Troopers", "Scout Troopers"],
-    "answerIndex": 2
-  },
-  {
-    "id": "starwars_m_0128",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What is General Grievous?",
-    "options": ["Human", "Droid", "Cyborg", "Alien"],
+    "options": [
+      "Clone Troopers",
+      "Stormtroopers",
+      "Death Troopers",
+      "Scout Troopers"
+    ],
     "answerIndex": 2
   },
   {
@@ -2708,7 +4138,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet do the clones originate from?",
-    "options": ["Coruscant", "Kamino", "Geonosis", "Mandalore"],
+    "options": [
+      "Coruscant",
+      "Kamino",
+      "Geonosis",
+      "Mandalore"
+    ],
     "answerIndex": 1
   },
   {
@@ -2716,7 +4151,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the mining planet where Lando was administrator?",
-    "options": ["Bespin", "Mustafar", "Sullust", "Kessel"],
+    "options": [
+      "Bespin",
+      "Mustafar",
+      "Sullust",
+      "Kessel"
+    ],
     "answerIndex": 0
   },
   {
@@ -2724,7 +4164,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What color is Qui-Gon Jinn's lightsaber?",
-    "options": ["Blue", "Green", "Purple", "Yellow"],
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Yellow"
+    ],
     "answerIndex": 1
   },
   {
@@ -2732,7 +4177,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What species is Admiral Ackbar?",
-    "options": ["Mon Calamari", "Quarren", "Nautolan", "Aqualish"],
+    "options": [
+      "Mon Calamari",
+      "Quarren",
+      "Nautolan",
+      "Aqualish"
+    ],
     "answerIndex": 0
   },
   {
@@ -2740,7 +4190,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What type of fighter does Darth Vader pilot?",
-    "options": ["TIE Fighter", "TIE Advanced", "TIE Interceptor", "TIE Bomber"],
+    "options": [
+      "TIE Fighter",
+      "TIE Advanced",
+      "TIE Interceptor",
+      "TIE Bomber"
+    ],
     "answerIndex": 1
   },
   {
@@ -2748,7 +4203,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the Jedi who survived Order 66 and became an Inquisitor?",
-    "options": ["Barriss Offee", "Asajj Ventress", "The Grand Inquisitor", "Trilla Suduri"],
+    "options": [
+      "Barriss Offee",
+      "Asajj Ventress",
+      "The Grand Inquisitor",
+      "Trilla Suduri"
+    ],
     "answerIndex": 2
   },
   {
@@ -2756,7 +4216,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the home planet of the Ewoks?",
-    "options": ["Endor Moon", "Forest Moon of Endor", "Kashyyyk", "Felucia"],
+    "options": [
+      "Endor Moon",
+      "Forest Moon of Endor",
+      "Kashyyyk",
+      "Felucia"
+    ],
     "answerIndex": 1
   },
   {
@@ -2764,7 +4229,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Finn's stormtrooper designation?",
-    "options": ["TK-421", "FN-2187", "CT-5555", "CC-2224"],
+    "options": [
+      "TK-421",
+      "FN-2187",
+      "CT-5555",
+      "CC-2224"
+    ],
     "answerIndex": 1
   },
   {
@@ -2772,7 +4242,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Rey's droid?",
-    "options": ["R2-D2", "C-3PO", "BB-8", "D-O"],
+    "options": [
+      "R2-D2",
+      "C-3PO",
+      "BB-8",
+      "D-O"
+    ],
     "answerIndex": 2
   },
   {
@@ -2780,7 +4255,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Poe Dameron's droid?",
-    "options": ["BB-8", "R2-D2", "C-3PO", "D-O"],
+    "options": [
+      "BB-8",
+      "R2-D2",
+      "C-3PO",
+      "D-O"
+    ],
     "answerIndex": 0
   },
   {
@@ -2788,7 +4268,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the hidden Sith planet?",
-    "options": ["Korriban", "Moraband", "Exegol", "Ziost"],
+    "options": [
+      "Korriban",
+      "Moraband",
+      "Exegol",
+      "Ziost"
+    ],
     "answerIndex": 2
   },
   {
@@ -2796,23 +4281,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Chewbacca's weapon?",
-    "options": ["Blaster rifle", "Bowcaster", "Heavy blaster", "Crossbow"],
-    "answerIndex": 1
-  },
-  {
-    "id": "starwars_m_0141",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What is the name of the clone who became a commander?",
-    "options": ["Rex", "Cody", "Fives", "All of them"],
-    "answerIndex": 3
-  },
-  {
-    "id": "starwars_m_0142",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What species is Darth Maul?",
-    "options": ["Sith", "Zabrak", "Human", "Dathomirian"],
+    "options": [
+      "Blaster rifle",
+      "Bowcaster",
+      "Heavy blaster",
+      "Crossbow"
+    ],
     "answerIndex": 1
   },
   {
@@ -2820,7 +4294,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the separatist droid army's standard infantry unit?",
-    "options": ["Super Battle Droid", "Droideka", "Battle Droid", "Commando Droid"],
+    "options": [
+      "Super Battle Droid",
+      "Droideka",
+      "Battle Droid",
+      "Commando Droid"
+    ],
     "answerIndex": 2
   },
   {
@@ -2828,7 +4307,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the Mandalorian's ship in The Mandalorian?",
-    "options": ["Razor Crest", "Slave I", "Dagger", "Havoc Marauder"],
+    "options": [
+      "Razor Crest",
+      "Slave I",
+      "Dagger",
+      "Havoc Marauder"
+    ],
     "answerIndex": 0
   },
   {
@@ -2836,7 +4320,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What planet is Rey from?",
-    "options": ["Tatooine", "Jakku", "Pasaana", "Scarif"],
+    "options": [
+      "Tatooine",
+      "Jakku",
+      "Pasaana",
+      "Scarif"
+    ],
     "answerIndex": 1
   },
   {
@@ -2844,7 +4333,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the Sith rule about apprentices?",
-    "options": ["Always one", "Always two", "Always three", "No limit"],
+    "options": [
+      "Always one",
+      "Always two",
+      "Always three",
+      "No limit"
+    ],
     "answerIndex": 1
   },
   {
@@ -2852,15 +4346,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is Obi-Wan's last name?",
-    "options": ["Kenobi", "Wan-Kenobi", "Ben", "Skywalker"],
-    "answerIndex": 0
-  },
-  {
-    "id": "starwars_m_0148",
-    "category": "starwars",
-    "difficulty": "medium",
-    "question": "What species is Yoda?",
-    "options": ["Unknown", "Yodian", "Jedi", "Ancient being"],
+    "options": [
+      "Kenobi",
+      "Wan-Kenobi",
+      "Ben",
+      "Skywalker"
+    ],
     "answerIndex": 0
   },
   {
@@ -2868,7 +4359,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Luke's home on Dagobah?",
-    "options": ["Yoda's hut", "Luke's camp", "He didn't have one", "Tree cave"],
+    "options": [
+      "Yoda's hut",
+      "Luke's camp",
+      "He didn't have one",
+      "Tree cave"
+    ],
     "answerIndex": 2
   },
   {
@@ -2876,7 +4372,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the energy shield protecting the second Death Star?",
-    "options": ["Deflector shield", "Ray shield", "Energy shield", "Thermal shield"],
+    "options": [
+      "Deflector shield",
+      "Ray shield",
+      "Energy shield",
+      "Thermal shield"
+    ],
     "answerIndex": 0
   },
   {
@@ -2884,7 +4385,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What type of ship is a Star Destroyer?",
-    "options": ["Frigate", "Cruiser", "Capital ship", "Corvette"],
+    "options": [
+      "Frigate",
+      "Cruiser",
+      "Capital ship",
+      "Corvette"
+    ],
     "answerIndex": 2
   },
   {
@@ -2892,7 +4398,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the planet with two suns where Anakin was a slave?",
-    "options": ["Tatooine", "Jakku", "Geonosis", "Utapau"],
+    "options": [
+      "Tatooine",
+      "Jakku",
+      "Geonosis",
+      "Utapau"
+    ],
     "answerIndex": 0
   },
   {
@@ -2900,7 +4411,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the prison planet?",
-    "options": ["Kessel", "Wobani", "Scarif", "Eadu"],
+    "options": [
+      "Kessel",
+      "Wobani",
+      "Scarif",
+      "Eadu"
+    ],
     "answerIndex": 0
   },
   {
@@ -2908,7 +4424,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of Lando's co-pilot droid?",
-    "options": ["L3-37", "K-2SO", "R2-D2", "C-3PO"],
+    "options": [
+      "L3-37",
+      "K-2SO",
+      "R2-D2",
+      "C-3PO"
+    ],
     "answerIndex": 0
   },
   {
@@ -2916,7 +4437,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the sacred weapon of the Mandalorians?",
-    "options": ["Blaster", "Darksaber", "Lightsaber", "Spear"],
+    "options": [
+      "Blaster",
+      "Darksaber",
+      "Lightsaber",
+      "Spear"
+    ],
     "answerIndex": 1
   },
   {
@@ -2924,7 +4450,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the ice creature on Hoth?",
-    "options": ["Rancor", "Wampa", "Tauntaun", "Yeti"],
+    "options": [
+      "Rancor",
+      "Wampa",
+      "Tauntaun",
+      "Yeti"
+    ],
     "answerIndex": 1
   },
   {
@@ -2932,7 +4463,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the planet where the Clone Wars began?",
-    "options": ["Kamino", "Geonosis", "Coruscant", "Naboo"],
+    "options": [
+      "Kamino",
+      "Geonosis",
+      "Coruscant",
+      "Naboo"
+    ],
     "answerIndex": 1
   },
   {
@@ -2940,7 +4476,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the color of a Sith lightsaber?",
-    "options": ["Blue", "Green", "Red", "Purple"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Purple"
+    ],
     "answerIndex": 2
   },
   {
@@ -2948,7 +4489,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What protocol does C-3PO specialize in?",
-    "options": ["Battle tactics", "Etiquette and translation", "Navigation", "Repair"],
+    "options": [
+      "Battle tactics",
+      "Etiquette and translation",
+      "Navigation",
+      "Repair"
+    ],
     "answerIndex": 1
   },
   {
@@ -2956,7 +4502,12 @@
     "category": "starwars",
     "difficulty": "medium",
     "question": "What is the name of the creatures in the Sarlacc pit?",
-    "options": ["Sarlacc", "Rancor", "Krayt Dragon", "Dianoga"],
+    "options": [
+      "Sarlacc",
+      "Rancor",
+      "Krayt Dragon",
+      "Dianoga"
+    ],
     "answerIndex": 0
   },
   {
@@ -2964,7 +4515,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the designation of the clone template Jango Fett?",
-    "options": ["Alpha-01", "Prime Clone", "Template Zero", "He has no designation"],
+    "options": [
+      "Alpha-01",
+      "Prime Clone",
+      "Template Zero",
+      "He has no designation"
+    ],
     "answerIndex": 3
   },
   {
@@ -2972,7 +4528,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the homeworld of Admiral Thrawn?",
-    "options": ["Csilla", "Rentor", "Copero", "None listed"],
+    "options": [
+      "Csilla",
+      "Rentor",
+      "Copero",
+      "None listed"
+    ],
     "answerIndex": 3
   },
   {
@@ -2980,23 +4541,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the true name of Darth Sidious?",
-    "options": ["Sheev Palpatine", "Cosinga Palpatine", "Emperor Palpatine", "The Senate"],
+    "options": [
+      "Sheev Palpatine",
+      "Cosinga Palpatine",
+      "Emperor Palpatine",
+      "The Senate"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "starwars_h_0104",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the ancient Sith homeworld?",
-    "options": ["Korriban", "Moraband", "Both A and B", "Ziost"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_h_0105",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the length of an Imperial Star Destroyer?",
-    "options": ["900 meters", "1200 meters", "1600 meters", "2400 meters"],
+    "options": [
+      "900 meters",
+      "1200 meters",
+      "1600 meters",
+      "2400 meters"
+    ],
     "answerIndex": 2
   },
   {
@@ -3004,7 +4567,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the Jedi who created the Rule of Two for the Sith?",
-    "options": ["Darth Bane", "Darth Revan", "Darth Plagueis", "Darth Sidious"],
+    "options": [
+      "Darth Bane",
+      "Darth Revan",
+      "Darth Plagueis",
+      "Darth Sidious"
+    ],
     "answerIndex": 0
   },
   {
@@ -3012,23 +4580,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the diameter of the first Death Star?",
-    "options": ["100 kilometers", "120 kilometers", "140 kilometers", "160 kilometers"],
+    "options": [
+      "100 kilometers",
+      "120 kilometers",
+      "140 kilometers",
+      "160 kilometers"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_h_0108",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the planet where Kyber crystals are mined?",
-    "options": ["Jedha", "Ilum", "Both A and B", "Christophsis"],
-    "answerIndex": 2
   },
   {
     "id": "starwars_h_0109",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is Grievous's species before becoming a cyborg?",
-    "options": ["Kaleesh", "Kel Dor", "Muun", "Unknown"],
+    "options": [
+      "Kaleesh",
+      "Kel Dor",
+      "Muun",
+      "Unknown"
+    ],
     "answerIndex": 0
   },
   {
@@ -3036,39 +4606,38 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the designation of Captain Rex?",
-    "options": ["CT-7567", "CC-2224", "CT-5555", "CC-1004"],
+    "options": [
+      "CT-7567",
+      "CC-2224",
+      "CT-5555",
+      "CC-1004"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "starwars_h_0111",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the ancient Jedi temple planet?",
-    "options": ["Tython", "Ossus", "Ahch-To", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0112",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the species of the ancient Sith?",
-    "options": ["Human", "Sith Purebloods", "Zabrak", "Mixed"],
+    "options": [
+      "Human",
+      "Sith Purebloods",
+      "Zabrak",
+      "Mixed"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "starwars_h_0113",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the Force ability to see the future?",
-    "options": ["Force Vision", "Precognition", "Foresight", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0114",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the designation of Commander Cody?",
-    "options": ["CT-7567", "CC-2224", "CT-5555", "CC-1004"],
+    "options": [
+      "CT-7567",
+      "CC-2224",
+      "CT-5555",
+      "CC-1004"
+    ],
     "answerIndex": 1
   },
   {
@@ -3076,7 +4645,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Jedi training sequence?",
-    "options": ["Youngling, Padawan, Knight, Master", "Padawan, Knight, Master", "Initiate, Padawan, Knight, Master", "Youngling, Initiate, Padawan, Knight, Master"],
+    "options": [
+      "Youngling, Padawan, Knight, Master",
+      "Padawan, Knight, Master",
+      "Initiate, Padawan, Knight, Master",
+      "Youngling, Initiate, Padawan, Knight, Master"
+    ],
     "answerIndex": 0
   },
   {
@@ -3084,7 +4658,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the ancient Force organization that predated the Jedi?",
-    "options": ["Je'daii Order", "Bendu", "Whills", "All mentioned"],
+    "options": [
+      "Je'daii Order",
+      "Bendu",
+      "Whills",
+      "All mentioned"
+    ],
     "answerIndex": 0
   },
   {
@@ -3092,7 +4671,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the Sith ritual to transfer essence?",
-    "options": ["Force transfer", "Essence transfer", "Spirit transfer", "Soul transfer"],
+    "options": [
+      "Force transfer",
+      "Essence transfer",
+      "Spirit transfer",
+      "Soul transfer"
+    ],
     "answerIndex": 1
   },
   {
@@ -3100,7 +4684,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the maximum speed of the Millennium Falcon?",
-    "options": ["0.5 past lightspeed", "1.5 past lightspeed", "Hyperdrive class 0.5", "Hyperdrive class 1.5"],
+    "options": [
+      "0.5 past lightspeed",
+      "1.5 past lightspeed",
+      "Hyperdrive class 0.5",
+      "Hyperdrive class 1.5"
+    ],
     "answerIndex": 2
   },
   {
@@ -3108,7 +4697,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the kyber crystal planet turned into Starkiller Base?",
-    "options": ["Ilum", "Jedha", "Christophsis", "Unknown"],
+    "options": [
+      "Ilum",
+      "Jedha",
+      "Christophsis",
+      "Unknown"
+    ],
     "answerIndex": 0
   },
   {
@@ -3116,7 +4710,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the Sith Code's opening line?",
-    "options": ["Peace is a lie", "Through passion I gain strength", "The Force shall free me", "There is only passion"],
+    "options": [
+      "Peace is a lie",
+      "Through passion I gain strength",
+      "The Force shall free me",
+      "There is only passion"
+    ],
     "answerIndex": 0
   },
   {
@@ -3124,15 +4723,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the ancient Sith superweapon?",
-    "options": ["Star Forge", "Death Star", "Eclipse", "Multiple exist"],
-    "answerIndex": 3
-  },
-  {
-    "id": "starwars_h_0122",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the purge that nearly eliminated Force users?",
-    "options": ["Order 66", "The Great Purge", "Jedi Purge", "All correct"],
+    "options": [
+      "Star Forge",
+      "Death Star",
+      "Eclipse",
+      "Multiple exist"
+    ],
     "answerIndex": 3
   },
   {
@@ -3140,7 +4736,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the species of Grand Admiral Thrawn?",
-    "options": ["Chiss", "Pantoran", "Duros", "Near-human"],
+    "options": [
+      "Chiss",
+      "Pantoran",
+      "Duros",
+      "Near-human"
+    ],
     "answerIndex": 0
   },
   {
@@ -3148,7 +4749,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the highest rank in the Jedi Order?",
-    "options": ["Master", "Grand Master", "Council Member", "Master of the Order"],
+    "options": [
+      "Master",
+      "Grand Master",
+      "Council Member",
+      "Master of the Order"
+    ],
     "answerIndex": 1
   },
   {
@@ -3156,7 +4762,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of the Force bond between two Force users?",
-    "options": ["Force connection", "Force dyad", "Force bond", "All mentioned"],
+    "options": [
+      "Force connection",
+      "Force dyad",
+      "Force bond",
+      "All mentioned"
+    ],
     "answerIndex": 3
   },
   {
@@ -3164,7 +4775,12 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the real name of the planet Moraband?",
-    "options": ["Korriban", "Pesegam", "Ziost", "Same name"],
+    "options": [
+      "Korriban",
+      "Pesegam",
+      "Ziost",
+      "Same name"
+    ],
     "answerIndex": 0
   },
   {
@@ -3172,23 +4788,25 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the designation of Clone Force 99?",
-    "options": ["Special Operations", "ARC Troopers", "Bad Batch", "Clone Commandos"],
+    "options": [
+      "Special Operations",
+      "ARC Troopers",
+      "Bad Batch",
+      "Clone Commandos"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "starwars_h_0128",
-    "category": "starwars",
-    "difficulty": "hard",
-    "question": "What is the name of the ancient Jedi texts location?",
-    "options": ["Coruscant", "Ossus", "Ahch-To", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "starwars_h_0129",
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the name of Darth Plagueis's master?",
-    "options": ["Darth Tenebrous", "Darth Sidious", "Darth Bane", "Unknown"],
+    "options": [
+      "Darth Tenebrous",
+      "Darth Sidious",
+      "Darth Bane",
+      "Unknown"
+    ],
     "answerIndex": 0
   },
   {
@@ -3196,7 +4814,432 @@
     "category": "starwars",
     "difficulty": "hard",
     "question": "What is the planet where the Jedi Order was founded?",
-    "options": ["Coruscant", "Tython", "Ossus", "Ahch-To"],
+    "options": [
+      "Coruscant",
+      "Tython",
+      "Ossus",
+      "Ahch-To"
+    ],
     "answerIndex": 1
+  },
+  {
+    "id": "starwars_curated_0001",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "In Star Wars Rebels, what is the name of Hera's main starship?",
+    "options": [
+      "Razor Crest",
+      "Slave I",
+      "Tantive IV",
+      "Ghost"
+    ],
+    "answerIndex": 3,
+    "explanation": "The Ghost serves as both transport and home for Hera's rebel crew."
+  },
+  {
+    "id": "starwars_curated_0002",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "Which Star Wars Rebels droid is nicknamed Chopper?",
+    "options": [
+      "BB-8",
+      "K-2SO",
+      "C1-10P",
+      "R2-D2"
+    ],
+    "answerIndex": 2,
+    "explanation": "C1-10P is the Ghost crew's grumpy but resourceful astromech."
+  },
+  {
+    "id": "starwars_curated_0003",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "In Rogue One, who is the daughter of scientist Galen Erso?",
+    "options": [
+      "Sabine Wren",
+      "Jyn Erso",
+      "Rey",
+      "Padmé Amidala"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jyn becomes part of the mission to steal the Death Star plans."
+  },
+  {
+    "id": "starwars_curated_0004",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "Which Star Wars Rebels character enjoys painting and decorating her armor?",
+    "options": [
+      "Sabine Wren",
+      "Mon Mothma",
+      "Padmé Amidala",
+      "Fennec Shand"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sabine is a Mandalorian fighter and artist."
+  },
+  {
+    "id": "starwars_curated_0005",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "Which Star Wars character is a reprogrammed Imperial security droid in Rogue One?",
+    "options": [
+      "C-3PO",
+      "D-O",
+      "R5-D4",
+      "K-2SO"
+    ],
+    "answerIndex": 3,
+    "explanation": "K-2SO works with Cassian Andor after being reprogrammed."
+  },
+  {
+    "id": "starwars_curated_0006",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "In The Bad Batch, which young clone travels with Hunter and his squad?",
+    "options": [
+      "Rey",
+      "Jyn",
+      "Omega",
+      "Leia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Omega joins Clone Force 99 after they leave Kamino."
+  },
+  {
+    "id": "starwars_curated_0007",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "What is the name of the tiny, large-eared green child protected by Din Djarin?",
+    "options": [
+      "Watto",
+      "Grogu",
+      "Yaddle",
+      "Jabba"
+    ],
+    "answerIndex": 1,
+    "explanation": "Grogu is the child who becomes Din Djarin's companion and foundling."
+  },
+  {
+    "id": "starwars_curated_0008",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "In Star Wars Rebels, which young hero grows up on Lothal?",
+    "options": [
+      "Ezra Bridger",
+      "Anakin Skywalker",
+      "Luke Skywalker",
+      "Cal Kestis"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ezra's connection to Lothal is central to the series."
+  },
+  {
+    "id": "starwars_curated_0009",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "In Rogue One, what do the rebels try to steal from Scarif?",
+    "options": [
+      "A Sith throne",
+      "Yoda's cane",
+      "A podracing engine",
+      "The Death Star plans"
+    ],
+    "answerIndex": 3,
+    "explanation": "The stolen plans reveal how the Death Star can be destroyed."
+  },
+  {
+    "id": "starwars_curated_0010",
+    "category": "starwars",
+    "difficulty": "easy",
+    "question": "Which member of the Bad Batch is especially known for his great physical strength?",
+    "options": [
+      "Crosshair",
+      "Echo",
+      "Wrecker",
+      "Tech"
+    ],
+    "answerIndex": 2,
+    "explanation": "Wrecker uses his strength to lift heavy objects and overpower enemies."
+  },
+  {
+    "id": "starwars_curated_0011",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "In Star Wars Rebels, who becomes Ezra Bridger's Jedi teacher?",
+    "options": [
+      "Count Dooku",
+      "Kanan Jarrus",
+      "Mace Windu",
+      "Qui-Gon Jinn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kanan, a survivor of Order 66, trains Ezra in the ways of the Force."
+  },
+  {
+    "id": "starwars_curated_0012",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "What species is Hera Syndulla?",
+    "options": [
+      "Twi'lek",
+      "Togruta",
+      "Chiss",
+      "Mirialan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hera is a Twi'lek from Ryloth."
+  },
+  {
+    "id": "starwars_curated_0013",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "Which Ryloth resistance leader is Hera Syndulla's father?",
+    "options": [
+      "Bail Organa",
+      "Saw Gerrera",
+      "Jan Dodonna",
+      "Cham Syndulla"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cham Syndulla fights for Ryloth's freedom during the Clone Wars and the Imperial era."
+  },
+  {
+    "id": "starwars_curated_0014",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "In Rogue One, who secretly builds a weakness into the Death Star?",
+    "options": [
+      "Wilhuff Tarkin",
+      "Saw Gerrera",
+      "Galen Erso",
+      "Orson Krennic"
+    ],
+    "answerIndex": 2,
+    "explanation": "Galen designs a flaw that can trigger a catastrophic chain reaction."
+  },
+  {
+    "id": "starwars_curated_0015",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "Which planet's Imperial archive holds the Death Star plans in Rogue One?",
+    "options": [
+      "Mustafar",
+      "Scarif",
+      "Naboo",
+      "Hoth"
+    ],
+    "answerIndex": 1,
+    "explanation": "Scarif is a heavily defended tropical world with an Imperial data vault."
+  },
+  {
+    "id": "starwars_curated_0016",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "What is Clone Force 99 better known as?",
+    "options": [
+      "The Bad Batch",
+      "The Knights of Ren",
+      "Rogue Squadron",
+      "The Inquisitorius"
+    ],
+    "answerIndex": 0,
+    "explanation": "Clone Force 99 is the unusually skilled squad at the center of The Bad Batch."
+  },
+  {
+    "id": "starwars_curated_0017",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "In Andor, which planet is home to Cassian's adoptive mother Maarva?",
+    "options": [
+      "Aldhani",
+      "Narkina 5",
+      "Coruscant",
+      "Ferrix"
+    ],
+    "answerIndex": 3,
+    "explanation": "Maarva lives on Ferrix, where Cassian grew up after leaving Kenari."
+  },
+  {
+    "id": "starwars_curated_0018",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "In Andor, what does Luthen Rael publicly run on Coruscant?",
+    "options": [
+      "A moisture farm",
+      "A droid factory",
+      "An antiquities shop",
+      "A podracing team"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luthen's shop provides a cover for his secret rebel activities."
+  },
+  {
+    "id": "starwars_curated_0019",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "In Rebels, what is the name of the small shuttle carried by the Ghost?",
+    "options": [
+      "Executor",
+      "Phantom",
+      "Outrider",
+      "Supremacy"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Phantom can detach from the Ghost for smaller missions."
+  },
+  {
+    "id": "starwars_curated_0020",
+    "category": "starwars",
+    "difficulty": "medium",
+    "question": "Which Bad Batch member is the squad's specialist sniper?",
+    "options": [
+      "Crosshair",
+      "Wrecker",
+      "Hunter",
+      "Tech"
+    ],
+    "answerIndex": 0,
+    "explanation": "Crosshair's exceptional marksmanship is his defining skill."
+  },
+  {
+    "id": "starwars_curated_0021",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "What was Kanan Jarrus's name when he was a Jedi Padawan?",
+    "options": [
+      "Quinlan Vos",
+      "Sifo-Dyas",
+      "Cere Junda",
+      "Caleb Dume"
+    ],
+    "answerIndex": 3,
+    "explanation": "Caleb Dume adopts the name Kanan Jarrus while hiding from the Empire."
+  },
+  {
+    "id": "starwars_curated_0022",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "Which Jedi Master trained Caleb Dume before Order 66?",
+    "options": [
+      "Luminara Unduli",
+      "Aayla Secura",
+      "Depa Billaba",
+      "Shaak Ti"
+    ],
+    "answerIndex": 2,
+    "explanation": "Depa Billaba helps her Padawan escape during the clone attack."
+  },
+  {
+    "id": "starwars_curated_0023",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "What species is Zeb Orrelios from Star Wars Rebels?",
+    "options": [
+      "Bothan",
+      "Lasat",
+      "Wookiee",
+      "Ithorian"
+    ],
+    "answerIndex": 1,
+    "explanation": "Zeb is a survivor of the Imperial attack on his people, the Lasat."
+  },
+  {
+    "id": "starwars_curated_0024",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "Which space-dwelling creatures help Ezra take Thrawn's fleet away from Lothal?",
+    "options": [
+      "Purrgil",
+      "Mynocks",
+      "Porgs",
+      "Kowakian monkey-lizards"
+    ],
+    "answerIndex": 0,
+    "explanation": "Purrgil can travel through hyperspace and respond to Ezra's connection with the Force."
+  },
+  {
+    "id": "starwars_curated_0025",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "What Imperial rank does Orson Krennic hold in Rogue One?",
+    "options": [
+      "Grand Admiral",
+      "Moff",
+      "Emperor",
+      "Director"
+    ],
+    "answerIndex": 3,
+    "explanation": "Director Krennic oversees the Death Star's construction for the Empire."
+  },
+  {
+    "id": "starwars_curated_0026",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "In Rogue One, what nickname does Galen Erso use for Jyn?",
+    "options": [
+      "Firefly",
+      "Moonbeam",
+      "Stardust",
+      "Skywalker"
+    ],
+    "answerIndex": 2,
+    "explanation": "Stardust is also the archive label Jyn recognizes while searching for the plans."
+  },
+  {
+    "id": "starwars_curated_0027",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "What is the name of Hera and Kanan's son?",
+    "options": [
+      "Jai Kell",
+      "Jacen Syndulla",
+      "Ben Solo",
+      "Anakin Solo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jacen Syndulla appears at the end of Rebels and in Ahsoka."
+  },
+  {
+    "id": "starwars_curated_0028",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "In Andor season 1, what astronomical event provides cover for the Aldhani heist escape?",
+    "options": [
+      "The Eye",
+      "The Great Conjunction",
+      "The Long Night",
+      "The Eclipse of Jedha"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Eye fills Aldhani's sky with a dazzling meteor-like display."
+  },
+  {
+    "id": "starwars_curated_0029",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "In The Bad Batch, which former clone trooper has cybernetic replacements and joins the squad?",
+    "options": [
+      "Cody",
+      "Rex",
+      "Wolffe",
+      "Echo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Echo joins Clone Force 99 after being rescued from the Techno Union."
+  },
+  {
+    "id": "starwars_curated_0030",
+    "category": "starwars",
+    "difficulty": "hard",
+    "question": "In Star Wars Rebels, which former Imperial agent eventually helps the rebels?",
+    "options": [
+      "Admiral Piett",
+      "Moff Jerjerrod",
+      "Alexsandr Kallus",
+      "Orson Krennic"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kallus becomes disillusioned with the Empire and works as a rebel informant."
   }
 ]

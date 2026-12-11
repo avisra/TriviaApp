@@ -14,7 +14,7 @@
     ".html": "text/html"
   },
   "globalHeaders": {
-    "cache-control": "must-revalidate, max-age=3600"
+    "cache-control": "no-cache"
   },
   "routes": [
     {
@@ -42,7 +42,19 @@
       "route": "/manifest.webmanifest",
       "headers": {
         "content-type": "application/manifest+json",
-        "cache-control": "public, max-age=604800, immutable"
+        "cache-control": "no-cache"
+      }
+    },
+    {
+      "route": "/sw.js",
+      "headers": {
+        "cache-control": "no-cache"
+      }
+    },
+    {
+      "route": "/registerSW.js",
+      "headers": {
+        "cache-control": "no-cache"
       }
     },
     {

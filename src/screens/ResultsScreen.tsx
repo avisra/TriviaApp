@@ -1,115 +1,31 @@
-import React, { useEffect } from 'react';
-import type { PlayerScore } from '../types';
+import { useState } from 'react';
+import type { PlayerScore, AnswerRecord } from '../types';
+import { getCategory } from '../data/categories';
 import './ResultsScreen.css';
 
-interface ResultsScreenProps {
-  playerScores: PlayerScore[];
-  onPlayAgain: () => void;
-}
-
-export const ResultsScreen: React.FC<ResultsScreenProps> = ({
-  playerScores,
-  onPlayAgain,
-}) => {
-  // Sort players by score (descending)
-  const sortedScores = [...playerScores].sort((a, b) => b.score - a.score);
-  const winner = sortedScores[0];
-  const isTie = sortedScores.filter(p => p.score === winner.score).length > 1;
-
-  // Play celebratory sound when results appear
-  useEffect(() => {
-    // Create a simple celebratory sound using Web Audio API
-    const playVictorySound = () => {
-      try {
-        const audioContext = new (window.AudioContext || (window as any).webkitAudioContext)();
-        
-        // Play a victory fanfare (do-mi-sol-do)
-        const notes = [261.63, 329.63, 392.00, 523.25]; // C4, E4, G4, C5
-        const duration = 0.15;
-        
-        notes.forEach((frequency, index) => {
-          const oscillator = audioContext.createOscillator();
-          const gainNode = audioContext.createGain();
-          
-          oscillator.connect(gainNode);
-          gainNode.connect(audioContext.destination);
-          
-          oscillator.frequency.value = frequency;
-          oscillator.type = 'sine';
-          
-          const startTime = audioContext.currentTime + (index * duration);
-          gainNode.gain.setValueAtTime(0.3, startTime);
-          gainNode.gain.exponentialRampToValueAtTime(0.01, startTime + duration);
-          
-          oscillator.start(startTime);
-          oscillator.stop(startTime + duration);
-        });
-      } catch (error) {
-        // Silently fail if audio context is not available
-        console.log('Audio playback not available');
-      }
-    };
-
-    playVictorySound();
-  }, []);
-
-  return (
-    <div className="screen results-screen">
-      <div className="results-content">
-        <h1 className="results-title">
-          {isTie ? '🎉 It\'s a Tie! 🎉' : '🏆 We Have a Winner! 🏆'}
-        </h1>
-
-        {!isTie && (
-          <div className="winner-announcement" style={{ background: winner.color }}>
-            <div className="winner-badge">
-              {winner.name}
-            </div>
-            <p className="winner-score">
-              {winner.score} out of {winner.totalQuestions} correct!
-            </p>
-          </div>
-        )}
-
-        {isTie && (
-          <div className="tie-announcement">
-            <p className="tie-text">
-              {sortedScores
-                .filter(p => p.score === winner.score)
-                .map(p => p.name)
-                .join(' & ')}{' '}
-              tied with {winner.score} points!
-            </p>
-          </div>
-        )}
-
-        <div className="scoreboard">
-          <h2 className="scoreboard-title">Final Scores</h2>
-          {sortedScores.map((player, index) => (
-            <div
-              key={player.playerNumber}
-              className={`score-row ${index === 0 && !isTie ? 'winner-row' : ''}`}
-              style={{ borderLeft: `6px solid ${player.color}` }}
-            >
-              <span className="player-name">
-                {index === 0 && !isTie && '👑 '}
-                {player.name}
-              </span>
-              <span className="player-final-score">
-                {player.score}/{player.totalQuestions}
-                <span className="percentage">
-                  {' '}
-                  ({Math.round((player.score / player.totalQuestions) * 100)}%)
-                </span>
-              </span>
-            </div>
-          ))}
-        </div>
-
-        <button className="play-again-button" onClick={onPlayAgain}>
-          Play Again 🎮
-        </button>
-      </div>
+interface Props { playerScores: PlayerScore[]; answers: AnswerRecord[]; onPlayAgain: () => void; onChangeSetup: () => void; onHome: () => void; }
+export function ResultsScreen({ playerScores, answers, onPlayAgain, onChangeSetup, onHome }: Props) {
+  const [onlyMissed,setOnlyMissed] = useState(true);
+  const [reviewPlayer,setReviewPlayer] = useState('all');
+  const sorted = [...playerScores].sort((a,b) => b.score - a.score);
+  const leaders = sorted.filter(p => p.score === sorted[0].score);
+  const solo = playerScores.length === 1;
+  const missed = answers.filter(a => a.selectedAnswer !== a.question.answerIndex).length;
+  const review = answers.filter(a => (!onlyMissed || a.selectedAnswer !== a.question.answerIndex) && (reviewPlayer === 'all' || a.playerNumber === Number(reviewPlayer)));
+  return <main className="screen results-screen">
+    <div className="results-intro"><span className="results-star" aria-hidden="true">✦</span><div className="eyebrow">Curiosity looks good on you</div>
+      <h1>{solo ? 'Look what you learned!' : leaders.length > 1 ? 'A shared victory!' : leaders[0].name + ' takes the crown!'}</h1>
+      <p className="subheading">{solo ? 'Every question is a little discovery. Ready for another?' : leaders.length > 1 ? leaders.map(p => p.name).join(' & ') + ' tied for first place.' : 'Great game, everyone. There’s always something new to discover.'}</p>
     </div>
-  );
-};
+    <section className="scoreboard panel" aria-labelledby="scores-title"><h2 id="scores-title">{solo ? 'Your score' : 'The final scores'}</h2>{sorted.map(p => <div className="score-row" key={p.playerNumber}><div className="score-player"><span className="score-rank">{solo ? '★' : sorted.findIndex(s => s.score === p.score) + 1}</span><span className="player-dot" style={{ background: p.color }} /><strong>{p.name}</strong></div><div className="final-score"><strong>{p.score}<span> / {p.totalQuestions}</span></strong><small>{Math.round(p.score / p.totalQuestions * 100)}% correct</small></div></div>)}</section>
+    <div className="result-actions"><button className="primary-button" onClick={onPlayAgain}>Play again · same setup →</button><button className="secondary-button" onClick={onChangeSetup}>Change categories & settings</button><button className="text-button" onClick={onHome}>Back to home</button></div>
+    <section className="review-section" aria-labelledby="review-title">
+      <div className="review-heading"><div><div className="eyebrow">Take something with you</div><h2 id="review-title">Your question recap</h2></div><span className="pill">{answers.length - missed} correct · {missed} to revisit</span></div>
+      <div className="review-controls"><label><input type="checkbox" checked={onlyMissed} onChange={e => setOnlyMissed(e.target.checked)} /> Show missed & skipped only</label>{!solo && <select value={reviewPlayer} onChange={e => setReviewPlayer(e.target.value)} aria-label="Filter recap by player"><option value="all">All players</option>{playerScores.map(p => <option key={p.playerNumber} value={p.playerNumber}>{p.name}</option>)}</select>}</div>
+      {review.length === 0 ? <div className="panel recap-empty"><h3>{missed === 0 ? 'A perfect round. Nicely done!' : 'Nothing to revisit here.'}</h3><p>Uncheck the filter to see all your questions.</p></div> : <div className="review-list">{review.map((a,i) => <details className="review-item" key={a.playerNumber + '-' + a.question.id + '-' + i}>
+        <summary><span className={a.selectedAnswer === a.question.answerIndex ? 'review-mark right' : 'review-mark'} aria-label={a.selectedAnswer === a.question.answerIndex ? 'Correct' : 'Missed'}>{a.selectedAnswer === a.question.answerIndex ? '✓' : '↻'}</span><span>{a.question.question}<small>{!solo && (playerScores.find(p => p.playerNumber === a.playerNumber)?.name + ' · ')}{a.question.topic || getCategory(a.question.category)?.name}</small></span><span className="review-expand" aria-hidden="true">+</span></summary>
+        <div className="review-answer"><p>Your answer: <strong>{a.selectedAnswer === null ? 'Skipped' : a.question.options[a.selectedAnswer]}</strong></p><p>Correct answer: <strong>{a.question.options[a.question.answerIndex]}</strong></p>{a.question.explanation && <p>{a.question.explanation}</p>}</div>
+      </details>)}</div>}
+    </section>
+  </main>;
+}

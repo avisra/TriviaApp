@@ -4,7 +4,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Mickey Mouse's dog?",
-    "options": ["Goofy", "Pluto", "Max", "Bruno"],
+    "options": [
+      "Goofy",
+      "Pluto",
+      "Max",
+      "Bruno"
+    ],
     "answerIndex": 1
   },
   {
@@ -12,7 +17,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Snow White's bow?",
-    "options": ["Blue", "Yellow", "Red", "Pink"],
+    "options": [
+      "Blue",
+      "Yellow",
+      "Red",
+      "Pink"
+    ],
     "answerIndex": 2
   },
   {
@@ -20,7 +30,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Simba?",
-    "options": ["Tiger", "Lion", "Bear", "Panther"],
+    "options": [
+      "Tiger",
+      "Lion",
+      "Bear",
+      "Panther"
+    ],
     "answerIndex": 1
   },
   {
@@ -28,7 +43,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Elsa's sister?",
-    "options": ["Aurora", "Anna", "Ariel", "Belle"],
+    "options": [
+      "Aurora",
+      "Anna",
+      "Ariel",
+      "Belle"
+    ],
     "answerIndex": 1
   },
   {
@@ -36,7 +56,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Cinderella's ball gown?",
-    "options": ["Pink", "Yellow", "Blue", "Purple"],
+    "options": [
+      "Pink",
+      "Yellow",
+      "Blue",
+      "Purple"
+    ],
     "answerIndex": 2
   },
   {
@@ -44,7 +69,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Dumbo?",
-    "options": ["Elephant", "Giraffe", "Horse", "Camel"],
+    "options": [
+      "Elephant",
+      "Giraffe",
+      "Horse",
+      "Camel"
+    ],
     "answerIndex": 0
   },
   {
@@ -52,7 +82,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the mouse in Cinderella?",
-    "options": ["Jerry", "Gus", "Mickey", "Stuart"],
+    "options": [
+      "Jerry",
+      "Gus",
+      "Mickey",
+      "Stuart"
+    ],
     "answerIndex": 1
   },
   {
@@ -60,7 +95,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Winnie the Pooh?",
-    "options": ["Dog", "Cat", "Bear", "Rabbit"],
+    "options": [
+      "Dog",
+      "Cat",
+      "Bear",
+      "Rabbit"
+    ],
     "answerIndex": 2
   },
   {
@@ -68,7 +108,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the cowboy in Toy Story?",
-    "options": ["Buzz", "Woody", "Rex", "Slinky"],
+    "options": [
+      "Buzz",
+      "Woody",
+      "Rex",
+      "Slinky"
+    ],
     "answerIndex": 1
   },
   {
@@ -76,7 +121,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Mickey Mouse's shorts?",
-    "options": ["Blue", "Green", "Red", "Yellow"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
     "answerIndex": 2
   },
   {
@@ -84,7 +134,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess with long magical hair?",
-    "options": ["Rapunzel", "Merida", "Tiana", "Moana"],
+    "options": [
+      "Rapunzel",
+      "Merida",
+      "Tiana",
+      "Moana"
+    ],
     "answerIndex": 0
   },
   {
@@ -92,7 +147,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Nemo?",
-    "options": ["Shark", "Whale", "Fish", "Octopus"],
+    "options": [
+      "Shark",
+      "Whale",
+      "Fish",
+      "Octopus"
+    ],
     "answerIndex": 2
   },
   {
@@ -100,7 +160,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess who kissed a frog?",
-    "options": ["Ariel", "Belle", "Tiana", "Jasmine"],
+    "options": [
+      "Ariel",
+      "Belle",
+      "Tiana",
+      "Jasmine"
+    ],
     "answerIndex": 2
   },
   {
@@ -108,7 +173,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Ariel's tail?",
-    "options": ["Blue", "Green", "Purple", "Pink"],
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Pink"
+    ],
     "answerIndex": 1
   },
   {
@@ -116,7 +186,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "Who is Mickey Mouse's girlfriend?",
-    "options": ["Daisy", "Minnie", "Clarabelle", "Penny"],
+    "options": [
+      "Daisy",
+      "Minnie",
+      "Clarabelle",
+      "Penny"
+    ],
     "answerIndex": 1
   },
   {
@@ -124,7 +199,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Bambi?",
-    "options": ["Rabbit", "Fox", "Deer", "Squirrel"],
+    "options": [
+      "Rabbit",
+      "Fox",
+      "Deer",
+      "Squirrel"
+    ],
     "answerIndex": 2
   },
   {
@@ -132,7 +212,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the space ranger in Toy Story?",
-    "options": ["Woody", "Rex", "Buzz Lightyear", "Hamm"],
+    "options": [
+      "Woody",
+      "Rex",
+      "Buzz Lightyear",
+      "Hamm"
+    ],
     "answerIndex": 2
   },
   {
@@ -140,7 +225,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Abu from Aladdin?",
-    "options": ["Parrot", "Monkey", "Cat", "Dog"],
+    "options": [
+      "Parrot",
+      "Monkey",
+      "Cat",
+      "Dog"
+    ],
     "answerIndex": 1
   },
   {
@@ -148,7 +238,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the lion king?",
-    "options": ["Simba", "Mufasa", "Scar", "Timon"],
+    "options": [
+      "Simba",
+      "Mufasa",
+      "Scar",
+      "Timon"
+    ],
     "answerIndex": 1
   },
   {
@@ -156,7 +251,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color dress does Belle wear in Beauty and the Beast?",
-    "options": ["Blue", "Yellow", "Pink", "Green"],
+    "options": [
+      "Blue",
+      "Yellow",
+      "Pink",
+      "Green"
+    ],
     "answerIndex": 1
   },
   {
@@ -164,7 +264,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Pegasus?",
-    "options": ["Flying horse", "Dragon", "Eagle", "Lion"],
+    "options": [
+      "Flying horse",
+      "Dragon",
+      "Eagle",
+      "Lion"
+    ],
     "answerIndex": 0
   },
   {
@@ -172,7 +277,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the snowman in Frozen?",
-    "options": ["Sven", "Kristoff", "Olaf", "Hans"],
+    "options": [
+      "Sven",
+      "Kristoff",
+      "Olaf",
+      "Hans"
+    ],
     "answerIndex": 2
   },
   {
@@ -180,7 +290,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Aladdin's magic carpet friend?",
-    "options": ["Magic Carpet", "Flying Mat", "Carpet", "Magic Rug"],
+    "options": [
+      "Magic Carpet",
+      "Flying Mat",
+      "Carpet",
+      "Magic Rug"
+    ],
     "answerIndex": 0
   },
   {
@@ -188,7 +303,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Timon in The Lion King?",
-    "options": ["Warthog", "Meerkat", "Monkey", "Hyena"],
+    "options": [
+      "Warthog",
+      "Meerkat",
+      "Monkey",
+      "Hyena"
+    ],
     "answerIndex": 1
   },
   {
@@ -196,7 +316,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess in The Little Mermaid?",
-    "options": ["Belle", "Aurora", "Ariel", "Jasmine"],
+    "options": [
+      "Belle",
+      "Aurora",
+      "Ariel",
+      "Jasmine"
+    ],
     "answerIndex": 2
   },
   {
@@ -204,7 +329,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is Goofy's son's name?",
-    "options": ["Max", "Bobby", "Tommy", "Jake"],
+    "options": [
+      "Max",
+      "Bobby",
+      "Tommy",
+      "Jake"
+    ],
     "answerIndex": 0
   },
   {
@@ -212,15 +342,25 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Pumbaa?",
-    "options": ["Meerkat", "Hyena", "Warthog", "Elephant"],
+    "options": [
+      "Meerkat",
+      "Hyena",
+      "Warthog",
+      "Elephant"
+    ],
     "answerIndex": 2
   },
   {
     "id": "disney_e_0028",
     "category": "disney",
     "difficulty": "easy",
-    "question": "What is the name of the princess who slept for 100 years?",
-    "options": ["Snow White", "Aurora", "Cinderella", "Belle"],
+    "question": "Which Disney princess falls into an enchanted sleep after pricking her finger on a spinning wheel?",
+    "options": [
+      "Snow White",
+      "Aurora",
+      "Cinderella",
+      "Belle"
+    ],
     "answerIndex": 1
   },
   {
@@ -228,7 +368,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Donald Duck's girlfriend?",
-    "options": ["Minnie", "Daisy", "Clara", "Dotty"],
+    "options": [
+      "Minnie",
+      "Daisy",
+      "Clara",
+      "Dotty"
+    ],
     "answerIndex": 1
   },
   {
@@ -236,7 +381,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Tigger?",
-    "options": ["Lion", "Cat", "Tiger", "Leopard"],
+    "options": [
+      "Lion",
+      "Cat",
+      "Tiger",
+      "Leopard"
+    ],
     "answerIndex": 2
   },
   {
@@ -244,7 +394,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess in Aladdin?",
-    "options": ["Ariel", "Belle", "Jasmine", "Tiana"],
+    "options": [
+      "Ariel",
+      "Belle",
+      "Jasmine",
+      "Tiana"
+    ],
     "answerIndex": 2
   },
   {
@@ -252,7 +407,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Donald Duck?",
-    "options": ["Yellow", "Blue", "White", "Green"],
+    "options": [
+      "Yellow",
+      "Blue",
+      "White",
+      "Green"
+    ],
     "answerIndex": 2
   },
   {
@@ -260,7 +420,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Moana's rooster?",
-    "options": ["Pua", "Heihei", "Tamatoa", "Maui"],
+    "options": [
+      "Pua",
+      "Heihei",
+      "Tamatoa",
+      "Maui"
+    ],
     "answerIndex": 1
   },
   {
@@ -268,7 +433,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess with red hair and a bow?",
-    "options": ["Anna", "Ariel", "Merida", "Aurora"],
+    "options": [
+      "Anna",
+      "Ariel",
+      "Merida",
+      "Aurora"
+    ],
     "answerIndex": 2
   },
   {
@@ -276,7 +446,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Sven in Frozen?",
-    "options": ["Dog", "Horse", "Reindeer", "Moose"],
+    "options": [
+      "Dog",
+      "Horse",
+      "Reindeer",
+      "Moose"
+    ],
     "answerIndex": 2
   },
   {
@@ -284,7 +459,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the bear in The Jungle Book?",
-    "options": ["Bagheera", "Baloo", "Shere Khan", "King Louie"],
+    "options": [
+      "Bagheera",
+      "Baloo",
+      "Shere Khan",
+      "King Louie"
+    ],
     "answerIndex": 1
   },
   {
@@ -292,7 +472,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the fairy in Peter Pan?",
-    "options": ["Flora", "Fauna", "Tinker Bell", "Silvermist"],
+    "options": [
+      "Flora",
+      "Fauna",
+      "Tinker Bell",
+      "Silvermist"
+    ],
     "answerIndex": 2
   },
   {
@@ -300,7 +485,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Crush in Finding Nemo?",
-    "options": ["Fish", "Shark", "Sea Turtle", "Whale"],
+    "options": [
+      "Fish",
+      "Shark",
+      "Sea Turtle",
+      "Whale"
+    ],
     "answerIndex": 2
   },
   {
@@ -308,7 +498,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the girl in Monsters, Inc.?",
-    "options": ["Lily", "Boo", "Molly", "Sally"],
+    "options": [
+      "Lily",
+      "Boo",
+      "Molly",
+      "Sally"
+    ],
     "answerIndex": 1
   },
   {
@@ -316,7 +511,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the forgetful fish in Finding Nemo?",
-    "options": ["Marlin", "Nemo", "Dory", "Gill"],
+    "options": [
+      "Marlin",
+      "Nemo",
+      "Dory",
+      "Gill"
+    ],
     "answerIndex": 2
   },
   {
@@ -324,15 +524,25 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Rajah from Aladdin?",
-    "options": ["Lion", "Tiger", "Panther", "Leopard"],
+    "options": [
+      "Lion",
+      "Tiger",
+      "Panther",
+      "Leopard"
+    ],
     "answerIndex": 1
   },
   {
     "id": "disney_e_0042",
     "category": "disney",
     "difficulty": "easy",
-    "question": "What is the name of the mouse chef in Ratatouille?",
-    "options": ["Stuart", "Remy", "Jerry", "Mickey"],
+    "question": "What is the name of the rat who dreams of becoming a chef in Ratatouille?",
+    "options": [
+      "Stuart",
+      "Remy",
+      "Jerry",
+      "Mickey"
+    ],
     "answerIndex": 1
   },
   {
@@ -340,7 +550,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the toy dinosaur in Toy Story?",
-    "options": ["Spike", "Rex", "Dino", "Barney"],
+    "options": [
+      "Spike",
+      "Rex",
+      "Dino",
+      "Barney"
+    ],
     "answerIndex": 1
   },
   {
@@ -348,7 +563,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Eeyore?",
-    "options": ["Horse", "Donkey", "Mule", "Pony"],
+    "options": [
+      "Horse",
+      "Donkey",
+      "Mule",
+      "Pony"
+    ],
     "answerIndex": 1
   },
   {
@@ -356,7 +576,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the dog in Up?",
-    "options": ["Max", "Duke", "Dug", "Doug"],
+    "options": [
+      "Max",
+      "Duke",
+      "Dug",
+      "Doug"
+    ],
     "answerIndex": 2
   },
   {
@@ -364,7 +589,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Sebastian from The Little Mermaid?",
-    "options": ["Fish", "Lobster", "Crab", "Shrimp"],
+    "options": [
+      "Fish",
+      "Lobster",
+      "Crab",
+      "Shrimp"
+    ],
     "answerIndex": 2
   },
   {
@@ -372,7 +602,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the villain in 101 Dalmatians?",
-    "options": ["Maleficent", "Ursula", "Cruella de Vil", "Evil Queen"],
+    "options": [
+      "Maleficent",
+      "Ursula",
+      "Cruella de Vil",
+      "Evil Queen"
+    ],
     "answerIndex": 2
   },
   {
@@ -380,7 +615,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the island princess who sails the ocean?",
-    "options": ["Ariel", "Pocahontas", "Moana", "Tiana"],
+    "options": [
+      "Ariel",
+      "Pocahontas",
+      "Moana",
+      "Tiana"
+    ],
     "answerIndex": 2
   },
   {
@@ -388,7 +628,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Piglet?",
-    "options": ["Pig", "Rabbit", "Bear", "Tiger"],
+    "options": [
+      "Pig",
+      "Rabbit",
+      "Bear",
+      "Tiger"
+    ],
     "answerIndex": 0
   },
   {
@@ -396,7 +641,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the toy cowgirl in Toy Story?",
-    "options": ["Bo Peep", "Jessie", "Barbie", "Dolly"],
+    "options": [
+      "Bo Peep",
+      "Jessie",
+      "Barbie",
+      "Dolly"
+    ],
     "answerIndex": 1
   },
   {
@@ -404,7 +654,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the big blue monster in Monsters, Inc.?",
-    "options": ["Mike", "Randall", "Sulley", "George"],
+    "options": [
+      "Mike",
+      "Randall",
+      "Sulley",
+      "George"
+    ],
     "answerIndex": 2
   },
   {
@@ -412,7 +667,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Piglet's friend Rabbit?",
-    "options": ["Cat", "Dog", "Rabbit", "Mouse"],
+    "options": [
+      "Cat",
+      "Dog",
+      "Rabbit",
+      "Mouse"
+    ],
     "answerIndex": 2
   },
   {
@@ -420,7 +680,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the princess who lives under the sea?",
-    "options": ["Belle", "Ariel", "Aurora", "Cinderella"],
+    "options": [
+      "Belle",
+      "Ariel",
+      "Aurora",
+      "Cinderella"
+    ],
     "answerIndex": 1
   },
   {
@@ -428,7 +693,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color are Minnie Mouse's shoes?",
-    "options": ["Red", "Yellow", "Blue", "Pink"],
+    "options": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Pink"
+    ],
     "answerIndex": 1
   },
   {
@@ -436,7 +706,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the boy who owns Woody and Buzz?",
-    "options": ["Andy", "Sid", "Bonnie", "Carl"],
+    "options": [
+      "Andy",
+      "Sid",
+      "Bonnie",
+      "Carl"
+    ],
     "answerIndex": 0
   },
   {
@@ -444,7 +719,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Flounder from The Little Mermaid?",
-    "options": ["Crab", "Fish", "Octopus", "Seahorse"],
+    "options": [
+      "Crab",
+      "Fish",
+      "Octopus",
+      "Seahorse"
+    ],
     "answerIndex": 1
   },
   {
@@ -452,7 +732,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the demigod in Moana?",
-    "options": ["Tui", "Maui", "Tamatoa", "Te Fiti"],
+    "options": [
+      "Tui",
+      "Maui",
+      "Tamatoa",
+      "Te Fiti"
+    ],
     "answerIndex": 1
   },
   {
@@ -460,7 +745,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the lost boy who never grows up?",
-    "options": ["Mowgli", "Peter Pan", "Pinocchio", "Aladdin"],
+    "options": [
+      "Mowgli",
+      "Peter Pan",
+      "Pinocchio",
+      "Aladdin"
+    ],
     "answerIndex": 1
   },
   {
@@ -468,7 +758,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Maximus from Tangled?",
-    "options": ["Dog", "Horse", "Donkey", "Mule"],
+    "options": [
+      "Dog",
+      "Horse",
+      "Donkey",
+      "Mule"
+    ],
     "answerIndex": 1
   },
   {
@@ -476,7 +771,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the sea witch in The Little Mermaid?",
-    "options": ["Maleficent", "Ursula", "Cruella", "Yzma"],
+    "options": [
+      "Maleficent",
+      "Ursula",
+      "Cruella",
+      "Yzma"
+    ],
     "answerIndex": 1
   },
   {
@@ -484,7 +784,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Kaa from The Jungle Book?",
-    "options": ["Snake", "Lizard", "Crocodile", "Alligator"],
+    "options": [
+      "Snake",
+      "Lizard",
+      "Crocodile",
+      "Alligator"
+    ],
     "answerIndex": 0
   },
   {
@@ -492,7 +797,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the little elephant with big ears?",
-    "options": ["Horton", "Dumbo", "Babar", "Ellie"],
+    "options": [
+      "Horton",
+      "Dumbo",
+      "Babar",
+      "Ellie"
+    ],
     "answerIndex": 1
   },
   {
@@ -500,7 +810,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Pascal from Tangled?",
-    "options": ["Frog", "Lizard", "Chameleon", "Gecko"],
+    "options": [
+      "Frog",
+      "Lizard",
+      "Chameleon",
+      "Gecko"
+    ],
     "answerIndex": 2
   },
   {
@@ -508,7 +823,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the puppet who wants to be a real boy?",
-    "options": ["Peter Pan", "Pinocchio", "Mowgli", "Arthur"],
+    "options": [
+      "Peter Pan",
+      "Pinocchio",
+      "Mowgli",
+      "Arthur"
+    ],
     "answerIndex": 1
   },
   {
@@ -516,7 +836,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Kristoff's reindeer in Frozen?",
-    "options": ["Olaf", "Sven", "Hans", "Duke"],
+    "options": [
+      "Olaf",
+      "Sven",
+      "Hans",
+      "Duke"
+    ],
     "answerIndex": 1
   },
   {
@@ -524,7 +849,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is Tinker Bell's dress?",
-    "options": ["Blue", "Green", "Yellow", "Pink"],
+    "options": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Pink"
+    ],
     "answerIndex": 1
   },
   {
@@ -532,7 +862,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the monster with one eye in Monsters, Inc.?",
-    "options": ["Sulley", "Mike", "Randall", "George"],
+    "options": [
+      "Sulley",
+      "Mike",
+      "Randall",
+      "George"
+    ],
     "answerIndex": 1
   },
   {
@@ -540,7 +875,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Meeko from Pocahontas?",
-    "options": ["Squirrel", "Raccoon", "Skunk", "Otter"],
+    "options": [
+      "Squirrel",
+      "Raccoon",
+      "Skunk",
+      "Otter"
+    ],
     "answerIndex": 1
   },
   {
@@ -548,7 +888,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the boy in The Jungle Book?",
-    "options": ["Tarzan", "Mowgli", "Peter", "Arthur"],
+    "options": [
+      "Tarzan",
+      "Mowgli",
+      "Peter",
+      "Arthur"
+    ],
     "answerIndex": 1
   },
   {
@@ -556,7 +901,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Stitch?",
-    "options": ["Dog", "Cat", "Alien", "Koala"],
+    "options": [
+      "Dog",
+      "Cat",
+      "Alien",
+      "Koala"
+    ],
     "answerIndex": 2
   },
   {
@@ -564,15 +914,25 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the flying carpet owner?",
-    "options": ["Jafar", "Aladdin", "Genie", "Sultan"],
+    "options": [
+      "Jafar",
+      "Aladdin",
+      "Genie",
+      "Sultan"
+    ],
     "answerIndex": 1
   },
   {
     "id": "disney_e_0072",
     "category": "disney",
     "difficulty": "easy",
-    "question": "What kind of animal is Chip from Beauty and the Beast?",
-    "options": ["Teacup", "Clock", "Candle", "Feather Duster"],
+    "question": "What household object has Chip become in Beauty and the Beast?",
+    "options": [
+      "Teacup",
+      "Clock",
+      "Candle",
+      "Feather Duster"
+    ],
     "answerIndex": 0
   },
   {
@@ -580,7 +940,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the snowman who loves summer?",
-    "options": ["Frosty", "Olaf", "Jack", "Sven"],
+    "options": [
+      "Frosty",
+      "Olaf",
+      "Jack",
+      "Sven"
+    ],
     "answerIndex": 1
   },
   {
@@ -588,7 +953,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Lady from Lady and the Tramp?",
-    "options": ["Cat", "Dog", "Rabbit", "Fox"],
+    "options": [
+      "Cat",
+      "Dog",
+      "Rabbit",
+      "Fox"
+    ],
     "answerIndex": 1
   },
   {
@@ -596,7 +966,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Lightning McQueen's best friend?",
-    "options": ["Doc", "Ramone", "Mater", "Luigi"],
+    "options": [
+      "Doc",
+      "Ramone",
+      "Mater",
+      "Luigi"
+    ],
     "answerIndex": 2
   },
   {
@@ -604,7 +979,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the blue fish with short-term memory?",
-    "options": ["Nemo", "Marlin", "Dory", "Gill"],
+    "options": [
+      "Nemo",
+      "Marlin",
+      "Dory",
+      "Gill"
+    ],
     "answerIndex": 2
   },
   {
@@ -612,7 +992,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is King Louie from The Jungle Book?",
-    "options": ["Gorilla", "Monkey", "Orangutan", "Baboon"],
+    "options": [
+      "Gorilla",
+      "Monkey",
+      "Orangutan",
+      "Baboon"
+    ],
     "answerIndex": 2
   },
   {
@@ -620,15 +1005,25 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the Hawaiian girl who adopts Stitch?",
-    "options": ["Moana", "Lilo", "Nani", "Tiana"],
+    "options": [
+      "Moana",
+      "Lilo",
+      "Nani",
+      "Tiana"
+    ],
     "answerIndex": 1
   },
   {
     "id": "disney_e_0079",
     "category": "disney",
     "difficulty": "easy",
-    "question": "What kind of animal is Scuttle from The Little Mermaid?",
-    "options": ["Pelican", "Seagull", "Parrot", "Duck"],
+    "question": "What kind of bird is Scuttle in the 1989 animated The Little Mermaid?",
+    "options": [
+      "Pelican",
+      "Seagull",
+      "Parrot",
+      "Duck"
+    ],
     "answerIndex": 1
   },
   {
@@ -636,7 +1031,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the prince in Sleeping Beauty?",
-    "options": ["Prince Eric", "Prince Philip", "Prince Charming", "Prince Adam"],
+    "options": [
+      "Prince Eric",
+      "Prince Philip",
+      "Prince Charming",
+      "Prince Adam"
+    ],
     "answerIndex": 1
   },
   {
@@ -644,7 +1044,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Pua from Moana?",
-    "options": ["Dog", "Pig", "Chicken", "Cat"],
+    "options": [
+      "Dog",
+      "Pig",
+      "Chicken",
+      "Cat"
+    ],
     "answerIndex": 1
   },
   {
@@ -652,7 +1057,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the ice queen in Frozen?",
-    "options": ["Anna", "Elsa", "Aurora", "Ariel"],
+    "options": [
+      "Anna",
+      "Elsa",
+      "Aurora",
+      "Ariel"
+    ],
     "answerIndex": 1
   },
   {
@@ -660,7 +1070,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Bruce from Finding Nemo?",
-    "options": ["Dolphin", "Whale", "Shark", "Octopus"],
+    "options": [
+      "Dolphin",
+      "Whale",
+      "Shark",
+      "Octopus"
+    ],
     "answerIndex": 2
   },
   {
@@ -668,7 +1083,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the genie in Aladdin?",
-    "options": ["Jafar", "Iago", "Genie", "Sultan"],
+    "options": [
+      "Jafar",
+      "Iago",
+      "Genie",
+      "Sultan"
+    ],
     "answerIndex": 2
   },
   {
@@ -676,7 +1096,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Mushu from Mulan?",
-    "options": ["Snake", "Dragon", "Lizard", "Salamander"],
+    "options": [
+      "Snake",
+      "Dragon",
+      "Lizard",
+      "Salamander"
+    ],
     "answerIndex": 1
   },
   {
@@ -684,7 +1109,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the little girl in Monsters, Inc. that Sulley calls?",
-    "options": ["Molly", "Boo", "Sally", "Lily"],
+    "options": [
+      "Molly",
+      "Boo",
+      "Sally",
+      "Lily"
+    ],
     "answerIndex": 1
   },
   {
@@ -692,7 +1122,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Thumper from Bambi?",
-    "options": ["Deer", "Rabbit", "Skunk", "Squirrel"],
+    "options": [
+      "Deer",
+      "Rabbit",
+      "Skunk",
+      "Squirrel"
+    ],
     "answerIndex": 1
   },
   {
@@ -700,7 +1135,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the girl who goes to Wonderland?",
-    "options": ["Alice", "Belle", "Aurora", "Anna"],
+    "options": [
+      "Alice",
+      "Belle",
+      "Aurora",
+      "Anna"
+    ],
     "answerIndex": 0
   },
   {
@@ -708,7 +1148,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Roo from Winnie the Pooh?",
-    "options": ["Rabbit", "Bear", "Kangaroo", "Tiger"],
+    "options": [
+      "Rabbit",
+      "Bear",
+      "Kangaroo",
+      "Tiger"
+    ],
     "answerIndex": 2
   },
   {
@@ -716,7 +1161,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the race car in Cars?",
-    "options": ["Ramone", "Lightning McQueen", "Doc Hudson", "Mater"],
+    "options": [
+      "Ramone",
+      "Lightning McQueen",
+      "Doc Hudson",
+      "Mater"
+    ],
     "answerIndex": 1
   },
   {
@@ -724,7 +1174,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Flower from Bambi?",
-    "options": ["Rabbit", "Deer", "Skunk", "Squirrel"],
+    "options": [
+      "Rabbit",
+      "Deer",
+      "Skunk",
+      "Squirrel"
+    ],
     "answerIndex": 2
   },
   {
@@ -732,7 +1187,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the pig in Moana?",
-    "options": ["Pua", "Heihei", "Maui", "Tamatoa"],
+    "options": [
+      "Pua",
+      "Heihei",
+      "Maui",
+      "Tamatoa"
+    ],
     "answerIndex": 0
   },
   {
@@ -740,7 +1200,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Mr. Big from Zootopia?",
-    "options": ["Mouse", "Rat", "Hamster", "Shrew"],
+    "options": [
+      "Mouse",
+      "Rat",
+      "Hamster",
+      "Shrew"
+    ],
     "answerIndex": 3
   },
   {
@@ -748,7 +1213,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the boy who can fly?",
-    "options": ["Aladdin", "Peter Pan", "Tarzan", "Mowgli"],
+    "options": [
+      "Aladdin",
+      "Peter Pan",
+      "Tarzan",
+      "Mowgli"
+    ],
     "answerIndex": 1
   },
   {
@@ -756,7 +1226,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Nick Wilde from Zootopia?",
-    "options": ["Wolf", "Dog", "Fox", "Cat"],
+    "options": [
+      "Wolf",
+      "Dog",
+      "Fox",
+      "Cat"
+    ],
     "answerIndex": 2
   },
   {
@@ -764,7 +1239,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the little alien in Lilo and Stitch?",
-    "options": ["Angel", "Stitch", "Jumba", "Pleakley"],
+    "options": [
+      "Angel",
+      "Stitch",
+      "Jumba",
+      "Pleakley"
+    ],
     "answerIndex": 1
   },
   {
@@ -772,7 +1252,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Judy Hopps from Zootopia?",
-    "options": ["Fox", "Cat", "Rabbit", "Mouse"],
+    "options": [
+      "Fox",
+      "Cat",
+      "Rabbit",
+      "Mouse"
+    ],
     "answerIndex": 2
   },
   {
@@ -780,7 +1265,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Cinderella's stepmother?",
-    "options": ["Lady Tremaine", "Maleficent", "Ursula", "Cruella"],
+    "options": [
+      "Lady Tremaine",
+      "Maleficent",
+      "Ursula",
+      "Cruella"
+    ],
     "answerIndex": 0
   },
   {
@@ -788,7 +1278,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What kind of animal is Bagheera from The Jungle Book?",
-    "options": ["Tiger", "Lion", "Panther", "Leopard"],
+    "options": [
+      "Tiger",
+      "Lion",
+      "Panther",
+      "Leopard"
+    ],
     "answerIndex": 2
   },
   {
@@ -796,7 +1291,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the wooden boy?",
-    "options": ["Peter Pan", "Pinocchio", "Mowgli", "Arthur"],
+    "options": [
+      "Peter Pan",
+      "Pinocchio",
+      "Mowgli",
+      "Arthur"
+    ],
     "answerIndex": 1
   },
   {
@@ -804,7 +1304,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What are the names of Cinderella's two stepsisters?",
-    "options": ["Drizella and Anastasia", "Ursula and Morgana", "Flora and Fauna", "Anna and Elsa"],
+    "options": [
+      "Drizella and Anastasia",
+      "Ursula and Morgana",
+      "Flora and Fauna",
+      "Anna and Elsa"
+    ],
     "answerIndex": 0
   },
   {
@@ -812,7 +1317,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does Hakuna Matata mean?",
-    "options": ["Good morning", "No worries", "Thank you", "Goodbye"],
+    "options": [
+      "Good morning",
+      "No worries",
+      "Thank you",
+      "Goodbye"
+    ],
     "answerIndex": 1
   },
   {
@@ -820,7 +1330,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Belle's father in Beauty and the Beast?",
-    "options": ["Maurice", "Gaston", "LeFou", "Lumiere"],
+    "options": [
+      "Maurice",
+      "Gaston",
+      "LeFou",
+      "Lumiere"
+    ],
     "answerIndex": 0
   },
   {
@@ -828,7 +1343,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many dwarfs are there in Snow White?",
-    "options": ["5", "6", "7", "8"],
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
     "answerIndex": 2
   },
   {
@@ -836,7 +1356,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the kingdom in Frozen?",
-    "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"],
+    "options": [
+      "Arendelle",
+      "Corona",
+      "DunBroch",
+      "Agrabah"
+    ],
     "answerIndex": 0
   },
   {
@@ -844,7 +1369,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does Rapunzel use as a weapon?",
-    "options": ["A sword", "Her hair", "A frying pan", "A bow"],
+    "options": [
+      "A sword",
+      "Her hair",
+      "A frying pan",
+      "A bow"
+    ],
     "answerIndex": 2
   },
   {
@@ -852,7 +1382,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Simba's uncle?",
-    "options": ["Mufasa", "Scar", "Zazu", "Rafiki"],
+    "options": [
+      "Mufasa",
+      "Scar",
+      "Zazu",
+      "Rafiki"
+    ],
     "answerIndex": 1
   },
   {
@@ -860,7 +1395,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the restaurant in Ratatouille?",
-    "options": ["Gusteau's", "Le Petit Chef", "La Ratatouille", "Chez Remy"],
+    "options": [
+      "Gusteau's",
+      "Le Petit Chef",
+      "La Ratatouille",
+      "Chez Remy"
+    ],
     "answerIndex": 0
   },
   {
@@ -868,7 +1408,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Flynn Rider's real name in Tangled?",
-    "options": ["Eric", "Eugene Fitzherbert", "Philip", "Kristoff"],
+    "options": [
+      "Eric",
+      "Eugene Fitzherbert",
+      "Philip",
+      "Kristoff"
+    ],
     "answerIndex": 1
   },
   {
@@ -876,7 +1421,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many brothers does Prince Hans have in Frozen?",
-    "options": ["10", "11", "12", "13"],
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
     "answerIndex": 2
   },
   {
@@ -884,7 +1434,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Ariel's father?",
-    "options": ["King Neptune", "King Triton", "King Sebastian", "King Poseidon"],
+    "options": [
+      "King Neptune",
+      "King Triton",
+      "King Sebastian",
+      "King Poseidon"
+    ],
     "answerIndex": 1
   },
   {
@@ -892,7 +1447,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Mulan's dragon sidekick?",
-    "options": ["Shenron", "Mushu", "Sisu", "Draco"],
+    "options": [
+      "Shenron",
+      "Mushu",
+      "Sisu",
+      "Draco"
+    ],
     "answerIndex": 1
   },
   {
@@ -900,7 +1460,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What type of fish is Nemo?",
-    "options": ["Blue Tang", "Clownfish", "Pufferfish", "Angelfish"],
+    "options": [
+      "Blue Tang",
+      "Clownfish",
+      "Pufferfish",
+      "Angelfish"
+    ],
     "answerIndex": 1
   },
   {
@@ -908,7 +1473,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in The Little Mermaid?",
-    "options": ["Morgana", "Ursula", "Maleficent", "Yzma"],
+    "options": [
+      "Morgana",
+      "Ursula",
+      "Maleficent",
+      "Yzma"
+    ],
     "answerIndex": 1
   },
   {
@@ -916,7 +1486,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Pocahontas's hummingbird friend?",
-    "options": ["Flit", "Meeko", "Percy", "John"],
+    "options": [
+      "Flit",
+      "Meeko",
+      "Percy",
+      "John"
+    ],
     "answerIndex": 0
   },
   {
@@ -924,7 +1499,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Andy's neighbor in Toy Story?",
-    "options": ["Billy", "Sid", "Tommy", "Bobby"],
+    "options": [
+      "Billy",
+      "Sid",
+      "Tommy",
+      "Bobby"
+    ],
     "answerIndex": 1
   },
   {
@@ -932,7 +1512,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What are the names of the three good fairies in Sleeping Beauty?",
-    "options": ["Faith, Hope, and Charity", "Flora, Fauna, and Merryweather", "Rose, Lily, and Violet", "Dawn, Day, and Dusk"],
+    "options": [
+      "Faith, Hope, and Charity",
+      "Flora, Fauna, and Merryweather",
+      "Rose, Lily, and Violet",
+      "Dawn, Day, and Dusk"
+    ],
     "answerIndex": 1
   },
   {
@@ -940,7 +1525,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Sleeping Beauty?",
-    "options": ["Ursula", "Maleficent", "Evil Queen", "Cruella"],
+    "options": [
+      "Ursula",
+      "Maleficent",
+      "Evil Queen",
+      "Cruella"
+    ],
     "answerIndex": 1
   },
   {
@@ -948,7 +1538,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the candlestick in Beauty and the Beast?",
-    "options": ["Cogsworth", "Lumiere", "Chip", "Maurice"],
+    "options": [
+      "Cogsworth",
+      "Lumiere",
+      "Chip",
+      "Maurice"
+    ],
     "answerIndex": 1
   },
   {
@@ -956,7 +1551,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the clock in Beauty and the Beast?",
-    "options": ["Lumiere", "Cogsworth", "Maurice", "LeFou"],
+    "options": [
+      "Lumiere",
+      "Cogsworth",
+      "Maurice",
+      "LeFou"
+    ],
     "answerIndex": 1
   },
   {
@@ -964,7 +1564,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the prince in The Little Mermaid?",
-    "options": ["Prince Philip", "Prince Eric", "Prince Charming", "Prince Adam"],
+    "options": [
+      "Prince Philip",
+      "Prince Eric",
+      "Prince Charming",
+      "Prince Adam"
+    ],
     "answerIndex": 1
   },
   {
@@ -972,7 +1577,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many Muses are there in Hercules?",
-    "options": ["3", "4", "5", "6"],
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "answerIndex": 2
   },
   {
@@ -980,7 +1590,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the teapot in Beauty and the Beast?",
-    "options": ["Mrs. Potts", "Mrs. Teapot", "Mama Tea", "Belle"],
+    "options": [
+      "Mrs. Potts",
+      "Mrs. Teapot",
+      "Mama Tea",
+      "Belle"
+    ],
     "answerIndex": 0
   },
   {
@@ -988,7 +1603,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What city does Ratatouille take place in?",
-    "options": ["London", "Rome", "Paris", "Madrid"],
+    "options": [
+      "London",
+      "Rome",
+      "Paris",
+      "Madrid"
+    ],
     "answerIndex": 2
   },
   {
@@ -996,7 +1616,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the parrot in Aladdin?",
-    "options": ["Iago", "Zazu", "Scuttle", "Jose"],
+    "options": [
+      "Iago",
+      "Zazu",
+      "Scuttle",
+      "Jose"
+    ],
     "answerIndex": 0
   },
   {
@@ -1004,7 +1629,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Gaston's sidekick?",
-    "options": ["Maurice", "LeFou", "Lumiere", "Cogsworth"],
+    "options": [
+      "Maurice",
+      "LeFou",
+      "Lumiere",
+      "Cogsworth"
+    ],
     "answerIndex": 1
   },
   {
@@ -1012,7 +1642,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Aladdin?",
-    "options": ["Iago", "Jafar", "Sultan", "Razoul"],
+    "options": [
+      "Iago",
+      "Jafar",
+      "Sultan",
+      "Razoul"
+    ],
     "answerIndex": 1
   },
   {
@@ -1020,7 +1655,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many fingers does Mickey Mouse have?",
-    "options": ["3", "4", "5", "6"],
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "answerIndex": 1
   },
   {
@@ -1028,7 +1668,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Nemo's mother?",
-    "options": ["Dory", "Sandy", "Coral", "Pearl"],
+    "options": [
+      "Dory",
+      "Sandy",
+      "Coral",
+      "Pearl"
+    ],
     "answerIndex": 2
   },
   {
@@ -1036,7 +1681,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the hummingbird in Pocahontas?",
-    "options": ["Meeko", "Flit", "Percy", "Nakoma"],
+    "options": [
+      "Meeko",
+      "Flit",
+      "Percy",
+      "Nakoma"
+    ],
     "answerIndex": 1
   },
   {
@@ -1044,7 +1694,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Moana's grandmother?",
-    "options": ["Tala", "Sina", "Tui", "Moana"],
+    "options": [
+      "Tala",
+      "Sina",
+      "Tui",
+      "Moana"
+    ],
     "answerIndex": 0
   },
   {
@@ -1052,23 +1707,39 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Merida's mother?",
-    "options": ["Queen Eleanor", "Queen Elinor", "Queen Elizabeth", "Queen Emma"],
+    "options": [
+      "Queen Eleanor",
+      "Queen Elinor",
+      "Queen Elizabeth",
+      "Queen Emma"
+    ],
     "answerIndex": 1
   },
   {
     "id": "disney_m_0033",
     "category": "disney",
     "difficulty": "medium",
-    "question": "How many dalmatian puppies are there in 101 Dalmatians?",
-    "options": ["99", "100", "101", "15"],
-    "answerIndex": 2
+    "question": "How many Dalmatian puppies are rescued in the original animated 101 Dalmatians?",
+    "options": [
+      "99",
+      "15",
+      "101",
+      "50"
+    ],
+    "answerIndex": 0,
+    "explanation": "The 99 puppies plus Pongo and Perdita make 101 Dalmatians."
   },
   {
     "id": "disney_m_0034",
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the cricket in Pinocchio?",
-    "options": ["Jimmy Cricket", "Jiminy Cricket", "Johnny Cricket", "Jeremy Cricket"],
+    "options": [
+      "Jimmy Cricket",
+      "Jiminy Cricket",
+      "Johnny Cricket",
+      "Jeremy Cricket"
+    ],
     "answerIndex": 1
   },
   {
@@ -1076,7 +1747,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Hercules?",
-    "options": ["Zeus", "Hades", "Ares", "Poseidon"],
+    "options": [
+      "Zeus",
+      "Hades",
+      "Ares",
+      "Poseidon"
+    ],
     "answerIndex": 1
   },
   {
@@ -1084,7 +1760,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Prince Naveen's home country in The Princess and the Frog?",
-    "options": ["Maldonia", "Corona", "Arendelle", "Agrabah"],
+    "options": [
+      "Maldonia",
+      "Corona",
+      "Arendelle",
+      "Agrabah"
+    ],
     "answerIndex": 0
   },
   {
@@ -1092,7 +1773,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Hercules' pegasus?",
-    "options": ["Maximus", "Pegasus", "Sven", "Khan"],
+    "options": [
+      "Maximus",
+      "Pegasus",
+      "Sven",
+      "Khan"
+    ],
     "answerIndex": 1
   },
   {
@@ -1100,7 +1786,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Mulan's horse?",
-    "options": ["Maximus", "Khan", "Angus", "Samson"],
+    "options": [
+      "Maximus",
+      "Khan",
+      "Angus",
+      "Samson"
+    ],
     "answerIndex": 1
   },
   {
@@ -1108,7 +1799,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the bird in The Lion King who serves as Mufasa's advisor?",
-    "options": ["Iago", "Zazu", "Scuttle", "Nigel"],
+    "options": [
+      "Iago",
+      "Zazu",
+      "Scuttle",
+      "Nigel"
+    ],
     "answerIndex": 1
   },
   {
@@ -1116,7 +1812,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the kingdom in Tangled?",
-    "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"],
+    "options": [
+      "Arendelle",
+      "Corona",
+      "DunBroch",
+      "Agrabah"
+    ],
     "answerIndex": 1
   },
   {
@@ -1124,7 +1825,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Tangled?",
-    "options": ["Mother Gothel", "Lady Tremaine", "Maleficent", "Ursula"],
+    "options": [
+      "Mother Gothel",
+      "Lady Tremaine",
+      "Maleficent",
+      "Ursula"
+    ],
     "answerIndex": 0
   },
   {
@@ -1132,23 +1838,39 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What are the names of the two eels that work for Ursula?",
-    "options": ["Flotsam and Jetsam", "Flip and Flop", "Twist and Turn", "Shock and Barrel"],
+    "options": [
+      "Flotsam and Jetsam",
+      "Flip and Flop",
+      "Twist and Turn",
+      "Shock and Barrel"
+    ],
     "answerIndex": 0
   },
   {
     "id": "disney_m_0043",
     "category": "disney",
     "difficulty": "medium",
-    "question": "What is the name of Tiana's restaurant at the end of The Princess and the Frog?",
-    "options": ["Tiana's Place", "Princess Palace", "The Palace", "Royal Restaurant"],
-    "answerIndex": 0
+    "question": "What is the restaurant called at the end of The Princess and the Frog?",
+    "options": [
+      "Tiana's Palace",
+      "Tiana's Place",
+      "Naveen's Kitchen",
+      "Charlotte's Cafe"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tiana dreams of Tiana's Place, but the completed restaurant is named Tiana's Palace."
   },
   {
     "id": "disney_m_0044",
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the monkey in The Lion King?",
-    "options": ["Abu", "Rafiki", "King Louie", "Chim Chim"],
+    "options": [
+      "Abu",
+      "Rafiki",
+      "King Louie",
+      "Chim Chim"
+    ],
     "answerIndex": 1
   },
   {
@@ -1156,7 +1878,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many wishes does the Genie grant Aladdin?",
-    "options": ["1", "2", "3", "Unlimited"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Unlimited"
+    ],
     "answerIndex": 2
   },
   {
@@ -1164,7 +1891,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the kingdom where Merida lives?",
-    "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"],
+    "options": [
+      "Arendelle",
+      "Corona",
+      "DunBroch",
+      "Agrabah"
+    ],
     "answerIndex": 2
   },
   {
@@ -1172,7 +1904,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the sloth in Zootopia?",
-    "options": ["Flash", "Lightning", "Speedy", "Dash"],
+    "options": [
+      "Flash",
+      "Lightning",
+      "Speedy",
+      "Dash"
+    ],
     "answerIndex": 0
   },
   {
@@ -1180,7 +1917,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in The Jungle Book?",
-    "options": ["Scar", "Shere Khan", "Kaa", "King Louie"],
+    "options": [
+      "Scar",
+      "Shere Khan",
+      "Kaa",
+      "King Louie"
+    ],
     "answerIndex": 1
   },
   {
@@ -1188,7 +1930,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the lead toy soldier in Toy Story?",
-    "options": ["Major", "Sarge", "Captain", "General"],
+    "options": [
+      "Major",
+      "Sarge",
+      "Captain",
+      "General"
+    ],
     "answerIndex": 1
   },
   {
@@ -1196,7 +1943,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the fashion designer in The Incredibles?",
-    "options": ["Edna Mode", "Emma Mode", "Edith Mode", "Elsa Mode"],
+    "options": [
+      "Edna Mode",
+      "Emma Mode",
+      "Edith Mode",
+      "Elsa Mode"
+    ],
     "answerIndex": 0
   },
   {
@@ -1204,7 +1956,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Carl's wife in Up?",
-    "options": ["Ellen", "Emma", "Ellie", "Emily"],
+    "options": [
+      "Ellen",
+      "Emma",
+      "Ellie",
+      "Emily"
+    ],
     "answerIndex": 2
   },
   {
@@ -1212,7 +1969,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the young boy in Up?",
-    "options": ["Russell", "Kevin", "Carl", "Charles"],
+    "options": [
+      "Russell",
+      "Kevin",
+      "Carl",
+      "Charles"
+    ],
     "answerIndex": 0
   },
   {
@@ -1220,7 +1982,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the bird in Up?",
-    "options": ["Russell", "Kevin", "Dug", "Alpha"],
+    "options": [
+      "Russell",
+      "Kevin",
+      "Dug",
+      "Alpha"
+    ],
     "answerIndex": 1
   },
   {
@@ -1228,7 +1995,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Lilo's older sister?",
-    "options": ["Nani", "Tia", "Nina", "Anna"],
+    "options": [
+      "Nani",
+      "Tia",
+      "Nina",
+      "Anna"
+    ],
     "answerIndex": 0
   },
   {
@@ -1236,7 +2008,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Stitch's experiment number?",
-    "options": ["626", "625", "624", "627"],
+    "options": [
+      "626",
+      "625",
+      "624",
+      "627"
+    ],
     "answerIndex": 0
   },
   {
@@ -1244,7 +2021,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the chef in Ratatouille?",
-    "options": ["Linguini", "Gusteau", "Skinner", "Colette"],
+    "options": [
+      "Linguini",
+      "Gusteau",
+      "Skinner",
+      "Colette"
+    ],
     "answerIndex": 0
   },
   {
@@ -1252,7 +2034,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the food critic in Ratatouille?",
-    "options": ["Anton Ego", "Auguste Gusteau", "Alfredo Linguini", "Chef Skinner"],
+    "options": [
+      "Anton Ego",
+      "Auguste Gusteau",
+      "Alfredo Linguini",
+      "Chef Skinner"
+    ],
     "answerIndex": 0
   },
   {
@@ -1260,7 +2047,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Buzz Lightyear's nemesis?",
-    "options": ["Emperor Zurg", "Lotso", "Sid", "Stinky Pete"],
+    "options": [
+      "Emperor Zurg",
+      "Lotso",
+      "Sid",
+      "Stinky Pete"
+    ],
     "answerIndex": 0
   },
   {
@@ -1268,7 +2060,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the teddy bear villain in Toy Story 3?",
-    "options": ["Lotso", "Teddy", "Hugsy", "Cuddles"],
+    "options": [
+      "Lotso",
+      "Teddy",
+      "Hugsy",
+      "Cuddles"
+    ],
     "answerIndex": 0
   },
   {
@@ -1276,7 +2073,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the whale in Finding Nemo?",
-    "options": ["Willy", "Monstro", "Bailey", "The whale has no name"],
+    "options": [
+      "Willy",
+      "Monstro",
+      "Bailey",
+      "The whale has no name"
+    ],
     "answerIndex": 3
   },
   {
@@ -1284,7 +2086,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the address where Nemo is taken in Finding Nemo?",
-    "options": ["42 Wallaby Way, Sydney", "42 Wallaby Road, Sydney", "44 Wallaby Way, Sydney", "40 Wallaby Way, Sydney"],
+    "options": [
+      "42 Wallaby Way, Sydney",
+      "42 Wallaby Road, Sydney",
+      "44 Wallaby Way, Sydney",
+      "40 Wallaby Way, Sydney"
+    ],
     "answerIndex": 0
   },
   {
@@ -1292,7 +2099,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Prince Eric's dog in The Little Mermaid?",
-    "options": ["Max", "Rex", "Duke", "Bruno"],
+    "options": [
+      "Max",
+      "Rex",
+      "Duke",
+      "Bruno"
+    ],
     "answerIndex": 0
   },
   {
@@ -1300,7 +2112,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the kingdom in Brave?",
-    "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"],
+    "options": [
+      "Arendelle",
+      "Corona",
+      "DunBroch",
+      "Agrabah"
+    ],
     "answerIndex": 2
   },
   {
@@ -1308,7 +2125,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many years was the Genie trapped in the lamp?",
-    "options": ["1,000 years", "5,000 years", "10,000 years", "100,000 years"],
+    "options": [
+      "1,000 years",
+      "5,000 years",
+      "10,000 years",
+      "100,000 years"
+    ],
     "answerIndex": 2
   },
   {
@@ -1316,7 +2138,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the planet in WALL-E?",
-    "options": ["Mars", "Jupiter", "Earth", "Venus"],
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Earth",
+      "Venus"
+    ],
     "answerIndex": 2
   },
   {
@@ -1324,15 +2151,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does WALL-E stand for?",
-    "options": ["Waste Allocator Load Lifter - Earth class", "Waste Alien Load Lifter - Earth class", "World Allocator Load Lifter - Earth class", "Work Allocator Load Lifter - Earth class"],
-    "answerIndex": 0
-  },
-  {
-    "id": "disney_m_0067",
-    "category": "disney",
-    "difficulty": "medium",
-    "question": "What is the name of the boy who owns Woody before Andy?",
-    "options": ["There was no previous owner", "Sid", "Bonnie", "Al"],
+    "options": [
+      "Waste Allocator Load Lifter - Earth class",
+      "Waste Alien Load Lifter - Earth class",
+      "World Allocator Load Lifter - Earth class",
+      "Work Allocator Load Lifter - Earth class"
+    ],
     "answerIndex": 0
   },
   {
@@ -1340,7 +2164,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the superhero family's last name in The Incredibles?",
-    "options": ["Powers", "Super", "Parr", "Strong"],
+    "options": [
+      "Powers",
+      "Super",
+      "Parr",
+      "Strong"
+    ],
     "answerIndex": 2
   },
   {
@@ -1348,7 +2177,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Mr. Incredible's real name?",
-    "options": ["Bob Parr", "Robert Parr", "Brad Parr", "Bill Parr"],
+    "options": [
+      "Bob Parr",
+      "Robert Parr",
+      "Brad Parr",
+      "Bill Parr"
+    ],
     "answerIndex": 0
   },
   {
@@ -1356,7 +2190,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Elastigirl's real name?",
-    "options": ["Helen Parr", "Holly Parr", "Hannah Parr", "Hazel Parr"],
+    "options": [
+      "Helen Parr",
+      "Holly Parr",
+      "Hannah Parr",
+      "Hazel Parr"
+    ],
     "answerIndex": 0
   },
   {
@@ -1364,7 +2203,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in The Incredibles?",
-    "options": ["Syndrome", "Screenslaver", "Bomb Voyage", "The Underminer"],
+    "options": [
+      "Syndrome",
+      "Screenslaver",
+      "Bomb Voyage",
+      "The Underminer"
+    ],
     "answerIndex": 0
   },
   {
@@ -1372,7 +2216,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Syndrome's real name?",
-    "options": ["Buddy Pine", "Billy Pine", "Bobby Pine", "Barry Pine"],
+    "options": [
+      "Buddy Pine",
+      "Billy Pine",
+      "Bobby Pine",
+      "Barry Pine"
+    ],
     "answerIndex": 0
   },
   {
@@ -1380,7 +2229,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many brothers does Prince Hans have?",
-    "options": ["10", "11", "12", "13"],
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
     "answerIndex": 2
   },
   {
@@ -1388,7 +2242,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the village where Belle lives?",
-    "options": ["The village has no name", "Paris", "Villeneuve", "Beaumont"],
+    "options": [
+      "The village has no name",
+      "Paris",
+      "Villeneuve",
+      "Beaumont"
+    ],
     "answerIndex": 0
   },
   {
@@ -1396,7 +2255,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the enchantress who cursed the Beast?",
-    "options": ["Maleficent", "Agathe", "The film doesn't name her", "Morgana"],
+    "options": [
+      "Maleficent",
+      "Agathe",
+      "The film doesn't name her",
+      "Morgana"
+    ],
     "answerIndex": 2
   },
   {
@@ -1404,7 +2268,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What type of flower is important in Beauty and the Beast?",
-    "options": ["Lily", "Rose", "Tulip", "Daisy"],
+    "options": [
+      "Lily",
+      "Rose",
+      "Tulip",
+      "Daisy"
+    ],
     "answerIndex": 1
   },
   {
@@ -1412,7 +2281,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the toy collector in Toy Story 2?",
-    "options": ["Al McWhiggin", "Andy", "Sid", "Bonnie"],
+    "options": [
+      "Al McWhiggin",
+      "Andy",
+      "Sid",
+      "Bonnie"
+    ],
     "answerIndex": 0
   },
   {
@@ -1420,7 +2294,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the prospector doll in Toy Story 2?",
-    "options": ["Stinky Pete", "Woody's Roundup Pete", "Gold Rush Pete", "Old Pete"],
+    "options": [
+      "Stinky Pete",
+      "Woody's Roundup Pete",
+      "Gold Rush Pete",
+      "Old Pete"
+    ],
     "answerIndex": 0
   },
   {
@@ -1428,7 +2307,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many sisters does Ariel have?",
-    "options": ["4", "5", "6", "7"],
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
     "answerIndex": 2
   },
   {
@@ -1436,7 +2320,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the city in Big Hero 6?",
-    "options": ["Tokyo", "San Francisco", "San Fransokyo", "New Tokyo"],
+    "options": [
+      "Tokyo",
+      "San Francisco",
+      "San Fransokyo",
+      "New Tokyo"
+    ],
     "answerIndex": 2
   },
   {
@@ -1444,7 +2333,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the healthcare robot in Big Hero 6?",
-    "options": ["Hiro", "Tadashi", "Baymax", "Fred"],
+    "options": [
+      "Hiro",
+      "Tadashi",
+      "Baymax",
+      "Fred"
+    ],
     "answerIndex": 2
   },
   {
@@ -1452,7 +2346,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the main character in Big Hero 6?",
-    "options": ["Hiro", "Tadashi", "Baymax", "Fred"],
+    "options": [
+      "Hiro",
+      "Tadashi",
+      "Baymax",
+      "Fred"
+    ],
     "answerIndex": 0
   },
   {
@@ -1460,7 +2359,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the island where Moana lives?",
-    "options": ["Motunui", "Maui", "Tahiti", "Hawaii"],
+    "options": [
+      "Motunui",
+      "Maui",
+      "Tahiti",
+      "Hawaii"
+    ],
     "answerIndex": 0
   },
   {
@@ -1468,7 +2372,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain crab in Moana?",
-    "options": ["Sebastian", "Tamatoa", "Crush", "Bruce"],
+    "options": [
+      "Sebastian",
+      "Tamatoa",
+      "Crush",
+      "Bruce"
+    ],
     "answerIndex": 1
   },
   {
@@ -1476,7 +2385,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Princess Jasmine's tiger?",
-    "options": ["Raja", "Rajah", "Shere Khan", "Tiger"],
+    "options": [
+      "Raja",
+      "Rajah",
+      "Shere Khan",
+      "Tiger"
+    ],
     "answerIndex": 1
   },
   {
@@ -1484,7 +2398,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the Sultan's adviser in Aladdin?",
-    "options": ["Jafar", "Jago", "Razoul", "Cassim"],
+    "options": [
+      "Jafar",
+      "Jago",
+      "Razoul",
+      "Cassim"
+    ],
     "answerIndex": 0
   },
   {
@@ -1492,7 +2411,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "How many sons does Triton have?",
-    "options": ["None", "1", "2", "7"],
+    "options": [
+      "None",
+      "1",
+      "2",
+      "7"
+    ],
     "answerIndex": 0
   },
   {
@@ -1500,7 +2424,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of John Smith's friend in Pocahontas?",
-    "options": ["Thomas", "Ben", "Lon", "Percy"],
+    "options": [
+      "Thomas",
+      "Ben",
+      "Lon",
+      "Percy"
+    ],
     "answerIndex": 0
   },
   {
@@ -1508,7 +2437,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Pocahontas?",
-    "options": ["John Smith", "Governor Ratcliffe", "Thomas", "Kocoum"],
+    "options": [
+      "John Smith",
+      "Governor Ratcliffe",
+      "Thomas",
+      "Kocoum"
+    ],
     "answerIndex": 1
   },
   {
@@ -1516,7 +2450,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Miguel's idol in Coco?",
-    "options": ["Ernesto de la Cruz", "Hector", "Imelda", "Julio"],
+    "options": [
+      "Ernesto de la Cruz",
+      "Hector",
+      "Imelda",
+      "Julio"
+    ],
     "answerIndex": 0
   },
   {
@@ -1524,7 +2463,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Miguel's spirit guide in Coco?",
-    "options": ["Pepita", "Dante", "Hector", "Ernesto"],
+    "options": [
+      "Pepita",
+      "Dante",
+      "Hector",
+      "Ernesto"
+    ],
     "answerIndex": 1
   },
   {
@@ -1532,7 +2476,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What instrument does Miguel play in Coco?",
-    "options": ["Piano", "Violin", "Guitar", "Trumpet"],
+    "options": [
+      "Piano",
+      "Violin",
+      "Guitar",
+      "Trumpet"
+    ],
     "answerIndex": 2
   },
   {
@@ -1540,7 +2489,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Wreck-It Ralph's game?",
-    "options": ["Fix-It Felix Jr.", "Hero's Duty", "Sugar Rush", "Wreck-It Ralph"],
+    "options": [
+      "Fix-It Felix Jr.",
+      "Hero's Duty",
+      "Sugar Rush",
+      "Wreck-It Ralph"
+    ],
     "answerIndex": 0
   },
   {
@@ -1548,7 +2502,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the girl racer in Wreck-It Ralph?",
-    "options": ["Taffyta", "Vanellope", "Candlehead", "Rancis"],
+    "options": [
+      "Taffyta",
+      "Vanellope",
+      "Candlehead",
+      "Rancis"
+    ],
     "answerIndex": 1
   },
   {
@@ -1556,7 +2515,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Vanellope's last name in Wreck-It Ralph?",
-    "options": ["von Sweet", "von Schweetz", "von Candy", "von Sugar"],
+    "options": [
+      "von Sweet",
+      "von Schweetz",
+      "von Candy",
+      "von Sugar"
+    ],
     "answerIndex": 1
   },
   {
@@ -1564,7 +2528,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the white robot in WALL-E?",
-    "options": ["EVE", "WALL-E", "M-O", "AUTO"],
+    "options": [
+      "EVE",
+      "WALL-E",
+      "M-O",
+      "AUTO"
+    ],
     "answerIndex": 0
   },
   {
@@ -1572,7 +2541,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the spaceship in WALL-E?",
-    "options": ["Axiom", "Enterprise", "Discovery", "Serenity"],
+    "options": [
+      "Axiom",
+      "Enterprise",
+      "Discovery",
+      "Serenity"
+    ],
     "answerIndex": 0
   },
   {
@@ -1580,7 +2554,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What emotion is missing from Riley's mind at the start of Inside Out?",
-    "options": ["None, all emotions are present", "Anger", "Fear", "Disgust"],
+    "options": [
+      "None, all emotions are present",
+      "Anger",
+      "Fear",
+      "Disgust"
+    ],
     "answerIndex": 0
   },
   {
@@ -1588,7 +2567,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What city does Riley move to in Inside Out?",
-    "options": ["Los Angeles", "San Diego", "San Francisco", "Portland"],
+    "options": [
+      "Los Angeles",
+      "San Diego",
+      "San Francisco",
+      "Portland"
+    ],
     "answerIndex": 2
   },
   {
@@ -1596,7 +2580,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Riley's imaginary friend's name in Inside Out?",
-    "options": ["Jangles", "Bing Bong", "Rainbow Unicorn", "Mr. Stuffins"],
+    "options": [
+      "Jangles",
+      "Bing Bong",
+      "Rainbow Unicorn",
+      "Mr. Stuffins"
+    ],
     "answerIndex": 1
   },
   {
@@ -1604,7 +2593,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "In what year was Mickey Mouse created?",
-    "options": ["1927", "1928", "1929", "1930"],
+    "options": [
+      "1927",
+      "1928",
+      "1929",
+      "1930"
+    ],
     "answerIndex": 1
   },
   {
@@ -1612,7 +2606,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the first feature-length animated Disney film?",
-    "options": ["Pinocchio", "Snow White and the Seven Dwarfs", "Fantasia", "Dumbo"],
+    "options": [
+      "Pinocchio",
+      "Snow White and the Seven Dwarfs",
+      "Fantasia",
+      "Dumbo"
+    ],
     "answerIndex": 1
   },
   {
@@ -1620,7 +2619,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the names of the seven dwarfs?",
-    "options": ["Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy, Dopey", "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy, Dumpy", "Doc, Grumpy, Jolly, Sleepy, Bashful, Sneezy, Dopey", "Doc, Grouchy, Happy, Sleepy, Bashful, Sneezy, Dopey"],
+    "options": [
+      "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy, Dopey",
+      "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy, Dumpy",
+      "Doc, Grumpy, Jolly, Sleepy, Bashful, Sneezy, Dopey",
+      "Doc, Grouchy, Happy, Sleepy, Bashful, Sneezy, Dopey"
+    ],
     "answerIndex": 0
   },
   {
@@ -1628,7 +2632,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was the original Toy Story released?",
-    "options": ["1994", "1995", "1996", "1997"],
+    "options": [
+      "1994",
+      "1995",
+      "1996",
+      "1997"
+    ],
     "answerIndex": 1
   },
   {
@@ -1636,15 +2645,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the first Pixar film?",
-    "options": ["A Bug's Life", "Toy Story", "Finding Nemo", "Monsters, Inc."],
-    "answerIndex": 1
-  },
-  {
-    "id": "disney_h_0006",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "How many fingers does a typical Disney character have?",
-    "options": ["3", "4", "5", "It varies"],
+    "options": [
+      "A Bug's Life",
+      "Toy Story",
+      "Finding Nemo",
+      "Monsters, Inc."
+    ],
     "answerIndex": 1
   },
   {
@@ -1652,7 +2658,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was Walt Disney's middle name?",
-    "options": ["Elias", "Edward", "Ernest", "Eugene"],
+    "options": [
+      "Elias",
+      "Edward",
+      "Ernest",
+      "Eugene"
+    ],
     "answerIndex": 0
   },
   {
@@ -1660,7 +2671,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Sleeping Beauty's prince?",
-    "options": ["Prince Charming", "Prince Philip", "Prince Eric", "Prince Florian"],
+    "options": [
+      "Prince Charming",
+      "Prince Philip",
+      "Prince Eric",
+      "Prince Florian"
+    ],
     "answerIndex": 1
   },
   {
@@ -1668,7 +2684,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Disney World open?",
-    "options": ["1969", "1970", "1971", "1972"],
+    "options": [
+      "1969",
+      "1970",
+      "1971",
+      "1972"
+    ],
     "answerIndex": 2
   },
   {
@@ -1676,7 +2697,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the first Disney animated film to be nominated for Best Picture?",
-    "options": ["The Lion King", "Beauty and the Beast", "Up", "Toy Story 3"],
+    "options": [
+      "The Lion King",
+      "Beauty and the Beast",
+      "Up",
+      "Toy Story 3"
+    ],
     "answerIndex": 1
   },
   {
@@ -1684,7 +2710,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Wendy's dog in Peter Pan?",
-    "options": ["Nana", "Lady", "Perdita", "Duchess"],
+    "options": [
+      "Nana",
+      "Lady",
+      "Perdita",
+      "Duchess"
+    ],
     "answerIndex": 0
   },
   {
@@ -1692,7 +2723,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Aurora's alias in Sleeping Beauty?",
-    "options": ["Rose", "Briar Rose", "Sweet Rose", "Princess Rose"],
+    "options": [
+      "Rose",
+      "Briar Rose",
+      "Sweet Rose",
+      "Princess Rose"
+    ],
     "answerIndex": 1
   },
   {
@@ -1700,7 +2736,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many years was Aurora cursed to sleep?",
-    "options": ["50 years", "100 years", "Forever until true love's kiss", "1000 years"],
+    "options": [
+      "50 years",
+      "100 years",
+      "Forever until true love's kiss",
+      "1000 years"
+    ],
     "answerIndex": 2
   },
   {
@@ -1708,7 +2749,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the Beast's real name in Beauty and the Beast?",
-    "options": ["Adam", "The film never reveals it", "Philip", "Charles"],
+    "options": [
+      "Adam",
+      "The film never reveals it",
+      "Philip",
+      "Charles"
+    ],
     "answerIndex": 1
   },
   {
@@ -1716,7 +2762,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Frozen released?",
-    "options": ["2012", "2013", "2014", "2015"],
+    "options": [
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
     "answerIndex": 1
   },
   {
@@ -1724,15 +2775,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Andy's mom in Toy Story?",
-    "options": ["Mrs. Davis", "The film never reveals it", "Emily", "Jennifer"],
-    "answerIndex": 1
-  },
-  {
-    "id": "disney_h_0017",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "How many balloons were tied to the house in Up?",
-    "options": ["10,000", "20,297", "50,000", "100,000"],
+    "options": [
+      "Mrs. Davis",
+      "The film never reveals it",
+      "Emily",
+      "Jennifer"
+    ],
     "answerIndex": 1
   },
   {
@@ -1740,7 +2788,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was Pixar's first short film?",
-    "options": ["Luxo Jr.", "Tin Toy", "Knick Knack", "Geri's Game"],
+    "options": [
+      "Luxo Jr.",
+      "Tin Toy",
+      "Knick Knack",
+      "Geri's Game"
+    ],
     "answerIndex": 0
   },
   {
@@ -1748,7 +2801,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the last film Walt Disney worked on before his death?",
-    "options": ["The Jungle Book", "Mary Poppins", "The Aristocats", "101 Dalmatians"],
+    "options": [
+      "The Jungle Book",
+      "Mary Poppins",
+      "The Aristocats",
+      "101 Dalmatians"
+    ],
     "answerIndex": 0
   },
   {
@@ -1756,7 +2814,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many hairs are on Rapunzel's head in Tangled?",
-    "options": ["70,000", "100,000", "150,000", "200,000"],
+    "options": [
+      "70,000",
+      "100,000",
+      "150,000",
+      "200,000"
+    ],
     "answerIndex": 1
   },
   {
@@ -1764,7 +2827,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Disneyland open?",
-    "options": ["1954", "1955", "1956", "1957"],
+    "options": [
+      "1954",
+      "1955",
+      "1956",
+      "1957"
+    ],
     "answerIndex": 1
   },
   {
@@ -1772,7 +2840,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the working title for Toy Story?",
-    "options": ["You Are a Toy", "Toy Story", "Made in Taiwan", "Space Toy"],
+    "options": [
+      "You Are a Toy",
+      "Toy Story",
+      "Made in Taiwan",
+      "Space Toy"
+    ],
     "answerIndex": 0
   },
   {
@@ -1780,7 +2853,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How long is Rapunzel's hair in Tangled?",
-    "options": ["50 feet", "60 feet", "70 feet", "80 feet"],
+    "options": [
+      "50 feet",
+      "60 feet",
+      "70 feet",
+      "80 feet"
+    ],
     "answerIndex": 2
   },
   {
@@ -1788,7 +2866,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was Mickey Mouse originally going to be named?",
-    "options": ["Marty Mouse", "Mortimer Mouse", "Matthew Mouse", "Martin Mouse"],
+    "options": [
+      "Marty Mouse",
+      "Mortimer Mouse",
+      "Matthew Mouse",
+      "Martin Mouse"
+    ],
     "answerIndex": 1
   },
   {
@@ -1796,55 +2879,51 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the toy store in Toy Story 2?",
-    "options": ["Al's Toy Barn", "Andy's Toys", "Toy Palace", "Toy Kingdom"],
+    "options": [
+      "Al's Toy Barn",
+      "Andy's Toys",
+      "Toy Palace",
+      "Toy Kingdom"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "disney_h_0026",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "What is the name of the daycare in Toy Story 3?",
-    "options": ["Sunny Side", "Sunnyside", "Bright Side", "Happy Days"],
-    "answerIndex": 1
   },
   {
     "id": "disney_h_0027",
     "category": "disney",
     "difficulty": "hard",
-    "question": "How many emotions are in Riley's head in Inside Out?",
-    "options": ["4", "5", "6", "7"],
+    "question": "How many emotions are shown in Riley's headquarters in the original 2015 Inside Out?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "disney_h_0028",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "What is the name of the original owner of Woody's Roundup merchandise in Toy Story 2?",
-    "options": ["Al", "Andy", "Emily", "Molly"],
-    "answerIndex": 2
   },
   {
     "id": "disney_h_0029",
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Finding Nemo released?",
-    "options": ["2001", "2002", "2003", "2004"],
+    "options": [
+      "2001",
+      "2002",
+      "2003",
+      "2004"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "disney_h_0030",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "How many species of fish are represented in Finding Nemo?",
-    "options": ["Over 100", "Over 200", "Over 300", "Over 400"],
-    "answerIndex": 3
   },
   {
     "id": "disney_h_0031",
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the Italian restaurant where Lady and the Tramp share spaghetti?",
-    "options": ["Tony's", "Luigi's", "Mario's", "Giuseppe's"],
+    "options": [
+      "Tony's",
+      "Luigi's",
+      "Mario's",
+      "Giuseppe's"
+    ],
     "answerIndex": 0
   },
   {
@@ -1852,7 +2931,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was Disney's first animated talking film?",
-    "options": ["Snow White", "Steamboat Willie", "Fantasia", "Pinocchio"],
+    "options": [
+      "Snow White",
+      "Steamboat Willie",
+      "Fantasia",
+      "Pinocchio"
+    ],
     "answerIndex": 1
   },
   {
@@ -1860,7 +2944,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many spots does Pongo have in 101 Dalmatians?",
-    "options": ["72", "85", "99", "101"],
+    "options": [
+      "72",
+      "85",
+      "99",
+      "101"
+    ],
     "answerIndex": 0
   },
   {
@@ -1868,39 +2957,39 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Lion King released?",
-    "options": ["1993", "1994", "1995", "1996"],
+    "options": [
+      "1993",
+      "1994",
+      "1995",
+      "1996"
+    ],
     "answerIndex": 1
   },
   {
     "id": "disney_h_0035",
     "category": "disney",
     "difficulty": "hard",
-    "question": "What is the name of the young chef's father in Ratatouille?",
-    "options": ["Auguste", "Alfredo", "The film doesn't reveal his first name", "Antoine"],
-    "answerIndex": 2
-  },
-  {
-    "id": "disney_h_0036",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "How many fingers does a typical Disney character have on each hand?",
-    "options": ["3", "4", "5", "Varies"],
-    "answerIndex": 1
-  },
-  {
-    "id": "disney_h_0037",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "What was the first Disney film to use CGI?",
-    "options": ["The Black Cauldron", "The Great Mouse Detective", "Beauty and the Beast", "Aladdin"],
-    "answerIndex": 0
+    "question": "Who is revealed to be Linguini's father in Ratatouille?",
+    "options": [
+      "Auguste Gusteau",
+      "Anton Ego",
+      "Skinner",
+      "Django"
+    ],
+    "answerIndex": 0,
+    "explanation": "A letter and a DNA test reveal that Linguini is Gusteau's son."
   },
   {
     "id": "disney_h_0038",
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Boo's real name in Monsters, Inc.?",
-    "options": ["Mary", "Madison", "Molly", "It's never revealed"],
+    "options": [
+      "Mary",
+      "Madison",
+      "Molly",
+      "It's never revealed"
+    ],
     "answerIndex": 0
   },
   {
@@ -1908,7 +2997,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the three mountains in Disneyland?",
-    "options": ["Space, Thunder, Splash", "Space, Big Thunder, Matterhorn", "Space, Thunder, Snow", "Thunder, Splash, Matterhorn"],
+    "options": [
+      "Space, Thunder, Splash",
+      "Space, Big Thunder, Matterhorn",
+      "Space, Thunder, Snow",
+      "Thunder, Splash, Matterhorn"
+    ],
     "answerIndex": 1
   },
   {
@@ -1916,7 +3010,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Moana released?",
-    "options": ["2015", "2016", "2017", "2018"],
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
     "answerIndex": 1
   },
   {
@@ -1924,7 +3023,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Mulan's horse's name?",
-    "options": ["Khan", "Mushu", "Li Shang", "Cri-Kee"],
+    "options": [
+      "Khan",
+      "Mushu",
+      "Li Shang",
+      "Cri-Kee"
+    ],
     "answerIndex": 0
   },
   {
@@ -1932,7 +3036,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the dentist in Finding Nemo?",
-    "options": ["Dr. Philip Sherman", "Dr. Peter Sherman", "Dr. Paul Sherman", "Dr. Patrick Sherman"],
+    "options": [
+      "Dr. Philip Sherman",
+      "Dr. Peter Sherman",
+      "Dr. Paul Sherman",
+      "Dr. Patrick Sherman"
+    ],
     "answerIndex": 0
   },
   {
@@ -1940,7 +3049,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Aladdin released?",
-    "options": ["1990", "1991", "1992", "1993"],
+    "options": [
+      "1990",
+      "1991",
+      "1992",
+      "1993"
+    ],
     "answerIndex": 2
   },
   {
@@ -1948,7 +3062,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Beauty and the Beast released?",
-    "options": ["1989", "1990", "1991", "1992"],
+    "options": [
+      "1989",
+      "1990",
+      "1991",
+      "1992"
+    ],
     "answerIndex": 2
   },
   {
@@ -1956,7 +3075,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Little Mermaid released?",
-    "options": ["1987", "1988", "1989", "1990"],
+    "options": [
+      "1987",
+      "1988",
+      "1989",
+      "1990"
+    ],
     "answerIndex": 2
   },
   {
@@ -1964,7 +3088,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How old is Ariel in The Little Mermaid?",
-    "options": ["14", "15", "16", "17"],
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
     "answerIndex": 2
   },
   {
@@ -1972,7 +3101,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How old is Elsa when she becomes Queen?",
-    "options": ["18", "19", "20", "21"],
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
     "answerIndex": 3
   },
   {
@@ -1980,7 +3114,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Brave released?",
-    "options": ["2010", "2011", "2012", "2013"],
+    "options": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
     "answerIndex": 2
   },
   {
@@ -1988,7 +3127,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Tangled released?",
-    "options": ["2008", "2009", "2010", "2011"],
+    "options": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
     "answerIndex": 2
   },
   {
@@ -1996,7 +3140,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the toy store owner in Toy Story 2?",
-    "options": ["Al McWhiggin", "Andy", "Sid Phillips", "Mr. Potato Head"],
+    "options": [
+      "Al McWhiggin",
+      "Andy",
+      "Sid Phillips",
+      "Mr. Potato Head"
+    ],
     "answerIndex": 0
   },
   {
@@ -2004,7 +3153,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the names of Hades' two henchmen in Hercules?",
-    "options": ["Pain and Panic", "Fear and Panic", "Pain and Fear", "Shock and Panic"],
+    "options": [
+      "Pain and Panic",
+      "Fear and Panic",
+      "Pain and Fear",
+      "Shock and Panic"
+    ],
     "answerIndex": 0
   },
   {
@@ -2012,7 +3166,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Clayton's main goal in Tarzan?",
-    "options": ["To capture Tarzan", "To capture gorillas", "To find treasure", "To colonize the jungle"],
+    "options": [
+      "To capture Tarzan",
+      "To capture gorillas",
+      "To find treasure",
+      "To colonize the jungle"
+    ],
     "answerIndex": 1
   },
   {
@@ -2020,7 +3179,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Hercules released?",
-    "options": ["1995", "1996", "1997", "1998"],
+    "options": [
+      "1995",
+      "1996",
+      "1997",
+      "1998"
+    ],
     "answerIndex": 2
   },
   {
@@ -2028,7 +3192,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Mulan released?",
-    "options": ["1996", "1997", "1998", "1999"],
+    "options": [
+      "1996",
+      "1997",
+      "1998",
+      "1999"
+    ],
     "answerIndex": 2
   },
   {
@@ -2036,7 +3205,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Pocahontas released?",
-    "options": ["1993", "1994", "1995", "1996"],
+    "options": [
+      "1993",
+      "1994",
+      "1995",
+      "1996"
+    ],
     "answerIndex": 2
   },
   {
@@ -2044,7 +3218,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Pocahontas's father?",
-    "options": ["Chief Powhatan", "Chief Hiawatha", "Chief Seattle", "Chief Sitting Bull"],
+    "options": [
+      "Chief Powhatan",
+      "Chief Hiawatha",
+      "Chief Seattle",
+      "Chief Sitting Bull"
+    ],
     "answerIndex": 0
   },
   {
@@ -2052,7 +3231,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Hunchback of Notre Dame released?",
-    "options": ["1994", "1995", "1996", "1997"],
+    "options": [
+      "1994",
+      "1995",
+      "1996",
+      "1997"
+    ],
     "answerIndex": 2
   },
   {
@@ -2060,7 +3244,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Quasimodo's occupation in The Hunchback of Notre Dame?",
-    "options": ["Bell ringer", "Guard", "Servant", "Cook"],
+    "options": [
+      "Bell ringer",
+      "Guard",
+      "Servant",
+      "Cook"
+    ],
     "answerIndex": 0
   },
   {
@@ -2068,7 +3257,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the names of the three gargoyles in The Hunchback of Notre Dame?",
-    "options": ["Hugo, Victor, and Laverne", "Hugo, Victor, and Louise", "Harry, Victor, and Laverne", "Hugo, Vincent, and Laverne"],
+    "options": [
+      "Hugo, Victor, and Laverne",
+      "Hugo, Victor, and Louise",
+      "Harry, Victor, and Laverne",
+      "Hugo, Vincent, and Laverne"
+    ],
     "answerIndex": 0
   },
   {
@@ -2076,7 +3270,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Princess and the Frog released?",
-    "options": ["2007", "2008", "2009", "2010"],
+    "options": [
+      "2007",
+      "2008",
+      "2009",
+      "2010"
+    ],
     "answerIndex": 2
   },
   {
@@ -2084,7 +3283,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What city is The Princess and the Frog set in?",
-    "options": ["Miami", "New Orleans", "Atlanta", "Charleston"],
+    "options": [
+      "Miami",
+      "New Orleans",
+      "Atlanta",
+      "Charleston"
+    ],
     "answerIndex": 1
   },
   {
@@ -2092,7 +3296,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Wreck-It Ralph released?",
-    "options": ["2010", "2011", "2012", "2013"],
+    "options": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
     "answerIndex": 2
   },
   {
@@ -2100,7 +3309,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Big Hero 6 released?",
-    "options": ["2012", "2013", "2014", "2015"],
+    "options": [
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
     "answerIndex": 2
   },
   {
@@ -2108,7 +3322,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Zootopia released?",
-    "options": ["2014", "2015", "2016", "2017"],
+    "options": [
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
     "answerIndex": 2
   },
   {
@@ -2116,7 +3335,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the mayor in Zootopia?",
-    "options": ["Mayor Lionheart", "Mayor Bellwether", "Mayor Clawhauser", "Mayor Bogo"],
+    "options": [
+      "Mayor Lionheart",
+      "Mayor Bellwether",
+      "Mayor Clawhauser",
+      "Mayor Bogo"
+    ],
     "answerIndex": 0
   },
   {
@@ -2124,7 +3348,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Coco released?",
-    "options": ["2015", "2016", "2017", "2018"],
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
     "answerIndex": 2
   },
   {
@@ -2132,7 +3361,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Miguel's last name in Coco?",
-    "options": ["Rivera", "Garcia", "Rodriguez", "Martinez"],
+    "options": [
+      "Rivera",
+      "Garcia",
+      "Rodriguez",
+      "Martinez"
+    ],
     "answerIndex": 0
   },
   {
@@ -2140,7 +3374,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Inside Out released?",
-    "options": ["2013", "2014", "2015", "2016"],
+    "options": [
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
     "answerIndex": 2
   },
   {
@@ -2148,7 +3387,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the five emotions in Inside Out?",
-    "options": ["Joy, Sadness, Anger, Fear, Disgust", "Joy, Sadness, Anger, Fear, Surprise", "Joy, Sadness, Rage, Fear, Disgust", "Happiness, Sadness, Anger, Fear, Disgust"],
+    "options": [
+      "Joy, Sadness, Anger, Fear, Disgust",
+      "Joy, Sadness, Anger, Fear, Surprise",
+      "Joy, Sadness, Rage, Fear, Disgust",
+      "Happiness, Sadness, Anger, Fear, Disgust"
+    ],
     "answerIndex": 0
   },
   {
@@ -2156,7 +3400,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Good Dinosaur released?",
-    "options": ["2013", "2014", "2015", "2016"],
+    "options": [
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
     "answerIndex": 2
   },
   {
@@ -2164,7 +3413,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the dinosaur in The Good Dinosaur?",
-    "options": ["Spot", "Arlo", "Nash", "Ramsey"],
+    "options": [
+      "Spot",
+      "Arlo",
+      "Nash",
+      "Ramsey"
+    ],
     "answerIndex": 1
   },
   {
@@ -2172,7 +3426,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the human boy in The Good Dinosaur?",
-    "options": ["Spot", "Arlo", "Buck", "Sam"],
+    "options": [
+      "Spot",
+      "Arlo",
+      "Buck",
+      "Sam"
+    ],
     "answerIndex": 0
   },
   {
@@ -2180,7 +3439,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Ratatouille released?",
-    "options": ["2005", "2006", "2007", "2008"],
+    "options": [
+      "2005",
+      "2006",
+      "2007",
+      "2008"
+    ],
     "answerIndex": 2
   },
   {
@@ -2188,7 +3452,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was WALL-E released?",
-    "options": ["2006", "2007", "2008", "2009"],
+    "options": [
+      "2006",
+      "2007",
+      "2008",
+      "2009"
+    ],
     "answerIndex": 2
   },
   {
@@ -2196,7 +3465,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Up released?",
-    "options": ["2007", "2008", "2009", "2010"],
+    "options": [
+      "2007",
+      "2008",
+      "2009",
+      "2010"
+    ],
     "answerIndex": 2
   },
   {
@@ -2204,7 +3478,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Carl's age in Up?",
-    "options": ["75", "76", "77", "78"],
+    "options": [
+      "75",
+      "76",
+      "77",
+      "78"
+    ],
     "answerIndex": 3
   },
   {
@@ -2212,7 +3491,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Cars released?",
-    "options": ["2004", "2005", "2006", "2007"],
+    "options": [
+      "2004",
+      "2005",
+      "2006",
+      "2007"
+    ],
     "answerIndex": 2
   },
   {
@@ -2220,7 +3504,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Lightning McQueen's racing number?",
-    "options": ["86", "95", "51", "43"],
+    "options": [
+      "86",
+      "95",
+      "51",
+      "43"
+    ],
     "answerIndex": 1
   },
   {
@@ -2228,7 +3517,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Monsters, Inc. released?",
-    "options": ["1999", "2000", "2001", "2002"],
+    "options": [
+      "1999",
+      "2000",
+      "2001",
+      "2002"
+    ],
     "answerIndex": 2
   },
   {
@@ -2236,7 +3530,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was A Bug's Life released?",
-    "options": ["1996", "1997", "1998", "1999"],
+    "options": [
+      "1996",
+      "1997",
+      "1998",
+      "1999"
+    ],
     "answerIndex": 2
   },
   {
@@ -2244,7 +3543,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the ant colony's princess in A Bug's Life?",
-    "options": ["Atta", "Dot", "The Queen", "Gypsy"],
+    "options": [
+      "Atta",
+      "Dot",
+      "The Queen",
+      "Gypsy"
+    ],
     "answerIndex": 0
   },
   {
@@ -2252,7 +3556,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the main ant in A Bug's Life?",
-    "options": ["Flik", "Hopper", "Atta", "Dot"],
+    "options": [
+      "Flik",
+      "Hopper",
+      "Atta",
+      "Dot"
+    ],
     "answerIndex": 0
   },
   {
@@ -2260,7 +3569,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Incredibles released?",
-    "options": ["2002", "2003", "2004", "2005"],
+    "options": [
+      "2002",
+      "2003",
+      "2004",
+      "2005"
+    ],
     "answerIndex": 2
   },
   {
@@ -2268,7 +3582,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the babysitter in The Incredibles?",
-    "options": ["Kari", "Violet", "Honey", "Edna"],
+    "options": [
+      "Kari",
+      "Violet",
+      "Honey",
+      "Edna"
+    ],
     "answerIndex": 0
   },
   {
@@ -2276,7 +3595,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Toy Story 2 released?",
-    "options": ["1997", "1998", "1999", "2000"],
+    "options": [
+      "1997",
+      "1998",
+      "1999",
+      "2000"
+    ],
     "answerIndex": 2
   },
   {
@@ -2284,7 +3608,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Toy Story 3 released?",
-    "options": ["2008", "2009", "2010", "2011"],
+    "options": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
     "answerIndex": 2
   },
   {
@@ -2292,7 +3621,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the girl who gets the toys at the end of Toy Story 3?",
-    "options": ["Molly", "Bonnie", "Emily", "Andy"],
+    "options": [
+      "Molly",
+      "Bonnie",
+      "Emily",
+      "Andy"
+    ],
     "answerIndex": 1
   },
   {
@@ -2300,7 +3634,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Finding Dory released?",
-    "options": ["2014", "2015", "2016", "2017"],
+    "options": [
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
     "answerIndex": 2
   },
   {
@@ -2308,7 +3647,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What type of fish is Dory?",
-    "options": ["Clownfish", "Blue Tang", "Royal Blue Tang", "Regal Blue Tang"],
+    "options": [
+      "Clownfish",
+      "Blue Tang",
+      "Royal Blue Tang",
+      "Regal Blue Tang"
+    ],
     "answerIndex": 3
   },
   {
@@ -2316,7 +3660,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Cars 2 released?",
-    "options": ["2009", "2010", "2011", "2012"],
+    "options": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
     "answerIndex": 2
   },
   {
@@ -2324,7 +3673,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Cars 3 released?",
-    "options": ["2015", "2016", "2017", "2018"],
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
     "answerIndex": 2
   },
   {
@@ -2332,15 +3686,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Monsters University released?",
-    "options": ["2011", "2012", "2013", "2014"],
-    "answerIndex": 2
-  },
-  {
-    "id": "disney_h_0093",
-    "category": "disney",
-    "difficulty": "hard",
-    "question": "What year was Brave released?",
-    "options": ["2010", "2011", "2012", "2013"],
+    "options": [
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
     "answerIndex": 2
   },
   {
@@ -2348,7 +3699,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many brothers does Merida have?",
-    "options": ["2", "3", "4", "5"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
     "answerIndex": 1
   },
   {
@@ -2356,7 +3712,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What are the names of Merida's three brothers?",
-    "options": ["Harris, Hubert, and Hamish", "Harry, Howard, and Henry", "Hugh, Harold, and Hamish", "Harris, Hugh, and Hamish"],
+    "options": [
+      "Harris, Hubert, and Hamish",
+      "Harry, Howard, and Henry",
+      "Hugh, Harold, and Hamish",
+      "Harris, Hugh, and Hamish"
+    ],
     "answerIndex": 0
   },
   {
@@ -2364,7 +3725,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Incredibles 2 released?",
-    "options": ["2016", "2017", "2018", "2019"],
+    "options": [
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
     "answerIndex": 2
   },
   {
@@ -2372,7 +3738,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is Jack-Jack's first demonstrated superpower in The Incredibles?",
-    "options": ["Laser eyes", "Catching on fire", "Teleportation", "Shape-shifting"],
+    "options": [
+      "Laser eyes",
+      "Catching on fire",
+      "Teleportation",
+      "Shape-shifting"
+    ],
     "answerIndex": 1
   },
   {
@@ -2380,7 +3751,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Toy Story 4 released?",
-    "options": ["2017", "2018", "2019", "2020"],
+    "options": [
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
     "answerIndex": 2
   },
   {
@@ -2388,7 +3764,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the spork toy in Toy Story 4?",
-    "options": ["Sporky", "Forky", "Spork", "Fork"],
+    "options": [
+      "Sporky",
+      "Forky",
+      "Spork",
+      "Fork"
+    ],
     "answerIndex": 1
   },
   {
@@ -2396,7 +3777,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Frozen 2 released?",
-    "options": ["2017", "2018", "2019", "2020"],
+    "options": [
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
     "answerIndex": 2
   },
   {
@@ -2404,7 +3790,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the lion cub in The Lion King?",
-    "options": ["Simba", "Nala", "Scar", "Mufasa"],
+    "options": [
+      "Simba",
+      "Nala",
+      "Scar",
+      "Mufasa"
+    ],
     "answerIndex": 0
   },
   {
@@ -2412,7 +3803,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What does Cinderella lose at the ball?",
-    "options": ["Her necklace", "Her shoe", "Her crown", "Her glove"],
+    "options": [
+      "Her necklace",
+      "Her shoe",
+      "Her crown",
+      "Her glove"
+    ],
     "answerIndex": 1
   },
   {
@@ -2420,7 +3816,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What does Pinocchio's nose do when he lies?",
-    "options": ["It shrinks", "It grows", "It turns red", "It falls off"],
+    "options": [
+      "It shrinks",
+      "It grows",
+      "It turns red",
+      "It falls off"
+    ],
     "answerIndex": 1
   },
   {
@@ -2428,7 +3829,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the toy piggy bank in Toy Story?",
-    "options": ["Bacon", "Hamm", "Porky", "Piglet"],
+    "options": [
+      "Bacon",
+      "Hamm",
+      "Porky",
+      "Piglet"
+    ],
     "answerIndex": 1
   },
   {
@@ -2436,7 +3842,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What color is the Mad Hatter's hat?",
-    "options": ["Blue", "Green", "Red", "Purple"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Purple"
+    ],
     "answerIndex": 1
   },
   {
@@ -2444,23 +3855,25 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the girl in Inside Out?",
-    "options": ["Emily", "Riley", "Sarah", "Jessica"],
+    "options": [
+      "Emily",
+      "Riley",
+      "Sarah",
+      "Jessica"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "disney_e_0107",
-    "category": "disney",
-    "difficulty": "easy",
-    "question": "What kind of animal is Dumbo?",
-    "options": ["Hippo", "Rhino", "Elephant", "Giraffe"],
-    "answerIndex": 2
   },
   {
     "id": "disney_e_0108",
     "category": "disney",
     "difficulty": "easy",
     "question": "What does Rapunzel want to see on her birthday?",
-    "options": ["The ocean", "The lanterns", "The mountains", "The stars"],
+    "options": [
+      "The ocean",
+      "The lanterns",
+      "The mountains",
+      "The stars"
+    ],
     "answerIndex": 1
   },
   {
@@ -2468,7 +3881,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of the little blue alien in Monsters, Inc.?",
-    "options": ["Boo", "Mike", "Sulley", "The aliens have no names"],
+    "options": [
+      "Boo",
+      "Mike",
+      "Sulley",
+      "The aliens have no names"
+    ],
     "answerIndex": 3
   },
   {
@@ -2476,7 +3894,12 @@
     "category": "disney",
     "difficulty": "easy",
     "question": "What is the name of Aladdin's friend who is a monkey?",
-    "options": ["Raja", "Abu", "Iago", "Genie"],
+    "options": [
+      "Raja",
+      "Abu",
+      "Iago",
+      "Genie"
+    ],
     "answerIndex": 1
   },
   {
@@ -2484,7 +3907,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the kingdom where Anna and Elsa live?",
-    "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"],
+    "options": [
+      "Arendelle",
+      "Corona",
+      "DunBroch",
+      "Agrabah"
+    ],
     "answerIndex": 0
   },
   {
@@ -2492,7 +3920,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Elsa sing as she creates her ice palace?",
-    "options": ["Do You Want to Build a Snowman", "Let It Go", "For the First Time in Forever", "Into the Unknown"],
+    "options": [
+      "Do You Want to Build a Snowman",
+      "Let It Go",
+      "For the First Time in Forever",
+      "Into the Unknown"
+    ],
     "answerIndex": 1
   },
   {
@@ -2500,7 +3933,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the rat chef's idol in Ratatouille?",
-    "options": ["Chef Skinner", "Auguste Gusteau", "Alfredo Linguini", "Anton Ego"],
+    "options": [
+      "Chef Skinner",
+      "Auguste Gusteau",
+      "Alfredo Linguini",
+      "Anton Ego"
+    ],
     "answerIndex": 1
   },
   {
@@ -2508,7 +3946,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the daycare in Toy Story 3?",
-    "options": ["Sunny Days", "Sunnyside", "Happy Days", "Rainbow Day"],
+    "options": [
+      "Sunny Days",
+      "Sunnyside",
+      "Happy Days",
+      "Rainbow Day"
+    ],
     "answerIndex": 1
   },
   {
@@ -2516,7 +3959,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "Who is the villain in Sleeping Beauty?",
-    "options": ["Ursula", "Maleficent", "Evil Queen", "Lady Tremaine"],
+    "options": [
+      "Ursula",
+      "Maleficent",
+      "Evil Queen",
+      "Lady Tremaine"
+    ],
     "answerIndex": 1
   },
   {
@@ -2524,7 +3972,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Carl Fredricksen trying to reach in Up?",
-    "options": ["Antarctica", "Paradise Falls", "Mount Everest", "The Amazon"],
+    "options": [
+      "Antarctica",
+      "Paradise Falls",
+      "Mount Everest",
+      "The Amazon"
+    ],
     "answerIndex": 1
   },
   {
@@ -2532,7 +3985,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the arcade in Wreck-It Ralph?",
-    "options": ["Litwak's Arcade", "Flynn's Arcade", "Ralph's Arcade", "Game Central"],
+    "options": [
+      "Litwak's Arcade",
+      "Flynn's Arcade",
+      "Ralph's Arcade",
+      "Game Central"
+    ],
     "answerIndex": 0
   },
   {
@@ -2540,7 +3998,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Moana's grandmother sing about the island's past?",
-    "options": ["How Far I'll Go", "We Know the Way", "Where You Are", "Shiny"],
+    "options": [
+      "How Far I'll Go",
+      "We Know the Way",
+      "Where You Are",
+      "Shiny"
+    ],
     "answerIndex": 1
   },
   {
@@ -2548,7 +4011,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Miguel's great-great-grandfather in Coco?",
-    "options": ["Ernesto de la Cruz", "Hector", "Julio", "Oscar"],
+    "options": [
+      "Ernesto de la Cruz",
+      "Hector",
+      "Julio",
+      "Oscar"
+    ],
     "answerIndex": 1
   },
   {
@@ -2556,7 +4024,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the main street in Disney parks?",
-    "options": ["Main Street USA", "Disney Avenue", "Magic Kingdom Street", "Castle Way"],
+    "options": [
+      "Main Street USA",
+      "Disney Avenue",
+      "Magic Kingdom Street",
+      "Castle Way"
+    ],
     "answerIndex": 0
   },
   {
@@ -2564,7 +4037,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Sebastian sing to convince Ariel to stay under the sea?",
-    "options": ["Part of Your World", "Under the Sea", "Kiss the Girl", "Poor Unfortunate Souls"],
+    "options": [
+      "Part of Your World",
+      "Under the Sea",
+      "Kiss the Girl",
+      "Poor Unfortunate Souls"
+    ],
     "answerIndex": 1
   },
   {
@@ -2572,7 +4050,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the cave where Aladdin finds the lamp?",
-    "options": ["Cave of Treasures", "Cave of Wonders", "Cave of Wishes", "Cave of Gold"],
+    "options": [
+      "Cave of Treasures",
+      "Cave of Wonders",
+      "Cave of Wishes",
+      "Cave of Gold"
+    ],
     "answerIndex": 1
   },
   {
@@ -2580,7 +4063,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Belle's horse in Beauty and the Beast?",
-    "options": ["Philippe", "Maximus", "Khan", "Angus"],
+    "options": [
+      "Philippe",
+      "Maximus",
+      "Khan",
+      "Angus"
+    ],
     "answerIndex": 0
   },
   {
@@ -2588,7 +4076,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What power does Mirabel NOT have in Encanto?",
-    "options": ["Super strength", "She has no magical gift", "Healing", "Weather control"],
+    "options": [
+      "Super strength",
+      "She has no magical gift",
+      "Healing",
+      "Weather control"
+    ],
     "answerIndex": 1
   },
   {
@@ -2596,7 +4089,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the Pizza Planet truck's license plate?",
-    "options": ["A113", "B113", "A112", "C113"],
+    "options": [
+      "A113",
+      "B113",
+      "A112",
+      "C113"
+    ],
     "answerIndex": 0
   },
   {
@@ -2604,7 +4102,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What kind of animal does Merida's mother turn into?",
-    "options": ["Wolf", "Bear", "Deer", "Fox"],
+    "options": [
+      "Wolf",
+      "Bear",
+      "Deer",
+      "Fox"
+    ],
     "answerIndex": 1
   },
   {
@@ -2612,7 +4115,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Timon and Pumbaa sing to Simba?",
-    "options": ["Circle of Life", "Hakuna Matata", "Can You Feel the Love Tonight", "I Just Can't Wait to Be King"],
+    "options": [
+      "Circle of Life",
+      "Hakuna Matata",
+      "Can You Feel the Love Tonight",
+      "I Just Can't Wait to Be King"
+    ],
     "answerIndex": 1
   },
   {
@@ -2620,7 +4128,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the original Disney park castle?",
-    "options": ["Cinderella Castle", "Sleeping Beauty Castle", "Snow White Castle", "Princess Castle"],
+    "options": [
+      "Cinderella Castle",
+      "Sleeping Beauty Castle",
+      "Snow White Castle",
+      "Princess Castle"
+    ],
     "answerIndex": 1
   },
   {
@@ -2628,7 +4141,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does Joy look like in Inside Out?",
-    "options": ["Red with horns", "Yellow and glowing", "Purple with glasses", "Blue and sad"],
+    "options": [
+      "Red with horns",
+      "Yellow and glowing",
+      "Purple with glasses",
+      "Blue and sad"
+    ],
     "answerIndex": 1
   },
   {
@@ -2636,7 +4154,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is WALL-E's favorite musical?",
-    "options": ["Singin' in the Rain", "Hello, Dolly!", "The Sound of Music", "Mary Poppins"],
+    "options": [
+      "Singin' in the Rain",
+      "Hello, Dolly!",
+      "The Sound of Music",
+      "Mary Poppins"
+    ],
     "answerIndex": 1
   },
   {
@@ -2644,7 +4167,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Jack Sparrow's ship?",
-    "options": ["Flying Dutchman", "Black Pearl", "Queen Anne's Revenge", "Silent Mary"],
+    "options": [
+      "Flying Dutchman",
+      "Black Pearl",
+      "Queen Anne's Revenge",
+      "Silent Mary"
+    ],
     "answerIndex": 1
   },
   {
@@ -2652,7 +4180,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Maui sing about his accomplishments?",
-    "options": ["How Far I'll Go", "You're Welcome", "Shiny", "We Know the Way"],
+    "options": [
+      "How Far I'll Go",
+      "You're Welcome",
+      "Shiny",
+      "We Know the Way"
+    ],
     "answerIndex": 1
   },
   {
@@ -2660,7 +4193,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Buzz Lightyear's arch enemy?",
-    "options": ["Lotso", "Emperor Zurg", "Sid", "Stinky Pete"],
+    "options": [
+      "Lotso",
+      "Emperor Zurg",
+      "Sid",
+      "Stinky Pete"
+    ],
     "answerIndex": 1
   },
   {
@@ -2668,7 +4206,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What Disney park opened in 1971?",
-    "options": ["Disneyland", "Epcot", "Walt Disney World", "Tokyo Disneyland"],
+    "options": [
+      "Disneyland",
+      "Epcot",
+      "Walt Disney World",
+      "Tokyo Disneyland"
+    ],
     "answerIndex": 2
   },
   {
@@ -2676,7 +4219,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the chameleon in Tangled?",
-    "options": ["Pascal", "Maximus", "Flynn", "Hook Hand"],
+    "options": [
+      "Pascal",
+      "Maximus",
+      "Flynn",
+      "Hook Hand"
+    ],
     "answerIndex": 0
   },
   {
@@ -2684,7 +4232,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Pocahontas sing about nature?",
-    "options": ["Just Around the Riverbend", "Colors of the Wind", "Savages", "Listen With Your Heart"],
+    "options": [
+      "Just Around the Riverbend",
+      "Colors of the Wind",
+      "Savages",
+      "Listen With Your Heart"
+    ],
     "answerIndex": 1
   },
   {
@@ -2692,7 +4245,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the dragon in Mulan?",
-    "options": ["Sisu", "Mushu", "Khan", "Cri-Kee"],
+    "options": [
+      "Sisu",
+      "Mushu",
+      "Khan",
+      "Cri-Kee"
+    ],
     "answerIndex": 1
   },
   {
@@ -2700,23 +4258,25 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does Buzz Lightyear always say?",
-    "options": ["To infinity and beyond!", "Reach for the sky!", "There's a snake in my boot!", "You've got a friend in me!"],
+    "options": [
+      "To infinity and beyond!",
+      "Reach for the sky!",
+      "There's a snake in my boot!",
+      "You've got a friend in me!"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "disney_m_0129",
-    "category": "disney",
-    "difficulty": "medium",
-    "question": "What is the name of the villain in The Little Mermaid?",
-    "options": ["Morgana", "Maleficent", "Ursula", "Yzma"],
-    "answerIndex": 2
   },
   {
     "id": "disney_m_0130",
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Nemo's lucky fin?",
-    "options": ["His right fin", "His left fin", "His small fin", "His lucky fin"],
+    "options": [
+      "His right fin",
+      "His left fin",
+      "His small fin",
+      "His lucky fin"
+    ],
     "answerIndex": 2
   },
   {
@@ -2724,7 +4284,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the villain in Wreck-It Ralph?",
-    "options": ["Ralph", "King Candy", "Vanellope", "Felix"],
+    "options": [
+      "Ralph",
+      "King Candy",
+      "Vanellope",
+      "Felix"
+    ],
     "answerIndex": 1
   },
   {
@@ -2732,7 +4297,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Belle sing in the village?",
-    "options": ["Belle", "Beauty and the Beast", "Be Our Guest", "Something There"],
+    "options": [
+      "Belle",
+      "Beauty and the Beast",
+      "Be Our Guest",
+      "Something There"
+    ],
     "answerIndex": 0
   },
   {
@@ -2740,7 +4310,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Tiana's dream in The Princess and the Frog?",
-    "options": ["To marry a prince", "To own a restaurant", "To be a princess", "To travel the world"],
+    "options": [
+      "To marry a prince",
+      "To own a restaurant",
+      "To be a princess",
+      "To travel the world"
+    ],
     "answerIndex": 1
   },
   {
@@ -2748,7 +4323,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Woody's original owner?",
-    "options": ["Andy", "Bonnie", "Emily", "Sid"],
+    "options": [
+      "Andy",
+      "Bonnie",
+      "Emily",
+      "Sid"
+    ],
     "answerIndex": 2
   },
   {
@@ -2756,7 +4336,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What does Gus Gus call Cinderella?",
-    "options": ["Cindy", "Ella", "Cinderelly", "Princess"],
+    "options": [
+      "Cindy",
+      "Ella",
+      "Cinderelly",
+      "Princess"
+    ],
     "answerIndex": 2
   },
   {
@@ -2764,7 +4349,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the Space Mountain ride at Disney parks?",
-    "options": ["Space Mountain", "Star Mountain", "Rocket Mountain", "Galaxy Mountain"],
+    "options": [
+      "Space Mountain",
+      "Star Mountain",
+      "Rocket Mountain",
+      "Galaxy Mountain"
+    ],
     "answerIndex": 0
   },
   {
@@ -2772,7 +4362,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Kristoff sing about Sven?",
-    "options": ["For the First Time in Forever", "In Summer", "Reindeer(s) Are Better Than People", "Fixer Upper"],
+    "options": [
+      "For the First Time in Forever",
+      "In Summer",
+      "Reindeer(s) Are Better Than People",
+      "Fixer Upper"
+    ],
     "answerIndex": 2
   },
   {
@@ -2780,7 +4375,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the restaurant in Lady and the Tramp?",
-    "options": ["Tony's", "Luigi's", "Mario's", "Giuseppe's"],
+    "options": [
+      "Tony's",
+      "Luigi's",
+      "Mario's",
+      "Giuseppe's"
+    ],
     "answerIndex": 0
   },
   {
@@ -2788,7 +4388,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Hercules sing with Megara?",
-    "options": ["Go the Distance", "Zero to Hero", "I Won't Say I'm in Love", "A Star Is Born"],
+    "options": [
+      "Go the Distance",
+      "Zero to Hero",
+      "I Won't Say I'm in Love",
+      "A Star Is Born"
+    ],
     "answerIndex": 2
   },
   {
@@ -2796,7 +4401,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Mr. Incredible's superpower?",
-    "options": ["Super speed", "Super strength", "Flying", "Invisibility"],
+    "options": [
+      "Super speed",
+      "Super strength",
+      "Flying",
+      "Invisibility"
+    ],
     "answerIndex": 1
   },
   {
@@ -2804,7 +4414,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Rapunzel sing about her dream?",
-    "options": ["When Will My Life Begin", "I See the Light", "I've Got a Dream", "Mother Knows Best"],
+    "options": [
+      "When Will My Life Begin",
+      "I See the Light",
+      "I've Got a Dream",
+      "Mother Knows Best"
+    ],
     "answerIndex": 2
   },
   {
@@ -2812,7 +4427,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the inventor in Big Hero 6?",
-    "options": ["Hiro", "Tadashi", "Callaghan", "Alistair Krei"],
+    "options": [
+      "Hiro",
+      "Tadashi",
+      "Callaghan",
+      "Alistair Krei"
+    ],
     "answerIndex": 1
   },
   {
@@ -2820,7 +4440,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Simba sing as a cub?",
-    "options": ["Circle of Life", "Hakuna Matata", "I Just Can't Wait to Be King", "Can You Feel the Love Tonight"],
+    "options": [
+      "Circle of Life",
+      "Hakuna Matata",
+      "I Just Can't Wait to Be King",
+      "Can You Feel the Love Tonight"
+    ],
     "answerIndex": 2
   },
   {
@@ -2828,15 +4453,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the haunted mansion ride at Disney parks?",
-    "options": ["The Haunted House", "Haunted Mansion", "Ghost House", "Spooky Manor"],
-    "answerIndex": 1
-  },
-  {
-    "id": "disney_m_0145",
-    "category": "disney",
-    "difficulty": "medium",
-    "question": "What is the name of the toy store in Toy Story 2?",
-    "options": ["Toys R Us", "Al's Toy Barn", "Toy Palace", "Andy's Toys"],
+    "options": [
+      "The Haunted House",
+      "Haunted Mansion",
+      "Ghost House",
+      "Spooky Manor"
+    ],
     "answerIndex": 1
   },
   {
@@ -2844,7 +4466,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Mother Gothel sing to Rapunzel?",
-    "options": ["When Will My Life Begin", "Mother Knows Best", "I See the Light", "I've Got a Dream"],
+    "options": [
+      "When Will My Life Begin",
+      "Mother Knows Best",
+      "I See the Light",
+      "I've Got a Dream"
+    ],
     "answerIndex": 1
   },
   {
@@ -2852,7 +4479,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the emotion that wears glasses in Inside Out?",
-    "options": ["Sadness", "Fear", "Disgust", "Anger"],
+    "options": [
+      "Sadness",
+      "Fear",
+      "Disgust",
+      "Anger"
+    ],
     "answerIndex": 1
   },
   {
@@ -2860,7 +4492,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Elastigirl's superpower?",
-    "options": ["Super strength", "Invisibility", "Elasticity", "Force fields"],
+    "options": [
+      "Super strength",
+      "Invisibility",
+      "Elasticity",
+      "Force fields"
+    ],
     "answerIndex": 2
   },
   {
@@ -2868,7 +4505,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Tamatoa sing in Moana?",
-    "options": ["How Far I'll Go", "You're Welcome", "Shiny", "We Know the Way"],
+    "options": [
+      "How Far I'll Go",
+      "You're Welcome",
+      "Shiny",
+      "We Know the Way"
+    ],
     "answerIndex": 2
   },
   {
@@ -2876,7 +4518,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the pirate ride at Disney parks?",
-    "options": ["Pirates of the Caribbean", "Pirate's Cove", "Buccaneer Bay", "Treasure Island"],
+    "options": [
+      "Pirates of the Caribbean",
+      "Pirate's Cove",
+      "Buccaneer Bay",
+      "Treasure Island"
+    ],
     "answerIndex": 0
   },
   {
@@ -2884,7 +4531,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Judy Hopps sing as a young bunny?",
-    "options": ["Try Everything", "Let It Go", "Shake It Off", "She doesn't sing"],
+    "options": [
+      "Try Everything",
+      "Let It Go",
+      "Shake It Off",
+      "She doesn't sing"
+    ],
     "answerIndex": 3
   },
   {
@@ -2892,7 +4544,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Violet's superpower in The Incredibles?",
-    "options": ["Super speed", "Invisibility and force fields", "Super strength", "Elasticity"],
+    "options": [
+      "Super speed",
+      "Invisibility and force fields",
+      "Super strength",
+      "Elasticity"
+    ],
     "answerIndex": 1
   },
   {
@@ -2900,7 +4557,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Flynn Rider and Rapunzel sing together?",
-    "options": ["When Will My Life Begin", "I See the Light", "I've Got a Dream", "Mother Knows Best"],
+    "options": [
+      "When Will My Life Begin",
+      "I See the Light",
+      "I've Got a Dream",
+      "Mother Knows Best"
+    ],
     "answerIndex": 1
   },
   {
@@ -2908,7 +4570,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is Dash's superpower in The Incredibles?",
-    "options": ["Super strength", "Super speed", "Flying", "Invisibility"],
+    "options": [
+      "Super strength",
+      "Super speed",
+      "Flying",
+      "Invisibility"
+    ],
     "answerIndex": 1
   },
   {
@@ -2916,7 +4583,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Esmeralda sing in The Hunchback of Notre Dame?",
-    "options": ["God Help the Outcasts", "Out There", "Topsy Turvy", "Heaven's Light"],
+    "options": [
+      "God Help the Outcasts",
+      "Out There",
+      "Topsy Turvy",
+      "Heaven's Light"
+    ],
     "answerIndex": 0
   },
   {
@@ -2924,7 +4596,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of Epcot's signature attraction?",
-    "options": ["Spaceship Earth", "Test Track", "Soarin'", "Mission: SPACE"],
+    "options": [
+      "Spaceship Earth",
+      "Test Track",
+      "Soarin'",
+      "Mission: SPACE"
+    ],
     "answerIndex": 0
   },
   {
@@ -2932,7 +4609,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Quasimodo sing about leaving the tower?",
-    "options": ["Out There", "God Help the Outcasts", "Topsy Turvy", "Heaven's Light"],
+    "options": [
+      "Out There",
+      "God Help the Outcasts",
+      "Topsy Turvy",
+      "Heaven's Light"
+    ],
     "answerIndex": 0
   },
   {
@@ -2940,7 +4622,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the singing animatronic ride at Disney?",
-    "options": ["Splash Mountain", "It's a Small World", "Pirates of the Caribbean", "Haunted Mansion"],
+    "options": [
+      "Splash Mountain",
+      "It's a Small World",
+      "Pirates of the Caribbean",
+      "Haunted Mansion"
+    ],
     "answerIndex": 1
   },
   {
@@ -2948,7 +4635,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What song does Anna sing to Elsa through the door?",
-    "options": ["Do You Want to Build a Snowman", "Let It Go", "For the First Time in Forever", "Love Is an Open Door"],
+    "options": [
+      "Do You Want to Build a Snowman",
+      "Let It Go",
+      "For the First Time in Forever",
+      "Love Is an Open Door"
+    ],
     "answerIndex": 0
   },
   {
@@ -2956,7 +4648,12 @@
     "category": "disney",
     "difficulty": "medium",
     "question": "What is the name of the safari ride at Disney's Animal Kingdom?",
-    "options": ["Jungle Cruise", "Safari Trek", "Kilimanjaro Safaris", "Wild Adventure"],
+    "options": [
+      "Jungle Cruise",
+      "Safari Trek",
+      "Kilimanjaro Safaris",
+      "Wild Adventure"
+    ],
     "answerIndex": 2
   },
   {
@@ -2964,7 +4661,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Encanto released?",
-    "options": ["2019", "2020", "2021", "2022"],
+    "options": [
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
     "answerIndex": 2
   },
   {
@@ -2972,7 +4674,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many years was the Beast cursed in Beauty and the Beast?",
-    "options": ["By his 21st birthday", "10 years", "Until the last petal falls", "The film doesn't specify"],
+    "options": [
+      "By his 21st birthday",
+      "10 years",
+      "Until the last petal falls",
+      "The film doesn't specify"
+    ],
     "answerIndex": 3
   },
   {
@@ -2980,7 +4687,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the theme park at Walt Disney World that opened in 1982?",
-    "options": ["Magic Kingdom", "Epcot", "Hollywood Studios", "Animal Kingdom"],
+    "options": [
+      "Magic Kingdom",
+      "Epcot",
+      "Hollywood Studios",
+      "Animal Kingdom"
+    ],
     "answerIndex": 1
   },
   {
@@ -2988,7 +4700,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the license plate number that appears in many Pixar films?",
-    "options": ["A113", "B113", "A112", "C113"],
+    "options": [
+      "A113",
+      "B113",
+      "A112",
+      "C113"
+    ],
     "answerIndex": 0
   },
   {
@@ -2996,7 +4713,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Lilo & Stitch released?",
-    "options": ["2000", "2001", "2002", "2003"],
+    "options": [
+      "2000",
+      "2001",
+      "2002",
+      "2003"
+    ],
     "answerIndex": 2
   },
   {
@@ -3004,7 +4726,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many Academy Awards did the original Mary Poppins win?",
-    "options": ["3", "4", "5", "6"],
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "answerIndex": 2
   },
   {
@@ -3012,7 +4739,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Atlantis: The Lost Empire released?",
-    "options": ["1999", "2000", "2001", "2002"],
+    "options": [
+      "1999",
+      "2000",
+      "2001",
+      "2002"
+    ],
     "answerIndex": 2
   },
   {
@@ -3020,7 +4752,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the volcano in Moana?",
-    "options": ["Te Fiti", "Te Ka", "Mauna Loa", "Motunui"],
+    "options": [
+      "Te Fiti",
+      "Te Ka",
+      "Mauna Loa",
+      "Motunui"
+    ],
     "answerIndex": 1
   },
   {
@@ -3028,7 +4765,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many fingers does each character have in most Disney animations?",
-    "options": ["3", "4", "5", "Varies by character"],
+    "options": [
+      "3",
+      "4",
+      "5",
+      "Varies by character"
+    ],
     "answerIndex": 1
   },
   {
@@ -3036,7 +4778,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Hollywood Studios open at Walt Disney World?",
-    "options": ["1987", "1988", "1989", "1990"],
+    "options": [
+      "1987",
+      "1988",
+      "1989",
+      "1990"
+    ],
     "answerIndex": 2
   },
   {
@@ -3044,7 +4791,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of Prince Charming in the original Cinderella film?",
-    "options": ["Henry", "Christopher", "The film doesn't give him a name", "Ferdinand"],
+    "options": [
+      "Henry",
+      "Christopher",
+      "The film doesn't give him a name",
+      "Ferdinand"
+    ],
     "answerIndex": 2
   },
   {
@@ -3052,7 +4804,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Treasure Planet released?",
-    "options": ["2000", "2001", "2002", "2003"],
+    "options": [
+      "2000",
+      "2001",
+      "2002",
+      "2003"
+    ],
     "answerIndex": 2
   },
   {
@@ -3060,7 +4817,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many Disney theme parks are there worldwide?",
-    "options": ["6", "8", "10", "12"],
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
     "answerIndex": 3
   },
   {
@@ -3068,7 +4830,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Brother Bear released?",
-    "options": ["2001", "2002", "2003", "2004"],
+    "options": [
+      "2001",
+      "2002",
+      "2003",
+      "2004"
+    ],
     "answerIndex": 2
   },
   {
@@ -3076,7 +4843,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the scientist in Atlantis: The Lost Empire?",
-    "options": ["Milo Thatch", "Commander Rourke", "Vinny", "Dr. Sweet"],
+    "options": [
+      "Milo Thatch",
+      "Commander Rourke",
+      "Vinny",
+      "Dr. Sweet"
+    ],
     "answerIndex": 0
   },
   {
@@ -3084,7 +4856,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Disney's Animal Kingdom open?",
-    "options": ["1996", "1997", "1998", "1999"],
+    "options": [
+      "1996",
+      "1997",
+      "1998",
+      "1999"
+    ],
     "answerIndex": 2
   },
   {
@@ -3092,7 +4869,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was The Emperor's New Groove released?",
-    "options": ["1998", "1999", "2000", "2001"],
+    "options": [
+      "1998",
+      "1999",
+      "2000",
+      "2001"
+    ],
     "answerIndex": 2
   },
   {
@@ -3100,7 +4882,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many songs did Phil Collins write for Tarzan?",
-    "options": ["3", "4", "5", "6"],
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "answerIndex": 2
   },
   {
@@ -3108,7 +4895,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Tarzan released?",
-    "options": ["1997", "1998", "1999", "2000"],
+    "options": [
+      "1997",
+      "1998",
+      "1999",
+      "2000"
+    ],
     "answerIndex": 2
   },
   {
@@ -3116,7 +4908,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the total number of Disney Princesses in the official lineup?",
-    "options": ["11", "12", "13", "14"],
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
     "answerIndex": 2
   },
   {
@@ -3124,7 +4921,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Fantasia 2000 released?",
-    "options": ["1998", "1999", "2000", "2001"],
+    "options": [
+      "1998",
+      "1999",
+      "2000",
+      "2001"
+    ],
     "answerIndex": 1
   },
   {
@@ -3132,7 +4934,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What was the first Disney park to open outside the United States?",
-    "options": ["Tokyo Disneyland", "Disneyland Paris", "Hong Kong Disneyland", "Shanghai Disneyland"],
+    "options": [
+      "Tokyo Disneyland",
+      "Disneyland Paris",
+      "Hong Kong Disneyland",
+      "Shanghai Disneyland"
+    ],
     "answerIndex": 0
   },
   {
@@ -3140,7 +4947,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Tokyo Disneyland open?",
-    "options": ["1981", "1982", "1983", "1984"],
+    "options": [
+      "1981",
+      "1982",
+      "1983",
+      "1984"
+    ],
     "answerIndex": 2
   },
   {
@@ -3148,7 +4960,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "How many theme parks are at Walt Disney World?",
-    "options": ["2", "3", "4", "5"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
     "answerIndex": 2
   },
   {
@@ -3156,7 +4973,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year was Dinosaur (originally Countdown to Extinction) opened at Animal Kingdom?",
-    "options": ["1996", "1997", "1998", "1999"],
+    "options": [
+      "1996",
+      "1997",
+      "1998",
+      "1999"
+    ],
     "answerIndex": 2
   },
   {
@@ -3164,7 +4986,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the land where you can meet characters at Magic Kingdom?",
-    "options": ["Main Street USA", "Fantasyland", "Tomorrowland", "All lands"],
+    "options": [
+      "Main Street USA",
+      "Fantasyland",
+      "Tomorrowland",
+      "All lands"
+    ],
     "answerIndex": 3
   },
   {
@@ -3172,7 +4999,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Disneyland Paris open?",
-    "options": ["1990", "1991", "1992", "1993"],
+    "options": [
+      "1990",
+      "1991",
+      "1992",
+      "1993"
+    ],
     "answerIndex": 2
   },
   {
@@ -3180,7 +5012,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What is the name of the tallest structure at Disneyland?",
-    "options": ["Sleeping Beauty Castle", "Matterhorn Bobsleds", "Space Mountain", "Big Thunder Mountain"],
+    "options": [
+      "Sleeping Beauty Castle",
+      "Matterhorn Bobsleds",
+      "Space Mountain",
+      "Big Thunder Mountain"
+    ],
     "answerIndex": 1
   },
   {
@@ -3188,7 +5025,12 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Hong Kong Disneyland open?",
-    "options": ["2003", "2004", "2005", "2006"],
+    "options": [
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+    ],
     "answerIndex": 2
   },
   {
@@ -3196,7 +5038,432 @@
     "category": "disney",
     "difficulty": "hard",
     "question": "What year did Shanghai Disneyland open?",
-    "options": ["2014", "2015", "2016", "2017"],
+    "options": [
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
     "answerIndex": 2
+  },
+  {
+    "id": "disney_curated_0001",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Encanto, what is the Madrigal family's magical home often called?",
+    "options": [
+      "Agrabah",
+      "Atlantis",
+      "Arendelle",
+      "Casita"
+    ],
+    "answerIndex": 3,
+    "explanation": "Casita is the living house that responds to the Madrigal family."
+  },
+  {
+    "id": "disney_curated_0002",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Turning Red, what animal does Mei transform into?",
+    "options": [
+      "Polar bear",
+      "Giant otter",
+      "Red panda",
+      "Snow leopard"
+    ],
+    "answerIndex": 2,
+    "explanation": "Strong emotions trigger Mei's transformation into a giant red panda."
+  },
+  {
+    "id": "disney_curated_0003",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Luca, what are Luca and Alberto when they are underwater?",
+    "options": [
+      "Robots",
+      "Sea monsters",
+      "Mermaids",
+      "Dolphins"
+    ],
+    "answerIndex": 1,
+    "explanation": "They look human when dry and return to their sea-monster forms when wet."
+  },
+  {
+    "id": "disney_curated_0004",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Elemental, which element is Ember made of?",
+    "options": [
+      "Fire",
+      "Water",
+      "Earth",
+      "Air"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ember belongs to the Fire community in Element City."
+  },
+  {
+    "id": "disney_curated_0005",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Soul, what instrument does Joe Gardner play?",
+    "options": [
+      "Violin",
+      "Trumpet",
+      "Harp",
+      "Piano"
+    ],
+    "answerIndex": 3,
+    "explanation": "Joe is a music teacher and jazz pianist."
+  },
+  {
+    "id": "disney_curated_0006",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Encanto, which sister has extraordinary physical strength?",
+    "options": [
+      "Dolores",
+      "Pepa",
+      "Luisa",
+      "Isabela"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luisa uses her strength to help the town with heavy work."
+  },
+  {
+    "id": "disney_curated_0007",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Onward, what kind of creatures are brothers Ian and Barley?",
+    "options": [
+      "Mermaids",
+      "Elves",
+      "Trolls",
+      "Centaurs"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ian and Barley Lightfoot are elves living in a modern magical world."
+  },
+  {
+    "id": "disney_curated_0008",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Inside Out 2, which orange emotion arrives as Riley becomes a teenager?",
+    "options": [
+      "Anxiety",
+      "Joy",
+      "Disgust",
+      "Sadness"
+    ],
+    "answerIndex": 0,
+    "explanation": "Anxiety joins Riley's emotions as she faces new teenage experiences."
+  },
+  {
+    "id": "disney_curated_0009",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Encanto, what does Antonio learn he can talk to?",
+    "options": [
+      "Mountains",
+      "Stars",
+      "Musical instruments",
+      "Animals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Antonio receives the gift of communicating with animals."
+  },
+  {
+    "id": "disney_curated_0010",
+    "category": "disney",
+    "difficulty": "easy",
+    "question": "In Elemental, what is Wade made of?",
+    "options": [
+      "Metal",
+      "Ice cream",
+      "Water",
+      "Fire"
+    ],
+    "answerIndex": 2,
+    "explanation": "Wade is a Water resident whose emotions often overflow into tears."
+  },
+  {
+    "id": "disney_curated_0011",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Luca, what vehicle do Luca and Alberto dream of owning?",
+    "options": [
+      "Steam train",
+      "Vespa scooter",
+      "Race car",
+      "Hot-air balloon"
+    ],
+    "answerIndex": 1,
+    "explanation": "The friends imagine exploring the world together on a Vespa."
+  },
+  {
+    "id": "disney_curated_0012",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Turning Red, which fictional boy band does Mei love?",
+    "options": [
+      "4*Town",
+      "The Hex Girls",
+      "Powerline",
+      "The Beets"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mei and her friends hope to see 4*Town perform in concert."
+  },
+  {
+    "id": "disney_curated_0013",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Encanto, whose mood can change the weather?",
+    "options": [
+      "Julieta",
+      "Dolores",
+      "Mirabel",
+      "Pepa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pepa's emotions can bring sunshine, clouds, or storms."
+  },
+  {
+    "id": "disney_curated_0014",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Soul, what number is the soul Joe tries to mentor?",
+    "options": [
+      "95",
+      "2319",
+      "22",
+      "626"
+    ],
+    "answerIndex": 2,
+    "explanation": "Soul 22 has spent a long time in the Great Before without wanting to go to Earth."
+  },
+  {
+    "id": "disney_curated_0015",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Onward, what is the name of Barley's van?",
+    "options": [
+      "Pegasus",
+      "Guinevere",
+      "Bessie",
+      "Elizabeth"
+    ],
+    "answerIndex": 1,
+    "explanation": "Barley treats his trusty van Guinevere as an important part of the quest."
+  },
+  {
+    "id": "disney_curated_0016",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Encanto, what is Julieta's magical way of helping people?",
+    "options": [
+      "Healing them with food",
+      "Stopping time",
+      "Growing flowers",
+      "Reading minds"
+    ],
+    "answerIndex": 0,
+    "explanation": "Julieta's cooking can heal injuries and illnesses."
+  },
+  {
+    "id": "disney_curated_0017",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Luca, which friend invites Luca and Alberto to join the Portorosso Cup?",
+    "options": [
+      "Daniela",
+      "Machiavelli",
+      "Ercole",
+      "Giulia"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giulia Marcovaldo teams up with the two friends for the town's race."
+  },
+  {
+    "id": "disney_curated_0018",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Turning Red, which city is Mei's home?",
+    "options": [
+      "Paris",
+      "San Francisco",
+      "Toronto",
+      "Vancouver"
+    ],
+    "answerIndex": 2,
+    "explanation": "The story takes place in Toronto, Canada."
+  },
+  {
+    "id": "disney_curated_0019",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Elemental, what is Ember especially talented at shaping?",
+    "options": [
+      "Paper",
+      "Glass",
+      "Ice",
+      "Marble"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ember's heat lets her create beautiful glass artwork."
+  },
+  {
+    "id": "disney_curated_0020",
+    "category": "disney",
+    "difficulty": "medium",
+    "question": "In Encanto, which relative can hear exceptionally well?",
+    "options": [
+      "Dolores",
+      "Luisa",
+      "Camilo",
+      "Bruno"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dolores's gift is enhanced hearing, which makes keeping secrets difficult."
+  },
+  {
+    "id": "disney_curated_0021",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Luca, what is the name of Giulia's suspicious cat?",
+    "options": [
+      "Figaro",
+      "Lucifer",
+      "Oliver",
+      "Machiavelli"
+    ],
+    "answerIndex": 3,
+    "explanation": "Machiavelli notices that Luca and Alberto are not quite what they seem."
+  },
+  {
+    "id": "disney_curated_0022",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Soul, which jazz musician gives Joe a chance to perform with her band?",
+    "options": [
+      "Eudora",
+      "Dorothy Gale",
+      "Dorothea Williams",
+      "Edna Mode"
+    ],
+    "answerIndex": 2,
+    "explanation": "Saxophonist Dorothea Williams leads the jazz quartet Joe hopes to join."
+  },
+  {
+    "id": "disney_curated_0023",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Encanto, what gift lets Camilo imitate other people's appearances?",
+    "options": [
+      "Time travel",
+      "Shapeshifting",
+      "Invisibility",
+      "Levitation"
+    ],
+    "answerIndex": 1,
+    "explanation": "Camilo can change his physical appearance to look like someone else."
+  },
+  {
+    "id": "disney_curated_0024",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Turning Red, what is Mei's full first name?",
+    "options": [
+      "Meilin",
+      "Ming",
+      "Miriam",
+      "Mabel"
+    ],
+    "answerIndex": 0,
+    "explanation": "Meilin Lee is usually called Mei by her friends and family."
+  },
+  {
+    "id": "disney_curated_0025",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Onward, what gem do Ian and Barley seek to complete their father's spell?",
+    "options": [
+      "Heart of Te Fiti",
+      "Sunstone",
+      "Dragon Pearl",
+      "Phoenix Gem"
+    ],
+    "answerIndex": 3,
+    "explanation": "A Phoenix Gem supplies the magic needed for the visitation spell."
+  },
+  {
+    "id": "disney_curated_0026",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Elemental, what element is the young neighbor Clod?",
+    "options": [
+      "Water",
+      "Air",
+      "Earth",
+      "Fire"
+    ],
+    "answerIndex": 2,
+    "explanation": "Clod is a young Earth resident with plants growing from his body."
+  },
+  {
+    "id": "disney_curated_0027",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Encanto, what does Abuela Alma keep burning as a symbol of the miracle?",
+    "options": [
+      "A torch made of gold",
+      "A candle",
+      "A lantern filled with stars",
+      "A cooking fire"
+    ],
+    "answerIndex": 1,
+    "explanation": "The magical candle is closely tied to the family's miracle."
+  },
+  {
+    "id": "disney_curated_0028",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Soul, what is the name of the therapy cat involved in Joe's adventure?",
+    "options": [
+      "Mr. Mittens",
+      "Duchess",
+      "Mr. Whiskers",
+      "Figaro"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joe accidentally enters the body of the therapy cat Mr. Mittens."
+  },
+  {
+    "id": "disney_curated_0029",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Luca, which three activities make up the Portorosso Cup?",
+    "options": [
+      "Running, archery, and sailing",
+      "Diving, dancing, and rowing",
+      "Climbing, fencing, and skating",
+      "Swimming, pasta eating, and cycling"
+    ],
+    "answerIndex": 3,
+    "explanation": "The town's unusual triathlon includes a pasta-eating stage."
+  },
+  {
+    "id": "disney_curated_0030",
+    "category": "disney",
+    "difficulty": "hard",
+    "question": "In Inside Out 2, which new emotion usually operates the console from a couch using a phone?",
+    "options": [
+      "Embarrassment",
+      "Anxiety",
+      "Ennui",
+      "Envy"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ennui represents boredom and often controls the console remotely."
   }
 ]

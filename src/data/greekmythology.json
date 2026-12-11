@@ -10,7 +10,8 @@
       "Poseidon",
       "Apollo"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0002",
@@ -23,7 +24,8 @@
       "Hera",
       "Artemis"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0003",
@@ -36,7 +38,8 @@
       "Ares",
       "Poseidon"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0004",
@@ -49,7 +52,8 @@
       "Apollo",
       "Dionysus"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0005",
@@ -62,7 +66,8 @@
       "Aphrodite",
       "Demeter"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0006",
@@ -75,7 +80,8 @@
       "Ares",
       "Hermes"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0007",
@@ -88,33 +94,38 @@
       "Hestia",
       "Aphrodite"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0008",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is the Greek god of the sun and music?",
+    "question": "Which Greek god is associated with music, prophecy and archery?",
     "options": [
-      "Ares",
       "Apollo",
-      "Hades",
-      "Zeus"
+      "Ares",
+      "Hermes",
+      "Hephaestus"
     ],
-    "answerIndex": 1
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "Apollo acquired solar associations, while Helios is the older personification of the sun."
   },
   {
     "id": "greekmythology_e_0009",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is the Greek goddess of the hunt and the moon?",
+    "question": "Which Greek goddess is especially associated with the hunt and wild animals?",
     "options": [
-      "Hera",
-      "Demeter",
       "Artemis",
-      "Athena"
+      "Hera",
+      "Athena",
+      "Demeter"
     ],
-    "answerIndex": 2
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "Artemis is the hunter goddess; Selene personifies the moon in earlier traditions."
   },
   {
     "id": "greekmythology_e_0010",
@@ -127,7 +138,8 @@
       "Hermes",
       "Apollo"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0011",
@@ -140,7 +152,8 @@
       "Hera",
       "Athena"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0012",
@@ -153,7 +166,8 @@
       "Hermes",
       "Dionysus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0013",
@@ -166,7 +180,8 @@
       "Athena",
       "Aphrodite"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0014",
@@ -179,7 +194,8 @@
       "Dionysus",
       "Ares"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0015",
@@ -192,7 +208,8 @@
       "Atlantis",
       "The Moon"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0016",
@@ -205,7 +222,8 @@
       "10",
       "12"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0017",
@@ -218,7 +236,8 @@
       "A hammer",
       "A bow"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0018",
@@ -231,7 +250,8 @@
       "A trident",
       "A spear"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0019",
@@ -244,7 +264,8 @@
       "Horse",
       "Peacock"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0020",
@@ -257,7 +278,8 @@
       "Eagle",
       "Dove"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0021",
@@ -270,7 +292,8 @@
       "Sphinx",
       "Chimera"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0022",
@@ -283,7 +306,8 @@
       "You turn to stone",
       "You shrink"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0023",
@@ -296,7 +320,8 @@
       "Minotaur",
       "Cyclops"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0024",
@@ -309,7 +334,8 @@
       "Nemean Lion",
       "Cerberus"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0025",
@@ -322,7 +348,8 @@
       "Sleipnir",
       "Shadowfax"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0026",
@@ -335,7 +362,8 @@
       "Centaur",
       "Harpy"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0027",
@@ -348,7 +376,8 @@
       "A snake lady",
       "A flying horse"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0028",
@@ -361,7 +390,8 @@
       "Hydra",
       "Sphinx"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0029",
@@ -374,7 +404,8 @@
       "Harpy",
       "Siren"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0030",
@@ -387,7 +418,8 @@
       "Half horse, half human",
       "Half fish, half human"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0031",
@@ -400,7 +432,8 @@
       "A three-headed dog",
       "A Titan king"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0032",
@@ -413,7 +446,8 @@
       "Mount Olympus",
       "The Parthenon"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0033",
@@ -426,7 +460,8 @@
       "A giant shield",
       "A magic ship"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0034",
@@ -439,7 +474,8 @@
       "To live forever",
       "To become a god"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0035",
@@ -452,20 +488,23 @@
       "Icarus",
       "Perseus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0036",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "Who is the strongest Greek hero, famous for 12 labors?",
+    "question": "Which Greek hero performed the Twelve Labors?",
     "options": [
-      "Theseus",
+      "Heracles, also called Hercules",
       "Perseus",
-      "Odysseus",
-      "Hercules"
+      "Theseus",
+      "Jason"
     ],
-    "answerIndex": 3
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "Heracles is the Greek name; Hercules is the better-known Roman form."
   },
   {
     "id": "greekmythology_e_0037",
@@ -478,7 +517,8 @@
       "His eyes",
       "His hands"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0038",
@@ -491,7 +531,8 @@
       "Perseus",
       "Jason"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0039",
@@ -504,7 +545,8 @@
       "Jason",
       "Achilles"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0040",
@@ -517,7 +559,8 @@
       "Jason",
       "Paris"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0041",
@@ -530,7 +573,8 @@
       "Honey cake",
       "Olives"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0042",
@@ -543,7 +587,8 @@
       "Mead",
       "Olive oil"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0043",
@@ -556,7 +601,8 @@
       "Demeter",
       "Hestia"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0044",
@@ -569,7 +615,8 @@
       "Olive",
       "Pomegranate"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0045",
@@ -582,7 +629,8 @@
       "Prometheus",
       "Hades"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0046",
@@ -595,7 +643,8 @@
       "Hephaestus",
       "Apollo"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0047",
@@ -608,7 +657,8 @@
       "The Vikings",
       "The Amazons"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0048",
@@ -621,7 +671,8 @@
       "Cronus",
       "Apollo"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0049",
@@ -634,7 +685,8 @@
       "Athena",
       "Iris"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0050",
@@ -647,7 +699,8 @@
       "Aegean Sea",
       "Adriatic Sea"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0051",
@@ -660,7 +713,8 @@
       "Penelope",
       "Andromeda"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0052",
@@ -673,20 +727,23 @@
       "Artemis",
       "Medusa"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0053",
     "category": "greekmythology",
     "difficulty": "easy",
-    "question": "What did Pandora open?",
+    "question": "In the Greek story, what container does Pandora open, releasing troubles?",
     "options": [
-      "A treasure chest",
-      "A magic lamp",
-      "A box of troubles",
-      "A golden cage"
+      "A jar, often called a box in later versions",
+      "A treasure chest on Mount Olympus",
+      "A sealed cave",
+      "A wooden horse"
     ],
-    "answerIndex": 2
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "The ancient Greek word refers to a large storage jar; the box comes from later retellings."
   },
   {
     "id": "greekmythology_e_0054",
@@ -699,7 +756,8 @@
       "Apollo",
       "Orpheus"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0055",
@@ -712,7 +770,8 @@
       "Snake",
       "Cat"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0056",
@@ -725,7 +784,8 @@
       "Sirens",
       "Gorgons"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0057",
@@ -738,7 +798,8 @@
       "Odysseus",
       "Paris"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0058",
@@ -751,7 +812,8 @@
       "Helios",
       "Atlas"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0059",
@@ -764,7 +826,8 @@
       "Charon",
       "Cerberus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0060",
@@ -777,7 +840,8 @@
       "Horse with horns",
       "Dog with three heads"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0061",
@@ -790,7 +854,8 @@
       "The forest and the desert",
       "The sun and the stars"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0062",
@@ -803,7 +868,8 @@
       "A round shield",
       "A throwing net"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0063",
@@ -816,7 +882,8 @@
       "Delos",
       "Sicily"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0064",
@@ -829,7 +896,8 @@
       "Priam",
       "Odysseus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0065",
@@ -842,7 +910,8 @@
       "Three",
       "Ten"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0066",
@@ -855,7 +924,8 @@
       "Harpies",
       "Nymphs"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0067",
@@ -868,7 +938,8 @@
       "A trumpet",
       "Panpipes"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0068",
@@ -881,7 +952,8 @@
       "A bow and arrows",
       "A lightning bolt"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0069",
@@ -894,7 +966,8 @@
       "The sea",
       "The harvest"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0070",
@@ -907,7 +980,8 @@
       "Janus",
       "Mercury"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0071",
@@ -920,7 +994,8 @@
       "Ithaca",
       "Olympus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0072",
@@ -933,7 +1008,8 @@
       "Athena",
       "Artemis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0073",
@@ -946,7 +1022,8 @@
       "Centaur",
       "Nymph"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0074",
@@ -959,7 +1036,8 @@
       "Troy",
       "Thebes"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0075",
@@ -972,7 +1050,8 @@
       "Myrmidons",
       "Furies"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0076",
@@ -985,7 +1064,8 @@
       "A bull",
       "An eagle"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0077",
@@ -998,7 +1078,8 @@
       "The sea",
       "Athens"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0078",
@@ -1011,7 +1092,8 @@
       "The Amazon",
       "The Tiber"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0079",
@@ -1024,7 +1106,8 @@
       "Zeus",
       "Hermes"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0080",
@@ -1037,7 +1120,8 @@
       "Olympia",
       "Troy"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0081",
@@ -1050,7 +1134,8 @@
       "Aphrodite",
       "Artemis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0082",
@@ -1063,7 +1148,8 @@
       "Athena",
       "Aphrodite"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0083",
@@ -1076,7 +1162,8 @@
       "A one-eyed giant",
       "A winged horse"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0084",
@@ -1089,7 +1176,8 @@
       "A hydra",
       "A centaur"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0085",
@@ -1102,7 +1190,8 @@
       "Persephone",
       "Hestia"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0086",
@@ -1115,7 +1204,8 @@
       "The sun chariot",
       "A forge"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0087",
@@ -1128,7 +1218,8 @@
       "Zeus",
       "Apollo"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0088",
@@ -1141,7 +1232,8 @@
       "Hermes",
       "Hephaestus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0089",
@@ -1154,7 +1246,8 @@
       "Oak tree",
       "Wheat"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0090",
@@ -1167,7 +1260,8 @@
       "Father and sons",
       "Teacher and students"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0091",
@@ -1180,7 +1274,8 @@
       "Only underworld gods",
       "Mortal kings"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0092",
@@ -1193,7 +1288,8 @@
       "Artemis",
       "Hestia"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0093",
@@ -1206,7 +1302,8 @@
       "Titans",
       "Roman emperors"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0094",
@@ -1219,7 +1316,8 @@
       "A fountain",
       "A star"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0095",
@@ -1232,7 +1330,8 @@
       "Jupiter",
       "Pluto"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0096",
@@ -1245,7 +1344,8 @@
       "Mars",
       "Mercury"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0097",
@@ -1258,7 +1358,8 @@
       "Saturn",
       "Janus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0098",
@@ -1271,7 +1372,8 @@
       "Pan",
       "Atlas"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0099",
@@ -1284,7 +1386,8 @@
       "Stained glass",
       "Drawbridges"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_e_0100",
@@ -1297,7 +1400,8 @@
       "Hercules",
       "Theseus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0001",
@@ -1310,7 +1414,8 @@
       "Hades",
       "Dionysus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0002",
@@ -1323,7 +1428,8 @@
       "Demeter",
       "Athena"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0003",
@@ -1336,7 +1442,8 @@
       "Peacock",
       "Swan"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0004",
@@ -1349,7 +1456,8 @@
       "The moon",
       "The forge"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0005",
@@ -1362,7 +1470,8 @@
       "The Golden Fleece",
       "The Caduceus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0006",
@@ -1375,7 +1484,8 @@
       "Trident",
       "Thyrsus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0007",
@@ -1388,7 +1498,8 @@
       "Scutum",
       "Ancilia"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0008",
@@ -1401,7 +1512,8 @@
       "Castor and Pollux",
       "Hypnos and Thanatos"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0009",
@@ -1414,7 +1526,8 @@
       "Selene",
       "Nyx"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0010",
@@ -1427,7 +1540,8 @@
       "Nemesis",
       "Tyche"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0011",
@@ -1440,7 +1554,8 @@
       "Iris",
       "Themis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0012",
@@ -1453,7 +1568,8 @@
       "Morpheus",
       "Erebus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0013",
@@ -1466,7 +1582,8 @@
       "Charon",
       "Tartarus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0014",
@@ -1479,7 +1596,8 @@
       "Alecto, Megaera, Tisiphone",
       "Aglaea, Euphrosyne, Thalia"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0015",
@@ -1492,7 +1610,8 @@
       "The Furies",
       "The Graces"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0016",
@@ -1505,7 +1624,8 @@
       "Row souls across a river",
       "Forge lightning"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0017",
@@ -1518,7 +1638,8 @@
       "The Graeae",
       "The Harpies"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0018",
@@ -1531,7 +1652,8 @@
       "One trident",
       "One winged sandal"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0019",
@@ -1544,7 +1666,8 @@
       "Hephaestus",
       "King Minos"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0020",
@@ -1557,7 +1680,8 @@
       "Pasiphae",
       "Helen"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0021",
@@ -1570,7 +1694,8 @@
       "The figurehead",
       "The flag"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0022",
@@ -1583,7 +1708,8 @@
       "Ariadne",
       "Penelope"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0023",
@@ -1596,7 +1722,8 @@
       "A smoke bomb",
       "Athena's owl"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0024",
@@ -1609,7 +1736,8 @@
       "Chimera",
       "Echidna"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0025",
@@ -1622,7 +1750,8 @@
       "12",
       "20"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0026",
@@ -1635,7 +1764,8 @@
       "Capture Cerberus",
       "Clean the stables"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0027",
@@ -1648,7 +1778,8 @@
       "It was made of gold",
       "It turned to mist"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0028",
@@ -1661,7 +1792,8 @@
       "Jason",
       "Odysseus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0029",
@@ -1674,7 +1806,8 @@
       "Nile",
       "Acheron"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0030",
@@ -1687,7 +1820,8 @@
       "He wore a cursed sandal",
       "Hera poisoned him"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0031",
@@ -1700,7 +1834,8 @@
       "Ovid",
       "Sophocles"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0032",
@@ -1713,7 +1848,8 @@
       "A broken oath",
       "A missing fleece"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0033",
@@ -1726,7 +1862,8 @@
       "Aphrodite",
       "Athena"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0034",
@@ -1739,7 +1876,8 @@
       "Aphrodite",
       "Artemis"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0035",
@@ -1752,7 +1890,8 @@
       "Kingship of Olympus",
       "Endless gold"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0036",
@@ -1765,7 +1904,8 @@
       "Hector",
       "Aeneas"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0037",
@@ -1778,7 +1918,8 @@
       "Odysseus",
       "Menelaus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0038",
@@ -1791,7 +1932,8 @@
       "20 years",
       "1 year"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0039",
@@ -1804,7 +1946,8 @@
       "Medea",
       "Scylla"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0040",
@@ -1817,7 +1960,8 @@
       "Sirens and Harpies",
       "Cyclops and Sphinx"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0041",
@@ -1830,7 +1974,8 @@
       "Hera",
       "Thetis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0042",
@@ -1843,7 +1988,8 @@
       "Turn to gold",
       "Grow extra heads"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0043",
@@ -1856,20 +2002,23 @@
       "Hero",
       "Wanderer"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0044",
     "category": "greekmythology",
     "difficulty": "medium",
-    "question": "Who is Jason's famous ship named after?",
+    "question": "What is the name of the ship that carries Jason and the Argonauts?",
     "options": [
-      "The Odyssey",
-      "The Argo",
-      "The Andromeda",
-      "The Triton"
+      "Argo",
+      "Nautilus",
+      "Odyssey",
+      "Pegasus"
     ],
-    "answerIndex": 1
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "The Argonauts take their name from their ship, the Argo."
   },
   {
     "id": "greekmythology_m_0045",
@@ -1882,7 +2031,8 @@
       "Eos",
       "Hyperion"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0046",
@@ -1895,7 +2045,8 @@
       "Hestia",
       "Nike"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0047",
@@ -1908,7 +2059,8 @@
       "A river of fire",
       "A mountain in Greece"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0048",
@@ -1921,7 +2073,8 @@
       "Cocytus",
       "Phlegethon"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0049",
@@ -1934,7 +2087,8 @@
       "Nile",
       "Oceanus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0050",
@@ -1947,7 +2101,8 @@
       "To hold up the sky",
       "To turn into a spider"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0051",
@@ -1960,7 +2115,8 @@
       "He becomes a tree",
       "He rows forever"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0052",
@@ -1973,7 +2129,8 @@
       "Pan",
       "Hermes"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0053",
@@ -1986,7 +2143,8 @@
       "He opened a box",
       "He flew too high"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0054",
@@ -1999,7 +2157,8 @@
       "Dionysus",
       "Faunus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0055",
@@ -2012,7 +2171,8 @@
       "Smithing",
       "Prophecy"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0056",
@@ -2025,7 +2185,8 @@
       "He asked Zeus for help",
       "He tied her shoes"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0057",
@@ -2038,7 +2199,8 @@
       "Cerberus",
       "Griffin"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0058",
@@ -2051,7 +2213,8 @@
       "Bull",
       "Horse"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0059",
@@ -2064,7 +2227,8 @@
       "Lady of the Harvest",
       "Goddess of Dawn"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0060",
@@ -2077,7 +2241,8 @@
       "Titan sisters",
       "Fates"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0061",
@@ -2090,7 +2255,8 @@
       "Atalanta",
       "Medea"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0062",
@@ -2103,7 +2269,8 @@
       "Look back",
       "Open a box"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0063",
@@ -2116,7 +2283,8 @@
       "Athens",
       "Troy"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0064",
@@ -2129,7 +2297,8 @@
       "A golden apple",
       "A fountain of nectar"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0065",
@@ -2142,7 +2311,8 @@
       "A labyrinth",
       "A lightning bolt"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0066",
@@ -2155,7 +2325,8 @@
       "Aphrodite",
       "Hestia"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0067",
@@ -2168,7 +2339,8 @@
       "From a lightning bolt",
       "From an olive tree"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0068",
@@ -2181,7 +2353,8 @@
       "From a dragon tooth",
       "From the River Styx"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0069",
@@ -2194,7 +2367,8 @@
       "From Medusa's blood",
       "From a golden egg"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0070",
@@ -2207,7 +2381,8 @@
       "Hades",
       "Cronus"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0071",
@@ -2220,7 +2395,8 @@
       "A lock of hair",
       "A song"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0072",
@@ -2233,7 +2409,8 @@
       "Selling the cloth",
       "Turning it to gold"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0073",
@@ -2246,7 +2423,8 @@
       "Orthrus",
       "Laelaps"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0074",
@@ -2259,7 +2437,8 @@
       "Boreas",
       "Zeus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0075",
@@ -2272,7 +2451,8 @@
       "Helios",
       "Hades"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0076",
@@ -2285,7 +2465,8 @@
       "Olive",
       "Lotus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0077",
@@ -2298,7 +2479,8 @@
       "A singing bird",
       "A wall of fire"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0078",
@@ -2311,7 +2493,8 @@
       "Leto",
       "Maia"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0079",
@@ -2324,7 +2507,8 @@
       "Hoplites",
       "Spartoi"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0080",
@@ -2337,7 +2521,8 @@
       "Menelaus",
       "Ajax"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0081",
@@ -2350,7 +2535,8 @@
       "Priam",
       "Hector"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0082",
@@ -2363,7 +2549,8 @@
       "Hestia",
       "Nike"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0083",
@@ -2376,7 +2563,8 @@
       "Priam",
       "Helen"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0084",
@@ -2389,7 +2577,8 @@
       "Dionysus",
       "Hermes"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0085",
@@ -2402,7 +2591,8 @@
       "Priam",
       "Pelias"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0086",
@@ -2415,7 +2605,8 @@
       "Fed them to a hydra",
       "Sold them as statues"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0087",
@@ -2428,7 +2619,8 @@
       "Penelope",
       "Andromeda"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0088",
@@ -2441,7 +2633,8 @@
       "The Graces",
       "The Fates"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0089",
@@ -2454,7 +2647,8 @@
       "Queen of the Amazons",
       "A Fate"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0090",
@@ -2467,7 +2661,8 @@
       "Aphrodite",
       "Artemis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0091",
@@ -2480,7 +2675,8 @@
       "Hercules",
       "Athena"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0092",
@@ -2493,7 +2689,8 @@
       "Queen of Troy",
       "A gorgon"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0093",
@@ -2506,7 +2703,8 @@
       "Mother of Achilles",
       "Mother of Athena"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0094",
@@ -2519,7 +2717,8 @@
       "Wife of Hades",
       "A muse"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0095",
@@ -2532,7 +2731,8 @@
       "Delos",
       "Crete"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0096",
@@ -2545,7 +2745,8 @@
       "A titan of fire",
       "A judge of the dead"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0097",
@@ -2558,7 +2759,8 @@
       "On Mount Olympus as a god",
       "In Poseidon's palace"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0098",
@@ -2571,7 +2773,8 @@
       "The Titan war",
       "The Minotaur's maze"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0099",
@@ -2584,7 +2787,8 @@
       "Great wealth",
       "Fast running"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_m_0100",
@@ -2597,7 +2801,8 @@
       "Prometheus",
       "Oceanus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0001",
@@ -2610,7 +2815,8 @@
       "Zeus",
       "Poseidon"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0002",
@@ -2623,7 +2829,8 @@
       "Metis",
       "Leto"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0003",
@@ -2636,7 +2843,8 @@
       "A thunderbolt",
       "A jar"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0004",
@@ -2649,20 +2857,23 @@
       "Eleusis",
       "Nemea"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0005",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "What is that stone called?",
+    "question": "What does the name Omphalos mean?",
     "options": [
-      "The Aegis",
-      "The Omphalos",
-      "The Palladium",
-      "The Caduceus"
+      "Navel",
+      "Thunderbolt",
+      "Mountain",
+      "Oracle"
     ],
-    "answerIndex": 1
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "The sacred Omphalos at Delphi marked what Greeks regarded as the center of the world."
   },
   {
     "id": "greekmythology_h_0006",
@@ -2675,20 +2886,23 @@
       "Iapetus",
       "Coeus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0007",
     "category": "greekmythology",
     "difficulty": "hard",
-    "question": "Who is Prometheus's brother who opened Pandora's jar in some tellings?",
+    "question": "Which brother of Prometheus marries Pandora in a familiar Greek tradition?",
     "options": [
-      "Atlas",
       "Epimetheus",
-      "Menoetius",
-      "Clymene"
+      "Atlas",
+      "Oceanus",
+      "Hyperion"
     ],
-    "answerIndex": 1
+    "answerIndex": 0,
+    "topic": "Classical mythology",
+    "explanation": "Epimetheus accepts Pandora despite Prometheus warning him about gifts from Zeus."
   },
   {
     "id": "greekmythology_h_0008",
@@ -2701,7 +2915,8 @@
       "Sky-holder",
       "Fire-bringer"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0009",
@@ -2714,7 +2929,8 @@
       "Python and Gaia",
       "Ladon and Hera"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0010",
@@ -2727,7 +2943,8 @@
       "A judge of the dead",
       "A cyclops smith"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0011",
@@ -2740,7 +2957,8 @@
       "Snake legs",
       "Bronze skin"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0012",
@@ -2753,7 +2971,8 @@
       "The Hecatoncheires",
       "The Dwarves of Naxos"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0013",
@@ -2766,7 +2985,8 @@
       "Phlegethon",
       "Acheron"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0014",
@@ -2779,7 +2999,8 @@
       "Lethe",
       "Oceanus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0015",
@@ -2792,7 +3013,8 @@
       "Clotho, Lachesis, Atropos",
       "Alecto, Megaera, Tisiphone"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0016",
@@ -2805,7 +3027,8 @@
       "Asphodel Meadows",
       "Styx marsh"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0017",
@@ -2818,7 +3041,8 @@
       "Tartarus",
       "Olympus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0018",
@@ -2831,7 +3055,8 @@
       "Goddess of the hearth",
       "A sea nymph"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0019",
@@ -2844,7 +3069,8 @@
       "Nyx",
       "Hemera"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0020",
@@ -2857,7 +3083,8 @@
       "9",
       "12"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0021",
@@ -2870,7 +3097,8 @@
       "Clio",
       "Thalia"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0022",
@@ -2883,7 +3111,8 @@
       "Comedy",
       "Astronomy"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0023",
@@ -2896,7 +3125,8 @@
       "The Furies",
       "The Hours"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0024",
@@ -2909,7 +3139,8 @@
       "Marriage",
       "The harvest"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0025",
@@ -2922,7 +3153,8 @@
       "The forge",
       "Dreams"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0026",
@@ -2935,7 +3167,8 @@
       "Justice",
       "Fire"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0027",
@@ -2948,7 +3181,8 @@
       "The judge of heroes",
       "The smith of Olympus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0028",
@@ -2961,7 +3195,8 @@
       "A one-eyed giant",
       "A winged horse"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0029",
@@ -2974,7 +3209,8 @@
       "Oceanus",
       "Phorcys"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0030",
@@ -2987,7 +3223,8 @@
       "Poseidon",
       "Ares"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0031",
@@ -3000,7 +3237,8 @@
       "A reed pipe",
       "A golden trumpet"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0032",
@@ -3013,7 +3251,8 @@
       "A Gorgon",
       "A Fate"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0033",
@@ -3026,7 +3265,8 @@
       "The Labyrinth gate",
       "The Golden Fleece ram"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0034",
@@ -3039,7 +3279,8 @@
       "The storm",
       "The harvest"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0035",
@@ -3052,7 +3293,8 @@
       "Cretan Bull",
       "Stymphalian Birds"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0036",
@@ -3065,7 +3307,8 @@
       "With Medusa's head",
       "With a magic broom"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0037",
@@ -3078,7 +3321,8 @@
       "Three heads",
       "Goat legs"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0038",
@@ -3091,7 +3335,8 @@
       "Apollo",
       "Hermes"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0039",
@@ -3104,7 +3349,8 @@
       "Three",
       "A hundred"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0040",
@@ -3117,7 +3363,8 @@
       "Ares",
       "Apollo"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0041",
@@ -3130,7 +3377,8 @@
       "Hades",
       "Hermes"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0042",
@@ -3143,7 +3391,8 @@
       "Dodona",
       "Eleusis"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0043",
@@ -3156,7 +3405,8 @@
       "Nemea",
       "Delos"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0044",
@@ -3169,7 +3419,8 @@
       "Castor only",
       "Romulus and Remus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0045",
@@ -3182,7 +3433,8 @@
       "Hera and Hestia",
       "Artemis and Hecate"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0046",
@@ -3195,7 +3447,8 @@
       "Weaving",
       "Shipbuilding"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0047",
@@ -3208,7 +3461,8 @@
       "The smith of the gods",
       "Odysseus's son"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0048",
@@ -3221,7 +3475,8 @@
       "Orestes",
       "Ascanius"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0049",
@@ -3234,7 +3489,8 @@
       "Agamemnon",
       "Menelaus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0050",
@@ -3247,7 +3503,8 @@
       "Achilles's",
       "Agamemnon's"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0051",
@@ -3260,7 +3517,8 @@
       "Ajax",
       "Ares"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0052",
@@ -3273,7 +3531,8 @@
       "Troy",
       "Thebes"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0053",
@@ -3286,7 +3545,8 @@
       "A centaur",
       "A titan"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0054",
@@ -3299,7 +3559,8 @@
       "Thebes",
       "Corinth"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0055",
@@ -3312,7 +3573,8 @@
       "Pelias",
       "Priam"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0056",
@@ -3325,7 +3587,8 @@
       "Creon",
       "Minos"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0057",
@@ -3338,7 +3601,8 @@
       "Castor and Pollux",
       "Eteocles and Polynices"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0058",
@@ -3351,7 +3615,8 @@
       "The Bosporus of Atlas",
       "Messina"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0059",
@@ -3364,7 +3629,8 @@
       "Andromache",
       "Cassandra"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0060",
@@ -3377,7 +3643,8 @@
       "Only at night",
       "Only in writing"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0061",
@@ -3390,7 +3657,8 @@
       "Queen of the Amazons",
       "A gorgon sister"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0062",
@@ -3403,7 +3671,8 @@
       "A queen of the Amazons",
       "The nurse of Zeus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0063",
@@ -3416,7 +3685,8 @@
       "A hungry eagle",
       "A leaking jar"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0064",
@@ -3429,7 +3699,8 @@
       "Chase a rolling cheese",
       "Weave a finished robe"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0065",
@@ -3442,7 +3713,8 @@
       "A bronze spear",
       "A lion skin"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0066",
@@ -3455,7 +3727,8 @@
       "Artemis",
       "Hera"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0067",
@@ -3468,7 +3741,8 @@
       "The smith of the gods",
       "A river god"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0068",
@@ -3481,7 +3755,8 @@
       "The Aegis",
       "The Caduceus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0069",
@@ -3494,7 +3769,8 @@
       "A goddess of victory",
       "The queen of the Amazons"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0070",
@@ -3507,7 +3783,8 @@
       "Ajax",
       "Menelaus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0071",
@@ -3520,7 +3797,8 @@
       "The ferryman of the dead",
       "A titan who holds the sky"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0072",
@@ -3533,7 +3811,8 @@
       "A muse",
       "Mother of Zeus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0073",
@@ -3546,7 +3825,8 @@
       "The sea",
       "The dead"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0074",
@@ -3559,7 +3839,8 @@
       "Diana",
       "Vesta"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0075",
@@ -3572,7 +3853,8 @@
       "Janus",
       "Uranus"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0076",
@@ -3585,7 +3867,8 @@
       "Vesta",
       "Trivia"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0077",
@@ -3598,7 +3881,8 @@
       "Aeaea",
       "Scheria"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0078",
@@ -3611,7 +3895,8 @@
       "God of thieves",
       "God of the forge"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0079",
@@ -3624,7 +3909,8 @@
       "Ceres",
       "Fortuna"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0080",
@@ -3637,7 +3923,8 @@
       "A gorgon sister",
       "Queen of the Amazons"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0081",
@@ -3650,7 +3937,8 @@
       "Athena",
       "Demeter"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0082",
@@ -3663,7 +3951,8 @@
       "Chimera",
       "Python"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0083",
@@ -3676,7 +3965,8 @@
       "Hera",
       "Nyx"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0084",
@@ -3689,7 +3979,8 @@
       "The Cyclopes",
       "Typhon"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0085",
@@ -3702,7 +3993,8 @@
       "Hades",
       "Chiron"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0086",
@@ -3715,7 +4007,8 @@
       "Poseidon",
       "Apollo"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0087",
@@ -3728,7 +4021,8 @@
       "A judge of the dead",
       "The smith of Zeus's bolts"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0088",
@@ -3741,7 +4035,8 @@
       "A Roman emperor",
       "Athena's temple"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0089",
@@ -3754,7 +4049,8 @@
       "Goddess of victory",
       "Goddess of the hearth"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0090",
@@ -3767,7 +4063,8 @@
       "A hundred-handed giant",
       "Zeus's tutor"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0091",
@@ -3780,7 +4077,8 @@
       "The Trojan War",
       "The quest for the Fleece"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0092",
@@ -3793,7 +4091,8 @@
       "Vesta",
       "Ceres"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0093",
@@ -3806,7 +4105,8 @@
       "Venus",
       "Juno"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0094",
@@ -3819,7 +4119,8 @@
       "Vulcan",
       "Saturn"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0095",
@@ -3832,7 +4133,8 @@
       "Janus",
       "Neptune"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0096",
@@ -3845,7 +4147,8 @@
       "Pluto",
       "Bacchus"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0097",
@@ -3858,7 +4161,8 @@
       "Juno",
       "Proserpina"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0098",
@@ -3871,7 +4175,8 @@
       "Vesta",
       "Diana"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0099",
@@ -3884,7 +4189,8 @@
       "Saturn",
       "Cupid"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
   },
   {
     "id": "greekmythology_h_0100",
@@ -3897,6 +4203,907 @@
       "Juno",
       "Proserpina"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "topic": "Classical mythology"
+  },
+  {
+    "id": "greekmythology_percy_0001",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, who is Percy's godly father?",
+    "options": [
+      "Zeus",
+      "Hades",
+      "Apollo",
+      "Poseidon"
+    ],
+    "answerIndex": 3,
+    "explanation": "Percy inherits his connection to the sea from Poseidon.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0002",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, who is Annabeth Chase's godly mother?",
+    "options": [
+      "Aphrodite",
+      "Artemis",
+      "Athena",
+      "Hera"
+    ],
+    "answerIndex": 2,
+    "explanation": "Annabeth's strategy and love of learning reflect Athena's domain.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0003",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what kind of creature is Grover Underwood?",
+    "options": [
+      "A griffin",
+      "A satyr",
+      "A centaur",
+      "A Cyclops"
+    ],
+    "answerIndex": 1,
+    "explanation": "Grover has goat legs and helps protect demigods.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0004",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what camp trains Percy and other Greek demigods?",
+    "options": [
+      "Camp Half-Blood",
+      "Camp Jupiter",
+      "Camp Olympus",
+      "Camp Asgard"
+    ],
+    "answerIndex": 0,
+    "explanation": "Camp Half-Blood gives Greek demigods a place to train and find protection.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0005",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what is Percy's sword called in English?",
+    "options": [
+      "Backbiter",
+      "Aegis",
+      "Sumarbrander",
+      "Riptide"
+    ],
+    "answerIndex": 3,
+    "explanation": "Riptide is Percy's trusty bronze sword.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0006",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what ordinary object does Percy's sword usually look like when not in use?",
+    "options": [
+      "A watch",
+      "A key",
+      "A pen",
+      "A ruler"
+    ],
+    "answerIndex": 2,
+    "explanation": "Uncapping the pen reveals Riptide.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0007",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what is Percy's mother's first name?",
+    "options": [
+      "Maria",
+      "Sally",
+      "Rachel",
+      "May"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sally Jackson raises Percy in New York.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0008",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what color foods are a special tradition for Percy and his mother?",
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Orange"
+    ],
+    "answerIndex": 0,
+    "explanation": "Blue treats become a recurring symbol of their bond.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0009",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what color are the familiar Camp Half-Blood T-shirts?",
+    "options": [
+      "Blue",
+      "Purple",
+      "Red",
+      "Orange"
+    ],
+    "answerIndex": 3,
+    "explanation": "The camp's orange shirts are a familiar sight on its demigods.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0010",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what kind of creature is Percy's half-brother Tyson?",
+    "options": [
+      "A centaur",
+      "A manticore",
+      "A Cyclops",
+      "A satyr"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tyson is another son of Poseidon and has one eye.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0011",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what kind of creature is the camp trainer Chiron?",
+    "options": [
+      "A Minotaur",
+      "A centaur",
+      "A Cyclops",
+      "A satyr"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chiron has the upper body of a man and the body of a horse.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0012",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, which god is nicknamed Mr. D at Camp Half-Blood?",
+    "options": [
+      "Dionysus",
+      "Demeter",
+      "Deimos",
+      "Daedalus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dionysus is the camp director.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0013",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what stolen object must Percy recover in The Lightning Thief?",
+    "options": [
+      "Poseidon's trident",
+      "Athena's shield",
+      "Apollo's lyre",
+      "Zeus's master bolt"
+    ],
+    "answerIndex": 3,
+    "explanation": "The missing bolt creates a dangerous conflict among the gods.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0014",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, which Titan leads the enemy forces in the original five-book series?",
+    "options": [
+      "Hyperion",
+      "Iapetus",
+      "Kronos",
+      "Oceanus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kronos is the Titan lord associated with time in the series.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0015",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, how old is Percy at the start of The Lightning Thief?",
+    "options": [
+      "Sixteen",
+      "Twelve",
+      "Ten",
+      "Fourteen"
+    ],
+    "answerIndex": 1,
+    "explanation": "His first quest begins when he is twelve years old.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0016",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, which city is Percy's home at the beginning of the series?",
+    "options": [
+      "New York City",
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+    ],
+    "answerIndex": 0,
+    "explanation": "Percy grows up in New York with his mother.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0017",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, which building provides access to Mount Olympus in modern New York?",
+    "options": [
+      "The Chrysler Building",
+      "The Flatiron Building",
+      "Grand Central Terminal",
+      "The Empire State Building"
+    ],
+    "answerIndex": 3,
+    "explanation": "An elevator takes visitors to the hidden entrance to Olympus.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0018",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, which bull-headed monster attacks Percy before he first reaches camp?",
+    "options": [
+      "The Chimera",
+      "The Sphinx",
+      "The Minotaur",
+      "The Hydra"
+    ],
+    "answerIndex": 2,
+    "explanation": "Percy defeats the Minotaur during his escape to Camp Half-Blood.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0019",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, who wrote the Percy Jackson and the Olympians books?",
+    "options": [
+      "Eoin Colfer",
+      "Rick Riordan",
+      "J. K. Rowling",
+      "C. S. Lewis"
+    ],
+    "answerIndex": 1,
+    "explanation": "Riordan brings Greek myths into a modern setting.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0020",
+    "category": "greekmythology",
+    "difficulty": "easy",
+    "question": "In the Percy Jackson books, what power does Annabeth's Yankees cap give its wearer?",
+    "options": [
+      "Invisibility",
+      "Flight",
+      "Underwater breathing",
+      "Super speed"
+    ],
+    "answerIndex": 0,
+    "explanation": "The cap is a gift connected to her mother, Athena.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0021",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, who is Clarisse La Rue's godly father?",
+    "options": [
+      "Apollo",
+      "Hermes",
+      "Hephaestus",
+      "Ares"
+    ],
+    "answerIndex": 3,
+    "explanation": "Clarisse belongs to the cabin of the god of war.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0022",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, who is Luke Castellan's godly father?",
+    "options": [
+      "Poseidon",
+      "Dionysus",
+      "Hermes",
+      "Zeus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luke is a son of the messenger god.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0023",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, who is Nico di Angelo's godly father?",
+    "options": [
+      "Hermes",
+      "Hades",
+      "Ares",
+      "Apollo"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nico's powers connect him to the Underworld.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0024",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, who is Thalia Grace's godly father?",
+    "options": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Hephaestus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Thalia is a daughter of the king of the gods.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0025",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, which goddess leads the Hunters who appear in The Titan's Curse?",
+    "options": [
+      "Athena",
+      "Hera",
+      "Aphrodite",
+      "Artemis"
+    ],
+    "answerIndex": 3,
+    "explanation": "The Hunters travel with Artemis and pledge themselves to her service.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0026",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, which missing god does Grover hope to find?",
+    "options": [
+      "Hermes",
+      "Hephaestus",
+      "Pan",
+      "Ares"
+    ],
+    "answerIndex": 2,
+    "explanation": "Grover's search is tied to his commitment to the wild.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0027",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what magical object is sought to save camp in The Sea of Monsters?",
+    "options": [
+      "The Helm of Darkness",
+      "The Golden Fleece",
+      "The master bolt",
+      "The Aegis"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Fleece can restore the poisoned tree that protects camp.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0028",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what kind of tree is Thalia transformed into before the first book?",
+    "options": [
+      "A pine tree",
+      "An olive tree",
+      "An oak tree",
+      "A willow tree"
+    ],
+    "answerIndex": 0,
+    "explanation": "Thalia's pine guards the camp's magical border.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0029",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, which Cyclops holds Grover captive in The Sea of Monsters?",
+    "options": [
+      "Tyson",
+      "Brontes",
+      "Arges",
+      "Polyphemus"
+    ],
+    "answerIndex": 3,
+    "explanation": "Polyphemus keeps the Golden Fleece on his island.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0030",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, where has the Sea of Monsters shifted to in the modern world?",
+    "options": [
+      "The Great Lakes",
+      "The English Channel",
+      "The Bermuda Triangle",
+      "The Baltic Sea"
+    ],
+    "answerIndex": 2,
+    "explanation": "The series relocates the mythical sea to the Atlantic region.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0031",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, on which island is Camp Half-Blood located?",
+    "options": [
+      "Ellis Island",
+      "Long Island",
+      "Manhattan",
+      "Staten Island"
+    ],
+    "answerIndex": 1,
+    "explanation": "The camp is hidden on Long Island in New York.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0032",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what do the painted beads on a camper's necklace commemorate?",
+    "options": [
+      "Summers spent at camp",
+      "Monsters defeated in one day",
+      "Quests failed",
+      "Cabin numbers"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each summer's bead records a notable event from that year.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0033",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what magical metal is Riptide made from?",
+    "options": [
+      "Imperial gold",
+      "Stygian iron",
+      "Mithril",
+      "Celestial bronze"
+    ],
+    "answerIndex": 3,
+    "explanation": "Celestial bronze weapons can harm monsters but pass harmlessly through ordinary mortals.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0034",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what magical effect keeps most mortals from recognizing monsters and other mythological sights?",
+    "options": [
+      "The Glamour",
+      "The Shroud",
+      "The Mist",
+      "The Veil"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Mist makes supernatural events appear more ordinary to most people.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0035",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what team game is played in the woods at Camp Half-Blood?",
+    "options": [
+      "Dodgeball",
+      "Capture the flag",
+      "Quidditch",
+      "Baseball"
+    ],
+    "answerIndex": 1,
+    "explanation": "The camp turns capture the flag into an armed training exercise.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0036",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what is the name of Percy's friendly black pegasus?",
+    "options": [
+      "Blackjack",
+      "Arion",
+      "Scipio",
+      "Tempest"
+    ],
+    "answerIndex": 0,
+    "explanation": "Blackjack helps Percy travel and often asks him for food.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0037",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what name does Chiron use as Percy's teacher at Yancy Academy?",
+    "options": [
+      "Mr. Blofis",
+      "Mr. D",
+      "Mr. Chase",
+      "Mr. Brunner"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chiron disguises his horse body while working at the school.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0038",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, what kind of monster is Mrs. Dodds really?",
+    "options": [
+      "A Gorgon",
+      "An Empousa",
+      "A Fury",
+      "A Harpy"
+    ],
+    "answerIndex": 2,
+    "explanation": "Percy discovers her true nature during the museum trip.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0039",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, who runs Aunty Em's Garden Gnome Emporium in The Lightning Thief?",
+    "options": [
+      "Calypso",
+      "Medusa",
+      "Circe",
+      "Echidna"
+    ],
+    "answerIndex": 1,
+    "explanation": "The supposed statues in her garden are a warning about her gaze.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0040",
+    "category": "greekmythology",
+    "difficulty": "medium",
+    "question": "In the Percy Jackson books, which god does Percy duel on the beach in The Lightning Thief?",
+    "options": [
+      "Ares",
+      "Hermes",
+      "Apollo",
+      "Dionysus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Percy draws on his powers near the sea during the duel.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0041",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which mortal becomes the new Oracle of Delphi at the end of The Last Olympian?",
+    "options": [
+      "Sally Jackson",
+      "May Castellan",
+      "Maria di Angelo",
+      "Rachel Elizabeth Dare"
+    ],
+    "answerIndex": 3,
+    "explanation": "Rachel can see through the Mist and later carries the Oracle's spirit.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0042",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which Titan is forced to carry the sky again at the end of The Titan's Curse?",
+    "options": [
+      "Hyperion",
+      "Iapetus",
+      "Atlas",
+      "Kronos"
+    ],
+    "answerIndex": 2,
+    "explanation": "The book's title refers to the burden of supporting the sky.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0043",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what mythical creature does Percy nickname Bessie?",
+    "options": [
+      "The Erymanthian Boar",
+      "The Ophiotaurus",
+      "The Chimera",
+      "The Nemean Lion"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Ophiotaurus has the front of a bull and the tail of a serpent.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0044",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what is the true identity of the camp instructor Quintus?",
+    "options": [
+      "Daedalus",
+      "Minos",
+      "Theseus",
+      "Icarus"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Labyrinth's creator is living in a mechanical body under an assumed name.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0045",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what kind of creature is Mrs. O'Leary?",
+    "options": [
+      "A drakon",
+      "A pegasus",
+      "A hydra",
+      "A hellhound"
+    ],
+    "answerIndex": 3,
+    "explanation": "The enormous friendly hellhound first belongs to Quintus.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0046",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, who is Charles Beckendorf's godly father?",
+    "options": [
+      "Apollo",
+      "Ares",
+      "Hephaestus",
+      "Hermes"
+    ],
+    "answerIndex": 2,
+    "explanation": "Beckendorf is known for his skill at the camp forge.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0047",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, who is Silena Beauregard's godly mother?",
+    "options": [
+      "Hecate",
+      "Aphrodite",
+      "Athena",
+      "Demeter"
+    ],
+    "answerIndex": 1,
+    "explanation": "Silena is a prominent member of Aphrodite's cabin.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0048",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which goddess is Ethan Nakamura's mother?",
+    "options": [
+      "Nemesis",
+      "Nike",
+      "Iris",
+      "Tyche"
+    ],
+    "answerIndex": 0,
+    "explanation": "His story reflects resentment over the neglect of minor gods and their children.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0049",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which goddess does the title The Last Olympian refer to?",
+    "options": [
+      "Hera",
+      "Athena",
+      "Artemis",
+      "Hestia"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hestia stays by the hearth while the others go to war.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0050",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, whose body does Kronos use as a host in the original series?",
+    "options": [
+      "Nico di Angelo's",
+      "Ethan Nakamura's",
+      "Luke Castellan's",
+      "Percy Jackson's"
+    ],
+    "answerIndex": 2,
+    "explanation": "Luke allows the Titan lord to return through him.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0051",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which river does Percy enter to gain the Curse of Achilles?",
+    "options": [
+      "The Phlegethon",
+      "The Styx",
+      "The Lethe",
+      "The Acheron"
+    ],
+    "answerIndex": 1,
+    "explanation": "The ritual makes his body almost invulnerable while leaving one weak spot.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0052",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, where is Percy's vulnerable spot after he takes on the Curse of Achilles?",
+    "options": [
+      "The small of his back",
+      "His left heel",
+      "His right wrist",
+      "His throat"
+    ],
+    "answerIndex": 0,
+    "explanation": "Annabeth later protects him from an attack near that spot.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0053",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what reward does Percy turn down after the victory in The Last Olympian?",
+    "options": [
+      "A new sword",
+      "A cabin of his own",
+      "A trip to Olympus",
+      "Immortality"
+    ],
+    "answerIndex": 3,
+    "explanation": "Percy chooses to remain mortal and asks for changes to help demigods instead.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0054",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, by what age does Percy ask the gods to claim their children after the Titan war?",
+    "options": [
+      "Sixteen",
+      "Eighteen",
+      "Thirteen",
+      "Ten"
+    ],
+    "answerIndex": 2,
+    "explanation": "Percy's request aims to stop demigods being left unclaimed for years.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0055",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which cabin traditionally takes in unclaimed demigods at the start of the series?",
+    "options": [
+      "Poseidon's cabin",
+      "Hermes's cabin",
+      "Athena's cabin",
+      "Ares's cabin"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hermes is the god of travelers and welcomes guests.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0056",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what must usually be present to send an Iris-message?",
+    "options": [
+      "A rainbow",
+      "A full moon",
+      "A thunderstorm",
+      "A burning laurel leaf"
+    ],
+    "answerIndex": 0,
+    "explanation": "A rainbow and an offering to Iris allow long-distance magical communication.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0057",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what happens to visitors' sense of time at the Lotus Hotel and Casino?",
+    "options": [
+      "Time stops everywhere",
+      "They immediately age decades",
+      "They travel into the past",
+      "They lose track of days passing outside"
+    ],
+    "answerIndex": 3,
+    "explanation": "The hotel distracts its guests so effectively that years can slip by.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0058",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, which mythological villain operates Crusty's Water Bed Palace?",
+    "options": [
+      "Minos",
+      "Antaeus",
+      "Procrustes",
+      "Polyphemus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Crusty tries to force visitors to fit his dangerous beds.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0059",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what Los Angeles business hides an entrance to the Underworld in The Lightning Thief book?",
+    "options": [
+      "The Lotus Hotel",
+      "DOA Recording Studios",
+      "Aunty Em's Garden Gnome Emporium",
+      "Crusty's Water Bed Palace"
+    ],
+    "answerIndex": 1,
+    "explanation": "Percy and his friends enter through the recording studio before meeting Charon.",
+    "topic": "Percy Jackson"
+  },
+  {
+    "id": "greekmythology_percy_0060",
+    "category": "greekmythology",
+    "difficulty": "hard",
+    "question": "In the Percy Jackson books, what is the Greek name of Percy's sword Riptide?",
+    "options": [
+      "Anaklusmos",
+      "Katoptris",
+      "Aegis",
+      "Keraunos"
+    ],
+    "answerIndex": 0,
+    "explanation": "Anaklusmos is the name translated into English as Riptide.",
+    "topic": "Percy Jackson"
   }
 ]

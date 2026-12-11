@@ -1,156 +1,33 @@
-.welcome-screen {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  justify-content: center;
-  padding: 2rem 0;
-}
-
-.welcome-content {
-  text-align: center;
-  padding: 1rem 1.5rem;
-  width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-.game-title {
-  font-size: 3rem;
-  color: white;
-  margin-bottom: 0.5rem;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
-  animation: bounce 1s ease-in-out;
-}
-
-.subtitle {
-  font-size: 1.5rem;
-  color: white;
-  margin-bottom: 1.5rem;
-  font-weight: 500;
-}
-
-.player-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
-  margin-top: 1rem;
-}
-
-.player-button {
-  background: white;
-  border: none;
-  border-radius: 20px;
-  padding: 2rem 1rem;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 120px;
-}
-
-.player-button:hover {
-  transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
-  background: #f0f7ff;
-}
-
-.player-button:active {
-  transform: translateY(-2px) scale(1.02);
-}
-
-.player-count {
-  font-size: 2.5rem;
-  font-weight: bold;
-  color: #667eea;
-}
-
-.player-label {
-  font-size: 0.9rem;
-  color: #666;
-  font-weight: 500;
-}
-
-@keyframes bounce {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@media (max-width: 600px) {
-  .welcome-screen {
-    padding-top: 3vh;
-  }
-
-  .welcome-content {
-    padding: 0.75rem 1rem;
-  }
-
-  .game-title {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-  }
-  
-  .subtitle {
-    font-size: 1.3rem;
-    margin-bottom: 1.25rem;
-  }
-  
-  .player-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.6rem;
-    margin-top: 0.75rem;
-  }
-
-  .player-button {
-    padding: 1.25rem 0.4rem;
-    min-height: 90px;
-    border-radius: 16px;
-  }
-
-  .player-count {
-    font-size: 2.2rem;
-  }
-
-  .player-label {
-    font-size: 0.8rem;
-  }
-}
-
-/* Optimize for tall screens (like Pixel Pro) */
-@media (min-height: 800px) and (max-width: 600px) {
-  .welcome-screen {
-    padding: 3rem 0;
-  }
-
-  .game-title {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-  }
-
-  .subtitle {
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
-  }
-
-  .player-grid {
-    gap: 1rem;
-    margin-top: 2rem;
-  }
-
-  .player-button {
-    padding: 1.75rem 0.75rem;
-    min-height: 110px;
-  }
-
-  .player-count {
-    font-size: 2.5rem;
-  }
-
-  .player-label {
-    font-size: 0.9rem;
-  }
-}
+.welcome-screen { padding-top: 24px; max-width: 840px; }
+.welcome-hero { display: grid; gap: 22px; }
+.welcome-copy { text-align: center; }
+.welcome-copy .eyebrow { margin-bottom: 10px; }
+.welcome-copy h1 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.12; }
+.welcome-copy h1 span { color: var(--purple); }
+.welcome-description { margin: 14px auto 0; color: var(--muted); max-width: 460px; font-size: 16px; }
+.welcome-play { text-align: center; padding: 24px; box-shadow: 0 12px 36px #3f2e7a08; width: 100%; max-width: 560px; margin: auto; }
+.welcome-play h2 { font-size: 24px; margin-bottom: 6px; }
+.welcome-play p { font-size: 14px; }
+.player-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin: 18px 0; }
+.player-button { border: 1px solid var(--line); background: #faf9fc; border-radius: 12px; font-size: 22px; font-weight: 700; color: var(--muted); min-height: 56px; }
+.player-button.selected { background: #ede8fb; border: 2px solid var(--purple); color: var(--purple); }
+.welcome-play .primary-button, .resume-button { width: 100%; }
+.welcome-play .primary-button { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.quick-play { margin-top: 8px; font-size: 15px; padding: 10px 8px; width: 100%; }
+.welcome-play .resume-button { margin: 0 0 22px; }
+.welcome-stats { display: flex; justify-content: center; gap: 32px; margin-top: 28px; font-size: 13px; color: var(--muted); }
+.welcome-stats strong { display: block; font-size: 22px; color: var(--ink); margin-bottom: 4px; }
+.feature-note { margin-top: 18px; color: var(--muted); font-size: 13px; text-align: center; }
+.discover { margin-top: 36px; }
+.discover-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; gap: 12px; }
+.discover-heading > span { font-size: 13px; }
+.discovery-grid { display: grid; gap: 12px; }
+.discovery-card { border-radius: 16px; padding: 20px; display: flex; align-items: center; gap: 18px; border: 1px solid #00000004; }
+.discovery-card > span { font-size: 28px; flex-shrink: 0; }
+.discovery-card h3 { font-size: 16px; margin-bottom: 6px; }
+.discovery-card p { font-size: 14px; color: #5e5b70; }
+.lavender { background: #ede8fa; } .peach { background: #fbede2; } .mint { background: #e6f0e9; }
+.welcome-footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 28px; }
+@media (max-width: 600px) { .welcome-screen { padding-top: 20px; } .welcome-copy { text-align: left; } .welcome-copy .eyebrow { display: none; } .welcome-description { font-size: 15px; margin-top: 10px; } .welcome-play { padding: 20px; } .welcome-play h2 { font-size: 22px; } .player-grid { gap: 8px; margin: 16px 0; } .player-button { min-height: 52px; } .discover-heading > span { display: none; } }
+@media (min-width: 700px) and (max-width: 1100px) { .welcome-screen { padding-top: 36px; } .welcome-play { padding: 28px; } .player-button { min-height: 64px; } .discovery-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; } .discovery-card { flex-direction: column; align-items: flex-start; padding: 20px; } }
+@media (min-width: 1101px) { .welcome-screen { max-width: 1160px; padding-top: 64px; } .welcome-hero { grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: center; } .welcome-copy { text-align: left; } .welcome-copy h1 { font-size: 56px; } .welcome-description { margin: 24px 0 0; font-size: 18px; } .welcome-play { padding: 28px; } .welcome-stats { margin-top: 40px; } .discovery-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } .discovery-card { flex-direction: column; align-items: flex-start; } }

@@ -4,7 +4,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the main character?",
-    "options": ["Vegeta", "Goku", "Gohan", "Piccolo"],
+    "options": [
+      "Vegeta",
+      "Goku",
+      "Gohan",
+      "Piccolo"
+    ],
     "answerIndex": 1
   },
   {
@@ -12,7 +17,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Goku's signature technique?",
-    "options": ["Kamehameha", "Final Flash", "Special Beam Cannon", "Galick Gun"],
+    "options": [
+      "Kamehameha",
+      "Final Flash",
+      "Special Beam Cannon",
+      "Galick Gun"
+    ],
     "answerIndex": 0
   },
   {
@@ -20,23 +30,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What color is Goku's hair when he goes Super Saiyan?",
-    "options": ["Black", "Blonde", "Red", "Blue"],
+    "options": [
+      "Black",
+      "Blonde",
+      "Red",
+      "Blue"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0004",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Goku's son's name?",
-    "options": ["Goten", "Gohan", "Both", "Trunks"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_e_0005",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Goku's rival?",
-    "options": ["Piccolo", "Krillin", "Vegeta", "Frieza"],
+    "options": [
+      "Piccolo",
+      "Krillin",
+      "Vegeta",
+      "Frieza"
+    ],
     "answerIndex": 2
   },
   {
@@ -44,7 +56,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What do the Dragon Balls do?",
-    "options": ["Grant wishes", "Give power", "Noth ing", "Explode"],
+    "options": [
+      "Grant wishes",
+      "Give power",
+      "Noth ing",
+      "Explode"
+    ],
     "answerIndex": 0
   },
   {
@@ -52,23 +69,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "How many Dragon Balls are there?",
-    "options": ["5", "7", "10", "12"],
+    "options": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0008",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What appears when you collect all Dragon Balls?",
-    "options": ["Dragon", "Shenron", "Wishes", "Both A and B"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0009",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Piccolo's color?",
-    "options": ["Blue", "Green", "Purple", "Orange"],
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Orange"
+    ],
     "answerIndex": 1
   },
   {
@@ -76,7 +95,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Goku's best friend?",
-    "options": ["Yamcha", "Krillin", "Tien", "Chiaotzu"],
+    "options": [
+      "Yamcha",
+      "Krillin",
+      "Tien",
+      "Chiaotzu"
+    ],
     "answerIndex": 1
   },
   {
@@ -84,7 +108,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What race is Goku?",
-    "options": ["Human", "Namekian", "Saiyan", "Alien"],
+    "options": [
+      "Human",
+      "Namekian",
+      "Saiyan",
+      "Alien"
+    ],
     "answerIndex": 2
   },
   {
@@ -92,7 +121,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What planet are Saiyans from?",
-    "options": ["Earth", "Namek", "Vegeta", "Frieza"],
+    "options": [
+      "Earth",
+      "Namek",
+      "Vegeta",
+      "Frieza"
+    ],
     "answerIndex": 2
   },
   {
@@ -100,7 +134,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the Prince of all Saiyans?",
-    "options": ["Goku", "Vegeta", "Gohan", "Raditz"],
+    "options": [
+      "Goku",
+      "Vegeta",
+      "Gohan",
+      "Raditz"
+    ],
     "answerIndex": 1
   },
   {
@@ -108,47 +147,38 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Vegeta's son?",
-    "options": ["Gohan", "Goten", "Trunks", "None"],
+    "options": [
+      "Gohan",
+      "Goten",
+      "Trunks",
+      "None"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_e_0015",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Vegeta's signature move?",
-    "options": ["Kamehameha", "Final Flash", "Galick Gun", "Both B and C"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0016",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who trained Goku?",
-    "options": ["Master Roshi", "Kami", "King Kai", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0017",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What does Goku ride on?",
-    "options": ["Cloud", "Flying Nimbus", "Hoverboard", "Nothing"],
+    "options": [
+      "Cloud",
+      "Flying Nimbus",
+      "Hoverboard",
+      "Nothing"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0018",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Krillin's special move?",
-    "options": ["Kamehameha", "Destructo Disc", "Solar Flare", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0019",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What technique blinds opponents?",
-    "options": ["Flash", "Solar Flare", "Bright light", "Kamehameha"],
+    "options": [
+      "Flash",
+      "Solar Flare",
+      "Bright light",
+      "Kamehameha"
+    ],
     "answerIndex": 1
   },
   {
@@ -156,7 +186,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the first villain in Z?",
-    "options": ["Vegeta", "Raditz", "Nappa", "Frieza"],
+    "options": [
+      "Vegeta",
+      "Raditz",
+      "Nappa",
+      "Frieza"
+    ],
     "answerIndex": 1
   },
   {
@@ -164,7 +199,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Goku's brother?",
-    "options": ["Vegeta", "Gohan", "Raditz", "None"],
+    "options": [
+      "Vegeta",
+      "Gohan",
+      "Raditz",
+      "None"
+    ],
     "answerIndex": 2
   },
   {
@@ -172,7 +212,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who destroyed Planet Vegeta?",
-    "options": ["Frieza", "Majin Buu", "Cell", "Beerus"],
+    "options": [
+      "Frieza",
+      "Majin Buu",
+      "Cell",
+      "Beerus"
+    ],
     "answerIndex": 0
   },
   {
@@ -180,7 +225,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Frieza?",
-    "options": ["Saiyan", "Namekian", "Space tyrant", "Android"],
+    "options": [
+      "Saiyan",
+      "Namekian",
+      "Space tyrant",
+      "Android"
+    ],
     "answerIndex": 2
   },
   {
@@ -188,23 +238,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What color is Frieza's final form?",
-    "options": ["Purple", "White", "Gold", "Black"],
+    "options": [
+      "Purple",
+      "White",
+      "Gold",
+      "Black"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0025",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who fought Frieza on Namek?",
-    "options": ["Vegeta", "Gohan", "Goku", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0026",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who defeated Frieza?",
-    "options": ["Vegeta", "Super Saiyan Goku", "Gohan", "Piccolo"],
+    "options": [
+      "Vegeta",
+      "Super Saiyan Goku",
+      "Gohan",
+      "Piccolo"
+    ],
     "answerIndex": 1
   },
   {
@@ -212,7 +264,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who came from the future?",
-    "options": ["Goku", "Gohan", "Trunks", "Goten"],
+    "options": [
+      "Goku",
+      "Gohan",
+      "Trunks",
+      "Goten"
+    ],
     "answerIndex": 2
   },
   {
@@ -220,39 +277,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What weapon does Future Trunks use?",
-    "options": ["Gun", "Sword", "Axe", "None"],
+    "options": [
+      "Gun",
+      "Sword",
+      "Axe",
+      "None"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0029",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who are the Androids?",
-    "options": ["Robots", "Cyborgs", "Evil creations", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0030",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who created the Androids?",
-    "options": ["Gero", "Dr. Gero", "Red Ribbon", "Both A and B"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0031",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Which Android becomes good?",
-    "options": ["16", "17", "18", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0032",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who marries Krillin?",
-    "options": ["Bulma", "Chi-Chi", "Android 18", "Launch"],
+    "options": [
+      "Bulma",
+      "Chi-Chi",
+      "Android 18",
+      "Launch"
+    ],
     "answerIndex": 2
   },
   {
@@ -260,7 +303,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Goku's wife?",
-    "options": ["Bulma", "Chi-Chi", "Android 18", "Videl"],
+    "options": [
+      "Bulma",
+      "Chi-Chi",
+      "Android 18",
+      "Videl"
+    ],
     "answerIndex": 1
   },
   {
@@ -268,7 +316,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Gohan's wife?",
-    "options": ["Videl", "Erasa", "Angela", "Pan"],
+    "options": [
+      "Videl",
+      "Erasa",
+      "Angela",
+      "Pan"
+    ],
     "answerIndex": 0
   },
   {
@@ -276,7 +329,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Vegeta's wife?",
-    "options": ["Chi-Chi", "Bulma", "Android 18", "Videl"],
+    "options": [
+      "Chi-Chi",
+      "Bulma",
+      "Android 18",
+      "Videl"
+    ],
     "answerIndex": 1
   },
   {
@@ -284,23 +342,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Cell?",
-    "options": ["Android", "Bio-android", "Robot", "Saiyan"],
+    "options": [
+      "Android",
+      "Bio-android",
+      "Robot",
+      "Saiyan"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0037",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What does Cell absorb?",
-    "options": ["Energy", "Androids", "People", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0038",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who defeated Cell?",
-    "options": ["Goku", "Gohan", "Vegeta", "Trunks"],
+    "options": [
+      "Goku",
+      "Gohan",
+      "Vegeta",
+      "Trunks"
+    ],
     "answerIndex": 1
   },
   {
@@ -308,7 +368,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What did Teen Gohan turn into against Cell?",
-    "options": ["Super Saiyan", "Super Saiyan 2", "Super Saiyan 3", "Great Ape"],
+    "options": [
+      "Super Saiyan",
+      "Super Saiyan 2",
+      "Super Saiyan 3",
+      "Great Ape"
+    ],
     "answerIndex": 1
   },
   {
@@ -316,7 +381,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the pink villain?",
-    "options": ["Frieza", "Cell", "Majin Buu", "None"],
+    "options": [
+      "Frieza",
+      "Cell",
+      "Majin Buu",
+      "None"
+    ],
     "answerIndex": 2
   },
   {
@@ -324,55 +394,38 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What does Majin Buu turn people into?",
-    "options": ["Stone", "Candy", "Energy", "Nothing"],
+    "options": [
+      "Stone",
+      "Candy",
+      "Energy",
+      "Nothing"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0042",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Majin Buu's favorite food?",
-    "options": ["Candy", "Chocolate", "Sweets", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0043",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who is the good version of Buu?",
-    "options": ["Fat Buu", "Mr. Buu", "Good Buu", "All similar names"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0044",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who defeated Majin Buu?",
-    "options": ["Vegeta", "Goku with Spirit Bomb", "Gohan", "Fusion"],
+    "options": [
+      "Vegeta",
+      "Goku with Spirit Bomb",
+      "Gohan",
+      "Fusion"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0045",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is the Spirit Bomb?",
-    "options": ["Energy from everyone", "Giant ball", "Ultimate move", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0046",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is fusion?",
-    "options": ["Dance", "Combining two fighters", "Power boost", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0047",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who fuses to make Gotenks?",
-    "options": ["Goku and Vegeta", "Goten and Trunks", "Gohan and Trunks", "None"],
+    "options": [
+      "Goku and Vegeta",
+      "Goten and Trunks",
+      "Gohan and Trunks",
+      "None"
+    ],
     "answerIndex": 1
   },
   {
@@ -380,7 +433,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who fuses to make Vegito?",
-    "options": ["Goku and Vegeta", "Goku and Gohan", "Vegeta and Trunks", "None"],
+    "options": [
+      "Goku and Vegeta",
+      "Goku and Gohan",
+      "Vegeta and Trunks",
+      "None"
+    ],
     "answerIndex": 0
   },
   {
@@ -388,7 +446,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What are the Potara earrings?",
-    "options": ["Jewelry", "Fusion items", "Power boost", "Decoration"],
+    "options": [
+      "Jewelry",
+      "Fusion items",
+      "Power boost",
+      "Decoration"
+    ],
     "answerIndex": 1
   },
   {
@@ -396,7 +459,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Instant Transmission?",
-    "options": ["Teleportation", "Speed boost", "Power", "Energy"],
+    "options": [
+      "Teleportation",
+      "Speed boost",
+      "Power",
+      "Energy"
+    ],
     "answerIndex": 0
   },
   {
@@ -404,7 +472,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What does Goku put on his forehead for Instant Transmission?",
-    "options": ["Nothing", "Fingers", "Hand", "Headband"],
+    "options": [
+      "Nothing",
+      "Fingers",
+      "Hand",
+      "Headband"
+    ],
     "answerIndex": 1
   },
   {
@@ -412,63 +485,51 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can Saiyans get stronger after almost dying?",
-    "options": ["No", "Yes, Zenkai boost", "Sometimes", "Only Goku"],
+    "options": [
+      "No",
+      "Yes, Zenkai boost",
+      "Sometimes",
+      "Only Goku"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0053",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is a power level?",
-    "options": ["Strength measurement", "Combat power", "Ki level", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0054",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is a Scouter?",
-    "options": ["Device", "Reads power levels", "Eye piece", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0055",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What happens when power levels are too high?",
-    "options": ["Nothing", "Scouter explodes", "Error", "Breaks"],
+    "options": [
+      "Nothing",
+      "Scouter explodes",
+      "Error",
+      "Breaks"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0056",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Ki?",
-    "options": ["Energy", "Life force", "Power", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0057",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can humans use Ki?",
-    "options": ["No", "Yes", "Only some", "With training"],
+    "options": [
+      "No",
+      "Yes",
+      "Only some",
+      "With training"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0058",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is an aura?",
-    "options": ["Glow", "Ki visible energy", "Power display", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0059",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can Goku fly?",
-    "options": ["Yes", "No", "Sometimes", "Only powered up"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only powered up"
+    ],
     "answerIndex": 0
   },
   {
@@ -476,63 +537,51 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "How do they fly?",
-    "options": ["Wings", "Ki control", "Magic", "Jetpack"],
+    "options": [
+      "Wings",
+      "Ki control",
+      "Magic",
+      "Jetpack"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0061",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is the Hyperbolic Time Chamber?",
-    "options": ["Room", "Training place", "Time moves different", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0062",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "How much time in the chamber equals real time?",
-    "options": ["Same", "1 day = 1 year", "Faster", "Slower"],
+    "options": [
+      "Same",
+      "1 day = 1 year",
+      "Faster",
+      "Slower"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0063",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What do Senzu Beans do?",
-    "options": ["Taste good", "Full heal", "Energy restore", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0064",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who grows Senzu Beans?",
-    "options": ["Korin", "Yajirobe", "Both", "Goku"],
+    "options": [
+      "Korin",
+      "Yajirobe",
+      "Both",
+      "Goku"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_e_0065",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Capsule Corp?",
-    "options": ["Company", "Makes capsules", "Bulma's family business", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0066",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What do capsules do?",
-    "options": ["Store items", "Shrink objects", "Portable storage", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0067",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the smartest?",
-    "options": ["Goku", "Bulma", "Gohan", "Vegeta"],
+    "options": [
+      "Goku",
+      "Bulma",
+      "Gohan",
+      "Vegeta"
+    ],
     "answerIndex": 1
   },
   {
@@ -540,7 +589,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What color is a Saiyan's hair naturally?",
-    "options": ["Blonde", "Black or brown", "Blue", "Any color"],
+    "options": [
+      "Blonde",
+      "Black or brown",
+      "Blue",
+      "Any color"
+    ],
     "answerIndex": 1
   },
   {
@@ -548,55 +602,51 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Do Saiyan's hair grow?",
-    "options": ["Yes", "No, stays same from birth", "Slowly", "Only when cut"],
+    "options": [
+      "Yes",
+      "No, stays same from birth",
+      "Slowly",
+      "Only when cut"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0070",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is a Great Ape?",
-    "options": ["Monster", "Saiyan transformation", "Giant monkey", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0071",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What makes a Saiyan turn into a Great Ape?",
-    "options": ["Full moon", "Anger", "Power", "Magic"],
+    "options": [
+      "Full moon",
+      "Anger",
+      "Power",
+      "Magic"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_e_0072",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "How do you stop the Great Ape?",
-    "options": ["Cut tail", "Remove moon", "Wait", "Both A and B"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0073",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Do Saiyans have tails?",
-    "options": ["Yes", "No", "As kids", "Some do"],
+    "options": [
+      "Yes",
+      "No",
+      "As kids",
+      "Some do"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_e_0074",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What martial arts tournament do they enter?",
-    "options": ["World Tournament", "World Martial Arts Tournament", "Tenkaichi Budokai", "All similar"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0075",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Mr. Satan?",
-    "options": ["Villain", "World Champion", "Fraud who takes credit", "Videl's father"],
+    "options": [
+      "Villain",
+      "World Champion",
+      "Fraud who takes credit",
+      "Videl's father"
+    ],
     "answerIndex": 3
   },
   {
@@ -604,23 +654,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Is Mr. Satan actually strong?",
-    "options": ["Yes, strongest human", "No, normal human", "Moderate", "Compared to Z fighters, no"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0077",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is the Turtle School?",
-    "options": ["School for turtles", "Master Roshi's training", "Martial arts style", "Both B and C"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0078",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "Who wears the turtle symbol?",
-    "options": ["Goku", "Krillin", "Yamcha", "All of these"],
+    "options": [
+      "Yes, strongest human",
+      "No, normal human",
+      "Moderate",
+      "Compared to Z fighters, no"
+    ],
     "answerIndex": 3
   },
   {
@@ -628,7 +667,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What planet is Piccolo from?",
-    "options": ["Earth", "Namek", "Vegeta", "Frieza"],
+    "options": [
+      "Earth",
+      "Namek",
+      "Vegeta",
+      "Frieza"
+    ],
     "answerIndex": 1
   },
   {
@@ -636,7 +680,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What race is Piccolo?",
-    "options": ["Saiyan", "Namekian", "Human", "Android"],
+    "options": [
+      "Saiyan",
+      "Namekian",
+      "Human",
+      "Android"
+    ],
     "answerIndex": 1
   },
   {
@@ -644,7 +693,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can Namekians regenerate?",
-    "options": ["No", "Yes, limbs grow back", "Sometimes", "Only Piccolo"],
+    "options": [
+      "No",
+      "Yes, limbs grow back",
+      "Sometimes",
+      "Only Piccolo"
+    ],
     "answerIndex": 1
   },
   {
@@ -652,7 +706,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Do Namekians need to eat?",
-    "options": ["Yes", "No, only water", "Sometimes", "Only plants"],
+    "options": [
+      "Yes",
+      "No, only water",
+      "Sometimes",
+      "Only plants"
+    ],
     "answerIndex": 1
   },
   {
@@ -660,7 +719,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can Namekians fuse?",
-    "options": ["No", "Yes", "Only two", "Permanently"],
+    "options": [
+      "No",
+      "Yes",
+      "Only two",
+      "Permanently"
+    ],
     "answerIndex": 1
   },
   {
@@ -668,7 +732,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is King Kai?",
-    "options": ["King", "God of Earth", "Goku's teacher", "Planet ruler"],
+    "options": [
+      "King",
+      "God of Earth",
+      "Goku's teacher",
+      "Planet ruler"
+    ],
     "answerIndex": 2
   },
   {
@@ -676,7 +745,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Where does King Kai live?",
-    "options": ["Earth", "Small planet", "Heaven", "Other World"],
+    "options": [
+      "Earth",
+      "Small planet",
+      "Heaven",
+      "Other World"
+    ],
     "answerIndex": 1
   },
   {
@@ -684,7 +758,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Goku's real Saiyan name?",
-    "options": ["Goku", "Kakarot", "Vegeta", "Bardock"],
+    "options": [
+      "Goku",
+      "Kakarot",
+      "Vegeta",
+      "Bardock"
+    ],
     "answerIndex": 1
   },
   {
@@ -692,7 +771,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Goku's father?",
-    "options": ["Grandpa Gohan", "Bardock", "King Vegeta", "Raditz"],
+    "options": [
+      "Grandpa Gohan",
+      "Bardock",
+      "King Vegeta",
+      "Raditz"
+    ],
     "answerIndex": 1
   },
   {
@@ -700,7 +784,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who raised Goku?",
-    "options": ["Parents", "Grandpa Gohan", "Master Roshi", "Kami"],
+    "options": [
+      "Parents",
+      "Grandpa Gohan",
+      "Master Roshi",
+      "Kami"
+    ],
     "answerIndex": 1
   },
   {
@@ -708,23 +797,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What planet is the series mostly on?",
-    "options": ["Namek", "Earth", "Vegeta", "King Kai's"],
+    "options": [
+      "Namek",
+      "Earth",
+      "Vegeta",
+      "King Kai's"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_e_0090",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What is Other World?",
-    "options": ["Another planet", "Afterlife", "Heaven", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0091",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can you come back from death?",
-    "options": ["No", "Yes, with Dragon Balls", "Once", "Sometimes"],
+    "options": [
+      "No",
+      "Yes, with Dragon Balls",
+      "Once",
+      "Sometimes"
+    ],
     "answerIndex": 1
   },
   {
@@ -732,7 +823,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "How many times has Goku died?",
-    "options": ["Never", "Once", "Twice", "Many times"],
+    "options": [
+      "Never",
+      "Once",
+      "Twice",
+      "Many times"
+    ],
     "answerIndex": 2
   },
   {
@@ -740,7 +836,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What gi does Goku usually wear?",
-    "options": ["Orange", "Orange and blue", "White", "Black"],
+    "options": [
+      "Orange",
+      "Orange and blue",
+      "White",
+      "Black"
+    ],
     "answerIndex": 1
   },
   {
@@ -748,23 +849,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What color outfit does Vegeta wear?",
-    "options": ["Blue", "Orange", "Blue armor and white/yellow under", "Black"],
+    "options": [
+      "Blue",
+      "Orange",
+      "Blue armor and white/yellow under",
+      "Black"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_e_0095",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "What are weighted clothes?",
-    "options": ["Heavy clothing", "Training weights", "Make you heavier", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_e_0096",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What happens when they remove weighted clothes?",
-    "options": ["Nothing", "Move faster and stronger", "Lighter", "Speed boost"],
+    "options": [
+      "Nothing",
+      "Move faster and stronger",
+      "Lighter",
+      "Speed boost"
+    ],
     "answerIndex": 1
   },
   {
@@ -772,7 +875,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What does SSJ stand for?",
-    "options": ["Super Strong Jump", "Super Saiyan", "Super Speed", "Nothing"],
+    "options": [
+      "Super Strong Jump",
+      "Super Saiyan",
+      "Super Speed",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -780,7 +888,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "How many Super Saiyan forms are there?",
-    "options": ["1", "3", "Many", "Over 5"],
+    "options": [
+      "1",
+      "3",
+      "Many",
+      "Over 5"
+    ],
     "answerIndex": 2
   },
   {
@@ -788,7 +901,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What triggers first Super Saiyan?",
-    "options": ["Training", "Extreme anger/emotion", "Magic", "Power level"],
+    "options": [
+      "Training",
+      "Extreme anger/emotion",
+      "Magic",
+      "Power level"
+    ],
     "answerIndex": 1
   },
   {
@@ -796,23 +914,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Can half-Saiyans go Super Saiyan?",
-    "options": ["No", "Yes", "Only Gohan", "Only Trunks"],
+    "options": [
+      "No",
+      "Yes",
+      "Only Gohan",
+      "Only Trunks"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0001",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Goku's full birth name?",
-    "options": ["Son Goku", "Kakarot", "Both (Saiyan and Earth name)", "Son Kakarot"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_m_0002",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What was Vegeta's role in Frieza's army?",
-    "options": ["Soldier", "Elite warrior", "Prince serving under threat", "Commander"],
+    "options": [
+      "Soldier",
+      "Elite warrior",
+      "Prince serving under threat",
+      "Commander"
+    ],
     "answerIndex": 2
   },
   {
@@ -820,7 +940,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is Gohan named after?",
-    "options": ["Random name", "Goku's adoptive grandfather", "Ox-King", "Master Roshi"],
+    "options": [
+      "Random name",
+      "Goku's adoptive grandfather",
+      "Ox-King",
+      "Master Roshi"
+    ],
     "answerIndex": 1
   },
   {
@@ -828,7 +953,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Gohan's alter ego?",
-    "options": ["Great Saiyaman", "Masked Fighter", "Hero", "Guardian"],
+    "options": [
+      "Great Saiyaman",
+      "Masked Fighter",
+      "Hero",
+      "Guardian"
+    ],
     "answerIndex": 0
   },
   {
@@ -836,7 +966,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who taught Gohan to fight first?",
-    "options": ["Goku", "Piccolo", "Chi-Chi", "Master Roshi"],
+    "options": [
+      "Goku",
+      "Piccolo",
+      "Chi-Chi",
+      "Master Roshi"
+    ],
     "answerIndex": 1
   },
   {
@@ -844,7 +979,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Fusion Dance time limit?",
-    "options": ["10 minutes", "30 minutes", "1 hour", "Until energy depletes"],
+    "options": [
+      "10 minutes",
+      "30 minutes",
+      "1 hour",
+      "Until energy depletes"
+    ],
     "answerIndex": 1
   },
   {
@@ -852,7 +992,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happens if fusion dance is done wrong?",
-    "options": ["Fails", "Weak fusion", "Fat or skinny version", "Explosion"],
+    "options": [
+      "Fails",
+      "Weak fusion",
+      "Fat or skinny version",
+      "Explosion"
+    ],
     "answerIndex": 2
   },
   {
@@ -860,7 +1005,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Potara fusion time limit?",
-    "options": ["30 minutes", "1 hour for mortals", "Permanent", "Depends"],
+    "options": [
+      "30 minutes",
+      "1 hour for mortals",
+      "Permanent",
+      "Depends"
+    ],
     "answerIndex": 1
   },
   {
@@ -868,7 +1018,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Was Potara fusion originally permanent?",
-    "options": ["Yes", "No", "For gods yes, mortals 1 hour", "Retconned to have time limit"],
+    "options": [
+      "Yes",
+      "No",
+      "For gods yes, mortals 1 hour",
+      "Retconned to have time limit"
+    ],
     "answerIndex": 3
   },
   {
@@ -876,7 +1031,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What name comes from Fusion Dance (Goku + Vegeta)?",
-    "options": ["Vegito", "Gogeta", "Gokuta", "Veku"],
+    "options": [
+      "Vegito",
+      "Gogeta",
+      "Gokuta",
+      "Veku"
+    ],
     "answerIndex": 1
   },
   {
@@ -884,7 +1044,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What name comes from Potara (Goku + Vegeta)?",
-    "options": ["Gogeta", "Vegito", "Gokugeta", "Vegerot"],
+    "options": [
+      "Gogeta",
+      "Vegito",
+      "Gokugeta",
+      "Vegerot"
+    ],
     "answerIndex": 1
   },
   {
@@ -892,7 +1057,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Gotenks' most notable attack?",
-    "options": ["Kamehameha", "Super Ghost Kamikaze Attack", "Final Flash", "Spirit Bomb"],
+    "options": [
+      "Kamehameha",
+      "Super Ghost Kamikaze Attack",
+      "Final Flash",
+      "Spirit Bomb"
+    ],
     "answerIndex": 1
   },
   {
@@ -900,7 +1070,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What Super Saiyan level can Gotenks reach?",
-    "options": ["1", "2", "3", "4"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
     "answerIndex": 2
   },
   {
@@ -908,7 +1083,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who was the first to achieve Super Saiyan 2?",
-    "options": ["Goku", "Gohan against Cell", "Vegeta", "Goten"],
+    "options": [
+      "Goku",
+      "Gohan against Cell",
+      "Vegeta",
+      "Goten"
+    ],
     "answerIndex": 1
   },
   {
@@ -916,7 +1096,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who was the first to achieve Super Saiyan 3?",
-    "options": ["Vegeta", "Gohan", "Goku", "Gotenks"],
+    "options": [
+      "Vegeta",
+      "Gohan",
+      "Goku",
+      "Gotenks"
+    ],
     "answerIndex": 2
   },
   {
@@ -924,7 +1109,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is notable about Super Saiyan 3?",
-    "options": ["Blonde hair", "Long hair, no eyebrows", "Red hair", "Blue hair"],
+    "options": [
+      "Blonde hair",
+      "Long hair, no eyebrows",
+      "Red hair",
+      "Blue hair"
+    ],
     "answerIndex": 1
   },
   {
@@ -932,7 +1122,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the downside of Super Saiyan 3?",
-    "options": ["Weak", "Massive energy drain", "Slow", "Painful"],
+    "options": [
+      "Weak",
+      "Massive energy drain",
+      "Slow",
+      "Painful"
+    ],
     "answerIndex": 1
   },
   {
@@ -940,7 +1135,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What technique did Goku learn from King Kai?",
-    "options": ["Kamehameha", "Kaio-ken", "Instant Transmission", "Flying"],
+    "options": [
+      "Kamehameha",
+      "Kaio-ken",
+      "Instant Transmission",
+      "Flying"
+    ],
     "answerIndex": 1
   },
   {
@@ -948,23 +1148,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What does Kaio-ken do?",
-    "options": ["Heal", "Multiply power temporarily", "Energy blast", "Speed up"],
+    "options": [
+      "Heal",
+      "Multiply power temporarily",
+      "Energy blast",
+      "Speed up"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0020",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is the risk of Kaio-ken?",
-    "options": ["None", "Damages body", "Energy drain", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0021",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the highest Kaio-ken multiplier Goku used in Z?",
-    "options": ["x10", "x20", "x100", "Kaio-ken times 20"],
+    "options": [
+      "x10",
+      "x20",
+      "x100",
+      "Kaio-ken times 20"
+    ],
     "answerIndex": 3
   },
   {
@@ -972,7 +1174,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Where did Goku learn Instant Transmission?",
-    "options": ["Earth", "Planet Yardrat", "King Kai", "Namek"],
+    "options": [
+      "Earth",
+      "Planet Yardrat",
+      "King Kai",
+      "Namek"
+    ],
     "answerIndex": 1
   },
   {
@@ -980,7 +1187,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is required for Instant Transmission?",
-    "options": ["Nothing", "Sense ki/energy signature", "Coordinates", "Magic"],
+    "options": [
+      "Nothing",
+      "Sense ki/energy signature",
+      "Coordinates",
+      "Magic"
+    ],
     "answerIndex": 1
   },
   {
@@ -988,7 +1200,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who taught Goku the Spirit Bomb?",
-    "options": ["Master Roshi", "King Kai", "Kami", "Korin"],
+    "options": [
+      "Master Roshi",
+      "King Kai",
+      "Kami",
+      "Korin"
+    ],
     "answerIndex": 1
   },
   {
@@ -996,7 +1213,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Spirit Bomb made of?",
-    "options": ["Goku's energy", "Energy from living things", "Ki from everyone", "Pure energy"],
+    "options": [
+      "Goku's energy",
+      "Energy from living things",
+      "Ki from everyone",
+      "Pure energy"
+    ],
     "answerIndex": 1
   },
   {
@@ -1004,7 +1226,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Can evil people be hurt by their own Spirit Bomb?",
-    "options": ["No", "Yes, pure energy rejects evil", "Sometimes", "Depends"],
+    "options": [
+      "No",
+      "Yes, pure energy rejects evil",
+      "Sometimes",
+      "Depends"
+    ],
     "answerIndex": 1
   },
   {
@@ -1012,7 +1239,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Destructo Disc's special property?",
-    "options": ["Big damage", "Can cut anything", "Fast", "Homing"],
+    "options": [
+      "Big damage",
+      "Can cut anything",
+      "Fast",
+      "Homing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1020,7 +1252,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who created the Destructo Disc?",
-    "options": ["Goku", "Krillin", "Tien", "Yamcha"],
+    "options": [
+      "Goku",
+      "Krillin",
+      "Tien",
+      "Yamcha"
+    ],
     "answerIndex": 1
   },
   {
@@ -1028,7 +1265,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Tien's signature move?",
-    "options": ["Kamehameha", "Tri-Beam", "Destructo Disc", "Wolf Fang Fist"],
+    "options": [
+      "Kamehameha",
+      "Tri-Beam",
+      "Destructo Disc",
+      "Wolf Fang Fist"
+    ],
     "answerIndex": 1
   },
   {
@@ -1036,31 +1278,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happens when Tien uses Tri-Beam?",
-    "options": ["Nothing", "Uses life force", "Gets stronger", "Normal attack"],
+    "options": [
+      "Nothing",
+      "Uses life force",
+      "Gets stronger",
+      "Normal attack"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0031",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is special about Tien?",
-    "options": ["Bald", "Three eyes", "Four arms", "Both B and C"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_m_0032",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Yamcha's signature move?",
-    "options": ["Kamehameha", "Wolf Fang Fist", "Spirit Ball", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0033",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Chiaotzu?",
-    "options": ["Human", "Alien", "Small white humanoid", "Vampire ?"],
+    "options": [
+      "Human",
+      "Alien",
+      "Small white humanoid",
+      "Vampire ?"
+    ],
     "answerIndex": 2
   },
   {
@@ -1068,7 +1304,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Chiaotzu's special ability?",
-    "options": ["Strength", "Psychic powers", "Speed", "Flight"],
+    "options": [
+      "Strength",
+      "Psychic powers",
+      "Speed",
+      "Flight"
+    ],
     "answerIndex": 1
   },
   {
@@ -1076,7 +1317,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What did Piccolo do to the moon?",
-    "options": ["Nothing", "Destroyed it", "Moved it", "Used it"],
+    "options": [
+      "Nothing",
+      "Destroyed it",
+      "Moved it",
+      "Used it"
+    ],
     "answerIndex": 1
   },
   {
@@ -1084,7 +1330,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Why did Piccolo destroy the moon?",
-    "options": ["Evil", "Stop Gohan's Great Ape transformation", "Accident", "Practice"],
+    "options": [
+      "Evil",
+      "Stop Gohan's Great Ape transformation",
+      "Accident",
+      "Practice"
+    ],
     "answerIndex": 1
   },
   {
@@ -1092,7 +1343,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Piccolo's relationship with Gohan?",
-    "options": ["Enemy", "Mentor/father figure", "Friend", "Teacher"],
+    "options": [
+      "Enemy",
+      "Mentor/father figure",
+      "Friend",
+      "Teacher"
+    ],
     "answerIndex": 1
   },
   {
@@ -1100,15 +1356,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who was Piccolo originally?",
-    "options": ["Evil", "Demon King Piccolo's reincarnation", "Good", "Kami's dark half"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_m_0039",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is Kami?",
-    "options": ["God of Earth", "Guardian", "Good half", "All of these"],
+    "options": [
+      "Evil",
+      "Demon King Piccolo's reincarnation",
+      "Good",
+      "Kami's dark half"
+    ],
     "answerIndex": 3
   },
   {
@@ -1116,7 +1369,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happens when Kami and Piccolo fuse?",
-    "options": ["Nothing", "Become Nameless Namekian/stronger Piccolo", "Die", "New being"],
+    "options": [
+      "Nothing",
+      "Become Nameless Namekian/stronger Piccolo",
+      "Die",
+      "New being"
+    ],
     "answerIndex": 1
   },
   {
@@ -1124,7 +1382,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happens to Dragon Balls when Kami dies?",
-    "options": ["Nothing", "Turn to stone/stop working", "Disappear", "Scatter"],
+    "options": [
+      "Nothing",
+      "Turn to stone/stop working",
+      "Disappear",
+      "Scatter"
+    ],
     "answerIndex": 1
   },
   {
@@ -1132,23 +1395,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who becomes the new guardian after Kami?",
-    "options": ["Piccolo", "Dende", "Mr. Popo", "Goku"],
+    "options": [
+      "Piccolo",
+      "Dende",
+      "Mr. Popo",
+      "Goku"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0043",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Dende?",
-    "options": ["Human", "Young Namekian", "Guardian", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0044",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What special ability does Dende have?",
-    "options": ["Fighting", "Healing", "Energy", "Speed"],
+    "options": [
+      "Fighting",
+      "Healing",
+      "Energy",
+      "Speed"
+    ],
     "answerIndex": 1
   },
   {
@@ -1156,7 +1421,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How did the Namek Dragon Balls differ from Earth's?",
-    "options": ["Same", "Bigger, 3 wishes", "Smaller", "More balls"],
+    "options": [
+      "Same",
+      "Bigger, 3 wishes",
+      "Smaller",
+      "More balls"
+    ],
     "answerIndex": 1
   },
   {
@@ -1164,7 +1434,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How many wishes do Earth Dragon Balls grant after Dende upgrade?",
-    "options": ["1", "2 or 3 depending on scale", "3", "Unlimited"],
+    "options": [
+      "1",
+      "2 or 3 depending on scale",
+      "3",
+      "Unlimited"
+    ],
     "answerIndex": 1
   },
   {
@@ -1172,7 +1447,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How long before you can use Dragon Balls again?",
-    "options": ["Instant", "1 year", "6 months", "130 days (Namek)"],
+    "options": [
+      "Instant",
+      "1 year",
+      "6 months",
+      "130 days (Namek)"
+    ],
     "answerIndex": 1
   },
   {
@@ -1180,7 +1460,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Frieza's race?",
-    "options": ["Saiyan", "Frost Demon", "Alien tyrant", "Unknown species"],
+    "options": [
+      "Saiyan",
+      "Frost Demon",
+      "Alien tyrant",
+      "Unknown species"
+    ],
     "answerIndex": 3
   },
   {
@@ -1188,7 +1473,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How many forms does Frieza have?",
-    "options": ["1", "2", "3", "4 (plus Golden later)"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4 (plus Golden later)"
+    ],
     "answerIndex": 3
   },
   {
@@ -1196,7 +1486,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Why does Frieza transform?",
-    "options": ["Get stronger", "Suppress power in base forms", "Evolution", "Show off"],
+    "options": [
+      "Get stronger",
+      "Suppress power in base forms",
+      "Evolution",
+      "Show off"
+    ],
     "answerIndex": 1
   },
   {
@@ -1204,7 +1499,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Frieza's brother's name?",
-    "options": ["King Cold", "Cooler", "Cell", "Ice"],
+    "options": [
+      "King Cold",
+      "Cooler",
+      "Cell",
+      "Ice"
+    ],
     "answerIndex": 1
   },
   {
@@ -1212,23 +1512,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is King Cold?",
-    "options": ["Frieza's father", "Leader", "Emperor", "Strong warrior"],
+    "options": [
+      "Frieza's father",
+      "Leader",
+      "Emperor",
+      "Strong warrior"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_m_0053",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is the Ginyu Force?",
-    "options": ["Army", "Elite mercenary squad", "Frieza's special forces", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0054",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the leader of the Ginyu Force?",
-    "options": ["Frieza", "Captain Ginyu", "Recoome", "Burter"],
+    "options": [
+      "Frieza",
+      "Captain Ginyu",
+      "Recoome",
+      "Burter"
+    ],
     "answerIndex": 1
   },
   {
@@ -1236,7 +1538,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Captain Ginyu's special ability?",
-    "options": ["Strength", "Body swap", "Speed", "Energy"],
+    "options": [
+      "Strength",
+      "Body swap",
+      "Speed",
+      "Energy"
+    ],
     "answerIndex": 1
   },
   {
@@ -1244,7 +1551,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happened to Captain Ginyu?",
-    "options": ["Died", "Trapped in frog's body", "Escaped", "Became good"],
+    "options": [
+      "Died",
+      "Trapped in frog's body",
+      "Escaped",
+      "Became good"
+    ],
     "answerIndex": 1
   },
   {
@@ -1252,7 +1564,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What do the Ginyu Force do before fighting?",
-    "options": ["Nothing", "Silly poses", "Power up", "Meditate"],
+    "options": [
+      "Nothing",
+      "Silly poses",
+      "Power up",
+      "Meditate"
+    ],
     "answerIndex": 1
   },
   {
@@ -1260,7 +1577,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Cell's goal?",
-    "options": ["Destroy Earth", "Absorb Androids 17 & 18 for perfection", "Kill Goku", "Rule universe"],
+    "options": [
+      "Destroy Earth",
+      "Absorb Androids 17 & 18 for perfection",
+      "Kill Goku",
+      "Rule universe"
+    ],
     "answerIndex": 1
   },
   {
@@ -1268,7 +1590,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Cell made from?",
-    "options": ["Metal", "DNA from fighters", "Energy", "Magic"],
+    "options": [
+      "Metal",
+      "DNA from fighters",
+      "Energy",
+      "Magic"
+    ],
     "answerIndex": 1
   },
   {
@@ -1276,7 +1603,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Whose techniques can Cell use?",
-    "options": ["Only his", "Anyone whose cells he has", "Goku's", "Everyone's"],
+    "options": [
+      "Only his",
+      "Anyone whose cells he has",
+      "Goku's",
+      "Everyone's"
+    ],
     "answerIndex": 1
   },
   {
@@ -1284,23 +1616,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What forms does Cell have?",
-    "options": ["1", "Imperfect, Semi-Perfect, Perfect", "2", "4"],
+    "options": [
+      "1",
+      "Imperfect, Semi-Perfect, Perfect",
+      "2",
+      "4"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0062",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What are the Cell Games?",
-    "options": ["Tournament", "Cell's martial arts tournament", "Fighting event", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0063",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who fought Cell first in the Cell Games?",
-    "options": ["Goku", "Vegeta", "Gohan", "Mr. Satan"],
+    "options": [
+      "Goku",
+      "Vegeta",
+      "Gohan",
+      "Mr. Satan"
+    ],
     "answerIndex": 0
   },
   {
@@ -1308,7 +1642,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who did Goku send to fight Cell?",
-    "options": ["Himself", "Gohan", "Vegeta", "Piccolo"],
+    "options": [
+      "Himself",
+      "Gohan",
+      "Vegeta",
+      "Piccolo"
+    ],
     "answerIndex": 1
   },
   {
@@ -1316,7 +1655,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What pushed Gohan to SSJ2?",
-    "options": ["Training", "Android 16's death & rage", "Goku", "Cell attacking friends"],
+    "options": [
+      "Training",
+      "Android 16's death & rage",
+      "Goku",
+      "Cell attacking friends"
+    ],
     "answerIndex": 1
   },
   {
@@ -1324,7 +1668,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What did Cell do when losing?",
-    "options": ["Gave up", "Self-destruct", "Ran", "Merged"],
+    "options": [
+      "Gave up",
+      "Self-destruct",
+      "Ran",
+      "Merged"
+    ],
     "answerIndex": 1
   },
   {
@@ -1332,7 +1681,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How did Goku die against Cell?",
-    "options": ["Cell killed him", "Instant Transmission Cell to King Kai's planet", "Explosion", "Sacrifice"],
+    "options": [
+      "Cell killed him",
+      "Instant Transmission Cell to King Kai's planet",
+      "Explosion",
+      "Sacrifice"
+    ],
     "answerIndex": 1
   },
   {
@@ -1340,7 +1694,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Did Cell come back after exploding?",
-    "options": ["No", "Yes, regenerated from one cell", "Another timeline", "Cloned"],
+    "options": [
+      "No",
+      "Yes, regenerated from one cell",
+      "Another timeline",
+      "Cloned"
+    ],
     "answerIndex": 1
   },
   {
@@ -1348,7 +1707,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How did Gohan finally beat Cell?",
-    "options": ["Punch", "Father-Son Kamehameha", "Spirit Bomb", "Fusion"],
+    "options": [
+      "Punch",
+      "Father-Son Kamehameha",
+      "Spirit Bomb",
+      "Fusion"
+    ],
     "answerIndex": 1
   },
   {
@@ -1356,7 +1720,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Majin Buu?",
-    "options": ["Android", "Ancient magical being", "Alien", "Demon"],
+    "options": [
+      "Android",
+      "Ancient magical being",
+      "Alien",
+      "Demon"
+    ],
     "answerIndex": 1
   },
   {
@@ -1364,31 +1733,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who awakened Majin Buu?",
-    "options": ["Goku", "Babidi", "Vegeta", "Supreme Kai"],
+    "options": [
+      "Goku",
+      "Babidi",
+      "Vegeta",
+      "Supreme Kai"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0072",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is Babidi?",
-    "options": ["Wizard", "Bibidi's son", "Evil sorcerer", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_m_0073",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is the Majin mark?",
-    "options": ["Tattoo", "Mind control symbol", "Power boost", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0074",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who became Majin Vegeta?",
-    "options": ["Goku", "Vegeta under Babidi's control", "New form", "Nobody"],
+    "options": [
+      "Goku",
+      "Vegeta under Babidi's control",
+      "New form",
+      "Nobody"
+    ],
     "answerIndex": 1
   },
   {
@@ -1396,7 +1759,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Why did Vegeta let Babidi control him?",
-    "options": ["Tricked", "Wanted power to fight Goku", "Evil", "Accident"],
+    "options": [
+      "Tricked",
+      "Wanted power to fight Goku",
+      "Evil",
+      "Accident"
+    ],
     "answerIndex": 1
   },
   {
@@ -1404,7 +1772,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How many forms does Majin Buu have?",
-    "options": ["1", "2", "Multiple: Fat, Evil, Super, Kid", "3"],
+    "options": [
+      "1",
+      "2",
+      "Multiple: Fat, Evil, Super, Kid",
+      "3"
+    ],
     "answerIndex": 2
   },
   {
@@ -1412,7 +1785,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Kid Buu?",
-    "options": ["Child", "Original pure evil form", "Baby Buu", "Weak version"],
+    "options": [
+      "Child",
+      "Original pure evil form",
+      "Baby Buu",
+      "Weak version"
+    ],
     "answerIndex": 1
   },
   {
@@ -1420,7 +1798,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Super Buu?",
-    "options": ["Strongest", "Evil Buu absorbed Fat Buu", "Enhanced", "Final form"],
+    "options": [
+      "Strongest",
+      "Evil Buu absorbed Fat Buu",
+      "Enhanced",
+      "Final form"
+    ],
     "answerIndex": 1
   },
   {
@@ -1428,7 +1811,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Can Buu absorb people?",
-    "options": ["No", "Yes, gains their power", "Only candy", "Sometimes"],
+    "options": [
+      "No",
+      "Yes, gains their power",
+      "Only candy",
+      "Sometimes"
+    ],
     "answerIndex": 1
   },
   {
@@ -1436,7 +1824,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who did Super Buu absorb?",
-    "options": ["Nobody", "Gotenks, Piccolo, Gohan", "Goku", "Everyone"],
+    "options": [
+      "Nobody",
+      "Gotenks, Piccolo, Gohan",
+      "Goku",
+      "Everyone"
+    ],
     "answerIndex": 1
   },
   {
@@ -1444,7 +1837,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Where did the final battle with Kid Buu happen?",
-    "options": ["Earth", "Supreme Kai's planet", "Namek", "King Kai's"],
+    "options": [
+      "Earth",
+      "Supreme Kai's planet",
+      "Namek",
+      "King Kai's"
+    ],
     "answerIndex": 1
   },
   {
@@ -1452,7 +1850,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What killed Kid Buu?",
-    "options": ["Kamehameha", "Super Spirit Bomb", "Fusion attack", "Vegeta"],
+    "options": [
+      "Kamehameha",
+      "Super Spirit Bomb",
+      "Fusion attack",
+      "Vegeta"
+    ],
     "answerIndex": 1
   },
   {
@@ -1460,7 +1863,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who gave energy for the Spirit Bomb?",
-    "options": ["Friends", "Everyone on Earth", "Universe", "Namek"],
+    "options": [
+      "Friends",
+      "Everyone on Earth",
+      "Universe",
+      "Namek"
+    ],
     "answerIndex": 1
   },
   {
@@ -1468,7 +1876,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How did Mr. Satan help?",
-    "options": ["Fought", "Convinced people to give energy", "Nothing", "Distraction"],
+    "options": [
+      "Fought",
+      "Convinced people to give energy",
+      "Nothing",
+      "Distraction"
+    ],
     "answerIndex": 1
   },
   {
@@ -1476,7 +1889,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Uub?",
-    "options": ["Human", "Reincarnation of Kid Buu", "Fighter", "Goku's student"],
+    "options": [
+      "Human",
+      "Reincarnation of Kid Buu",
+      "Fighter",
+      "Goku's student"
+    ],
     "answerIndex": 1
   },
   {
@@ -1484,7 +1902,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the relationship between power levels and actual strength?",
-    "options": ["Direct", "Unreliable after Frieza Saga", "Perfect measurement", "Always accurate"],
+    "options": [
+      "Direct",
+      "Unreliable after Frieza Saga",
+      "Perfect measurement",
+      "Always accurate"
+    ],
     "answerIndex": 1
   },
   {
@@ -1492,23 +1915,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Can fighters suppress their power level?",
-    "options": ["No", "Yes", "Only Saiyans", "With training"],
+    "options": [
+      "No",
+      "Yes",
+      "Only Saiyans",
+      "With training"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0088",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Bulma's role?",
-    "options": ["Fighter", "Inventor/Tech support", "Scientist", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0089",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What device did Bulma invent to find Dragon Balls?",
-    "options": ["Scanner", "Dragon Radar", "Detector", "Scouter"],
+    "options": [
+      "Scanner",
+      "Dragon Radar",
+      "Detector",
+      "Scouter"
+    ],
     "answerIndex": 1
   },
   {
@@ -1516,7 +1941,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the Ox-King?",
-    "options": ["Villain", "Chi-Chi's father", "King", "Goku's father-in-law"],
+    "options": [
+      "Villain",
+      "Chi-Chi's father",
+      "King",
+      "Goku's father-in-law"
+    ],
     "answerIndex": 3
   },
   {
@@ -1524,7 +1954,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Lookout?",
-    "options": ["Tower", "Kami's platform above Korin Tower", "Heaven", "Training ground"],
+    "options": [
+      "Tower",
+      "Kami's platform above Korin Tower",
+      "Heaven",
+      "Training ground"
+    ],
     "answerIndex": 1
   },
   {
@@ -1532,7 +1967,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is Mr. Popo?",
-    "options": ["Genie", "Kami's assistant", "Guardian helper", "Mysterious attendant"],
+    "options": [
+      "Genie",
+      "Kami's assistant",
+      "Guardian helper",
+      "Mysterious attendant"
+    ],
     "answerIndex": 3
   },
   {
@@ -1540,47 +1980,38 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How do you get to King Kai's planet?",
-    "options": ["Fly", "Die and travel Snake Way", "Portal", "Instant Transmission"],
+    "options": [
+      "Fly",
+      "Die and travel Snake Way",
+      "Portal",
+      "Instant Transmission"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0094",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Snake Way?",
-    "options": ["Path", "Long road in Other World to King Kai", "Million km path", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0095",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is special about King Kai's planet?",
-    "options": ["Big", "10x Earth's gravity", "Red", "Tiny"],
+    "options": [
+      "Big",
+      "10x Earth's gravity",
+      "Red",
+      "Tiny"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0096",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Supreme Kai?",
-    "options": ["Higher god", "Oversees universe", "Above King Kai", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_m_0097",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Old Kai?",
-    "options": ["Ancient Supreme Kai", "Sealed in Z Sword", "Ancestor", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0098",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What did Old Kai do for Gohan?",
-    "options": ["Train", "Unlock potential", "Power boost", "Mystic/Ultimate form"],
+    "options": [
+      "Train",
+      "Unlock potential",
+      "Power boost",
+      "Mystic/Ultimate form"
+    ],
     "answerIndex": 3
   },
   {
@@ -1588,7 +2019,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Gohan's Ultimate/Mystic form?",
-    "options": ["Super Saiyan", "Full potential unlocked", "New transformation", "Maximum power"],
+    "options": [
+      "Super Saiyan",
+      "Full potential unlocked",
+      "New transformation",
+      "Maximum power"
+    ],
     "answerIndex": 1
   },
   {
@@ -1596,7 +2032,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Does Ultimate Gohan need Super Saiyan?",
-    "options": ["Yes", "No, stronger in base", "Sometimes", "Can still transform"],
+    "options": [
+      "Yes",
+      "No, stronger in base",
+      "Sometimes",
+      "Can still transform"
+    ],
     "answerIndex": 1
   },
   {
@@ -1604,7 +2045,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who created Dragon Ball Z?",
-    "options": ["Toriyama", "Akira Toriyama", "Toyotarou", "Toei"],
+    "options": [
+      "Toriyama",
+      "Akira Toriyama",
+      "Toyotarou",
+      "Toei"
+    ],
     "answerIndex": 1
   },
   {
@@ -1612,7 +2058,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What was Dragon Ball Z originally?",
-    "options": ["Anime", "Manga continuation", "Sequel", "Part of Dragon Ball manga"],
+    "options": [
+      "Anime",
+      "Manga continuation",
+      "Sequel",
+      "Part of Dragon Ball manga"
+    ],
     "answerIndex": 3
   },
   {
@@ -1620,7 +2071,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "When did DBZ anime first air?",
-    "options": ["1984", "1986", "1989", "1990"],
+    "options": [
+      "1984",
+      "1986",
+      "1989",
+      "1990"
+    ],
     "answerIndex": 2
   },
   {
@@ -1628,7 +2084,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many episodes is DBZ (original)?",
-    "options": ["200", "276", "291", "300"],
+    "options": [
+      "200",
+      "276",
+      "291",
+      "300"
+    ],
     "answerIndex": 2
   },
   {
@@ -1636,7 +2097,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Dragon Ball Z Kai?",
-    "options": ["Remake", "Remastered version", "Edited with filler cut", "Rerun"],
+    "options": [
+      "Remake",
+      "Remastered version",
+      "Edited with filler cut",
+      "Rerun"
+    ],
     "answerIndex": 2
   },
   {
@@ -1644,7 +2110,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many episodes is DBZ Kai?",
-    "options": ["100", "159", "167", "200"],
+    "options": [
+      "100",
+      "159",
+      "167",
+      "200"
+    ],
     "answerIndex": 2
   },
   {
@@ -1652,7 +2123,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is filler?",
-    "options": ["Extra content", "Non-canon anime-only episodes", "Boring parts", "Padding"],
+    "options": [
+      "Extra content",
+      "Non-canon anime-only episodes",
+      "Boring parts",
+      "Padding"
+    ],
     "answerIndex": 1
   },
   {
@@ -1660,23 +2136,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why was there filler?",
-    "options": ["Fun", "Anime caught up to manga", "Money", "Storyline"],
+    "options": [
+      "Fun",
+      "Anime caught up to manga",
+      "Money",
+      "Storyline"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0009",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What is canon?",
-    "options": ["Official story", "Manga storyline", "Toriyama's work", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0010",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Are DBZ movies canon?",
-    "options": ["Yes", "Most are not", "Some", "Only recent ones"],
+    "options": [
+      "Yes",
+      "Most are not",
+      "Some",
+      "Only recent ones"
+    ],
     "answerIndex": 1
   },
   {
@@ -1684,7 +2162,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's power level against Raditz?",
-    "options": ["300", "334-416 with Kamehameha", "500", "1000"],
+    "options": [
+      "300",
+      "334-416 with Kamehameha",
+      "500",
+      "1000"
+    ],
     "answerIndex": 1
   },
   {
@@ -1692,7 +2175,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's power level after training with King Kai?",
-    "options": ["5000", "8000", "Over 8000", "9000"],
+    "options": [
+      "5000",
+      "8000",
+      "Over 8000",
+      "9000"
+    ],
     "answerIndex": 2
   },
   {
@@ -1700,7 +2188,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Vegeta's famous scouter line?",
-    "options": ["Over 9000", "It's over 8000 (Japanese)", "Power level rising", "Impossible"],
+    "options": [
+      "Over 9000",
+      "It's over 8000 (Japanese)",
+      "Power level rising",
+      "Impossible"
+    ],
     "answerIndex": 1
   },
   {
@@ -1708,23 +2201,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why does the English dub say over 9000?",
-    "options": ["Error", "Lip sync", "Sounds better", "Translation choice"],
+    "options": [
+      "Error",
+      "Lip sync",
+      "Sounds better",
+      "Translation choice"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0015",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What was Frieza's power level in final form?",
-    "options": ["1 million", "120 million", "Varies, suppressed", "Over 1 million"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_h_0016",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "At what point do power levels become meaningless?",
-    "options": ["Never", "After Frieza Saga", "Android Saga", "Always reliable"],
+    "options": [
+      "Never",
+      "After Frieza Saga",
+      "Android Saga",
+      "Always reliable"
+    ],
     "answerIndex": 1
   },
   {
@@ -1732,7 +2227,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the Zenkai boost?",
-    "options": ["Power up", "Saiyan near-death power increase", "Training result", "Genetic trait"],
+    "options": [
+      "Power up",
+      "Saiyan near-death power increase",
+      "Training result",
+      "Genetic trait"
+    ],
     "answerIndex": 1
   },
   {
@@ -1740,7 +2240,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why did Zenkai boost stop mattering?",
-    "options": ["Too strong", "Super Saiyan made it obsolete", "Overused", "Plot convenience"],
+    "options": [
+      "Too strong",
+      "Super Saiyan made it obsolete",
+      "Overused",
+      "Plot convenience"
+    ],
     "answerIndex": 1
   },
   {
@@ -1748,7 +2253,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's Super Saiyan multiplier?",
-    "options": ["10x", "50x", "100x", "Variable"],
+    "options": [
+      "10x",
+      "50x",
+      "100x",
+      "Variable"
+    ],
     "answerIndex": 1
   },
   {
@@ -1756,7 +2266,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Super Saiyan 2's multiplier?",
-    "options": ["2x SSJ", "100x base", "Double", "Unclear"],
+    "options": [
+      "2x SSJ",
+      "100x base",
+      "Double",
+      "Unclear"
+    ],
     "answerIndex": 0
   },
   {
@@ -1764,7 +2279,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Super Saiyan 3's multiplier?",
-    "options": ["200x", "400x base", "4x SSJ2", "Variable"],
+    "options": [
+      "200x",
+      "400x base",
+      "4x SSJ2",
+      "Variable"
+    ],
     "answerIndex": 1
   },
   {
@@ -1772,7 +2292,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What was the legend of Super Saiyan?",
-    "options": ["Myth", "Once every 1000 years", "Ancient warrior", "Prophecy"],
+    "options": [
+      "Myth",
+      "Once every 1000 years",
+      "Ancient warrior",
+      "Prophecy"
+    ],
     "answerIndex": 1
   },
   {
@@ -1780,7 +2305,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why was SSJ made blonde?",
-    "options": ["Cool", "Easier to draw without filling in hair", "Symbolism", "Accident"],
+    "options": [
+      "Cool",
+      "Easier to draw without filling in hair",
+      "Symbolism",
+      "Accident"
+    ],
     "answerIndex": 1
   },
   {
@@ -1788,7 +2318,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's Saiyan armor from?",
-    "options": ["Earth", "Yardrat outfit", "Frieza Force armor", "Custom"],
+    "options": [
+      "Earth",
+      "Yardrat outfit",
+      "Frieza Force armor",
+      "Custom"
+    ],
     "answerIndex": 1
   },
   {
@@ -1796,7 +2331,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Vegeta's battle suit?",
-    "options": ["Custom", "Saiyan armor", "Frieza Force standard issue", "Royal armor"],
+    "options": [
+      "Custom",
+      "Saiyan armor",
+      "Frieza Force standard issue",
+      "Royal armor"
+    ],
     "answerIndex": 2
   },
   {
@@ -1804,7 +2344,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why does Vegeta's hair never change?",
-    "options": ["Style", "Pure Saiyans' hair doesn't change", "Genetics", "Pride"],
+    "options": [
+      "Style",
+      "Pure Saiyans' hair doesn't change",
+      "Genetics",
+      "Pride"
+    ],
     "answerIndex": 1
   },
   {
@@ -1812,7 +2357,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is different about half-Saiyan hybrids?",
-    "options": ["Weaker", "Greater potential", "Human side", "Emotions"],
+    "options": [
+      "Weaker",
+      "Greater potential",
+      "Human side",
+      "Emotions"
+    ],
     "answerIndex": 1
   },
   {
@@ -1820,7 +2370,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why is Gohan so powerful?",
-    "options": ["Training", "Hybrid vigor", "Potential", "Rage boosts"],
+    "options": [
+      "Training",
+      "Hybrid vigor",
+      "Potential",
+      "Rage boosts"
+    ],
     "answerIndex": 1
   },
   {
@@ -1828,7 +2383,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Gohan's scholar profession?",
-    "options": ["Teacher", "Professor", "Researcher", "Biologist/Entomologist"],
+    "options": [
+      "Teacher",
+      "Professor",
+      "Researcher",
+      "Biologist/Entomologist"
+    ],
     "answerIndex": 3
   },
   {
@@ -1836,7 +2396,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why did Gohan stop fighting?",
-    "options": ["Weak", "Focused on studies/family", "Chi-Chi", "Peace"],
+    "options": [
+      "Weak",
+      "Focused on studies/family",
+      "Chi-Chi",
+      "Peace"
+    ],
     "answerIndex": 1
   },
   {
@@ -1844,7 +2409,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goten's age during Buu Saga?",
-    "options": ["5", "7", "8", "10"],
+    "options": [
+      "5",
+      "7",
+      "8",
+      "10"
+    ],
     "answerIndex": 1
   },
   {
@@ -1852,7 +2422,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Trunks' age during Buu Saga?",
-    "options": ["7", "8", "9", "10"],
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
     "answerIndex": 1
   },
   {
@@ -1860,7 +2435,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why can Goten and Trunks go SSJ so young?",
-    "options": ["Training", "Born with S-Cells from SSJ fathers", "Genetics", "Prodigies"],
+    "options": [
+      "Training",
+      "Born with S-Cells from SSJ fathers",
+      "Genetics",
+      "Prodigies"
+    ],
     "answerIndex": 1
   },
   {
@@ -1868,7 +2448,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What are S-Cells?",
-    "options": ["Saiyan cells", "Retcon for easy SSJ", "Power cells", "Genetics"],
+    "options": [
+      "Saiyan cells",
+      "Retcon for easy SSJ",
+      "Power cells",
+      "Genetics"
+    ],
     "answerIndex": 1
   },
   {
@@ -1876,7 +2461,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What timeline is Future Trunks from?",
-    "options": ["Main", "Alternate where Goku died", "Parallel", "Different universe"],
+    "options": [
+      "Main",
+      "Alternate where Goku died",
+      "Parallel",
+      "Different universe"
+    ],
     "answerIndex": 1
   },
   {
@@ -1884,39 +2474,38 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How did Goku die in Future Trunks' timeline?",
-    "options": ["Cell", "Heart virus", "Androids", "Natural"],
+    "options": [
+      "Cell",
+      "Heart virus",
+      "Androids",
+      "Natural"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0037",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What did Future Trunks bring?",
-    "options": ["Sword", "Medicine for Goku", "Warning", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0038",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who killed the Androids in Future Trunks' timeline?",
-    "options": ["Nobody", "Future Trunks", "Gohan", "Cell"],
+    "options": [
+      "Nobody",
+      "Future Trunks",
+      "Gohan",
+      "Cell"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0039",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "Who was Future Gohan?",
-    "options": ["Trunks' mentor", "One-armed fighter", "Last hope", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0040",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How did Future Gohan die?",
-    "options": ["Old age", "Killed by Androids 17 & 18", "Cell", "Sacrifice"],
+    "options": [
+      "Old age",
+      "Killed by Androids 17 & 18",
+      "Cell",
+      "Sacrifice"
+    ],
     "answerIndex": 1
   },
   {
@@ -1924,7 +2513,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the multiverse/timeline mechanic?",
-    "options": ["Many worlds", "Time travel creates branches", "Parallel universes", "Complex"],
+    "options": [
+      "Many worlds",
+      "Time travel creates branches",
+      "Parallel universes",
+      "Complex"
+    ],
     "answerIndex": 1
   },
   {
@@ -1932,7 +2526,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many timelines are created?",
-    "options": ["2", "4 main ones", "Many", "Infinite"],
+    "options": [
+      "2",
+      "4 main ones",
+      "Many",
+      "Infinite"
+    ],
     "answerIndex": 1
   },
   {
@@ -1940,23 +2539,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is Android 16?",
-    "options": ["Cyborg", "Full robot", "Based on Gero's son", "Gentle giant"],
+    "options": [
+      "Cyborg",
+      "Full robot",
+      "Based on Gero's son",
+      "Gentle giant"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_h_0044",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What is Android 16's goal?",
-    "options": ["Kill Goku", "Protect nature", "Peace", "Both A and B (conflicted)"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0045",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why can't Android 16 be revived?",
-    "options": ["Dead", "Fully mechanical (not organic)", "Rules", "Impossible"],
+    "options": [
+      "Dead",
+      "Fully mechanical (not organic)",
+      "Rules",
+      "Impossible"
+    ],
     "answerIndex": 1
   },
   {
@@ -1964,7 +2565,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What are Androids 17 and 18 really?",
-    "options": ["Robots", "Cyborgs (enhanced humans)", "Androids", "Modified"],
+    "options": [
+      "Robots",
+      "Cyborgs (enhanced humans)",
+      "Androids",
+      "Modified"
+    ],
     "answerIndex": 1
   },
   {
@@ -1972,7 +2578,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What are 17 and 18's real names?",
-    "options": ["Unknown", "Lapis and Lazuli", "Numbers only", "Classified"],
+    "options": [
+      "Unknown",
+      "Lapis and Lazuli",
+      "Numbers only",
+      "Classified"
+    ],
     "answerIndex": 1
   },
   {
@@ -1980,7 +2591,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Can Androids 17 and 18 have children?",
-    "options": ["No", "Yes, still partially human", "Adopted", "Android 18 has Marron"],
+    "options": [
+      "No",
+      "Yes, still partially human",
+      "Adopted",
+      "Android 18 has Marron"
+    ],
     "answerIndex": 1
   },
   {
@@ -1988,7 +2604,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Android 19?",
-    "options": ["Cyborg", "Energy absorption model", "Fat android", "Gero's creation"],
+    "options": [
+      "Cyborg",
+      "Energy absorption model",
+      "Fat android",
+      "Gero's creation"
+    ],
     "answerIndex": 1
   },
   {
@@ -1996,7 +2617,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is Android 20?",
-    "options": ["Robot", "Dr. Gero himself", "Creation", "Cyborg Gero"],
+    "options": [
+      "Robot",
+      "Dr. Gero himself",
+      "Creation",
+      "Cyborg Gero"
+    ],
     "answerIndex": 3
   },
   {
@@ -2004,23 +2630,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why did Dr. Gero create Androids?",
-    "options": ["Science", "Revenge against Goku for Red Ribbon Army", "Power", "Evil"],
+    "options": [
+      "Science",
+      "Revenge against Goku for Red Ribbon Army",
+      "Power",
+      "Evil"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0052",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What was the Red Ribbon Army?",
-    "options": ["Military", "Evil organization from Dragon Ball", "Goku destroyed them", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0053",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Cell's time machine?",
-    "options": ["Bulma's", "Stolen from Future Trunks' timeline", "Built", "Alternate Trunks"],
+    "options": [
+      "Bulma's",
+      "Stolen from Future Trunks' timeline",
+      "Built",
+      "Alternate Trunks"
+    ],
     "answerIndex": 1
   },
   {
@@ -2028,7 +2656,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Which timeline is Cell from?",
-    "options": ["Main", "Third timeline", "Future", "Different"],
+    "options": [
+      "Main",
+      "Third timeline",
+      "Future",
+      "Different"
+    ],
     "answerIndex": 1
   },
   {
@@ -2036,23 +2669,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why did Cell need a time machine?",
-    "options": ["Escape", "Androids didn't exist in his time", "Mission", "Survival"],
+    "options": [
+      "Escape",
+      "Androids didn't exist in his time",
+      "Mission",
+      "Survival"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0056",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What is Cell's signature technique?",
-    "options": ["Kamehameha", "Perfect Kamehameha", "Solar Flare", "All copied moves"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0057",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Whose cells are in Cell?",
-    "options": ["Goku, Vegeta", "Many fighters", "Goku, Vegeta, Piccolo, Frieza, King Cold", "Everyone"],
+    "options": [
+      "Goku, Vegeta",
+      "Many fighters",
+      "Goku, Vegeta, Piccolo, Frieza, King Cold",
+      "Everyone"
+    ],
     "answerIndex": 2
   },
   {
@@ -2060,23 +2695,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Can Cell regenerate?",
-    "options": ["No", "Yes, from Piccolo's cells", "Sometimes", "Head only"],
+    "options": [
+      "No",
+      "Yes, from Piccolo's cells",
+      "Sometimes",
+      "Head only"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0059",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What happened to Cell after regenerating from one cell?",
-    "options": ["Weaker", "Came back stronger", "Zenkai boost", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0060",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What are the Cell Juniors?",
-    "options": ["Baby Cells", "Mini-Cells from Perfect Cell", "Offspring", "Clones"],
+    "options": [
+      "Baby Cells",
+      "Mini-Cells from Perfect Cell",
+      "Offspring",
+      "Clones"
+    ],
     "answerIndex": 1
   },
   {
@@ -2084,7 +2721,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Majin Buu's origin?",
-    "options": ["Created", "Existed since time immemorial", "Magic", "Ancient evil"],
+    "options": [
+      "Created",
+      "Existed since time immemorial",
+      "Magic",
+      "Ancient evil"
+    ],
     "answerIndex": 1
   },
   {
@@ -2092,7 +2734,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who originally sealed Majin Buu?",
-    "options": ["Babidi", "Supreme Kai", "Grand Supreme Kai", "Bibidi"],
+    "options": [
+      "Babidi",
+      "Supreme Kai",
+      "Grand Supreme Kai",
+      "Bibidi"
+    ],
     "answerIndex": 2
   },
   {
@@ -2100,23 +2747,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is Bibidi?",
-    "options": ["Wizard", "Babidi's father", "Buu's creator/controller", "Ancient evil"],
+    "options": [
+      "Wizard",
+      "Babidi's father",
+      "Buu's creator/controller",
+      "Ancient evil"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_h_0064",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "Why is Fat Buu good?",
-    "options": ["Reformed", "Absorbed Grand Supreme Kai", "Befriended Mr. Satan", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0065",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the Grand Supreme Kai?",
-    "options": ["God", "Highest Kai absorbed by Buu", "Leader", "Deity"],
+    "options": [
+      "God",
+      "Highest Kai absorbed by Buu",
+      "Leader",
+      "Deity"
+    ],
     "answerIndex": 1
   },
   {
@@ -2124,7 +2773,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How did Evil Buu form?",
-    "options": ["Split", "Fat Buu's evil expelled", "Anger", "Magic"],
+    "options": [
+      "Split",
+      "Fat Buu's evil expelled",
+      "Anger",
+      "Magic"
+    ],
     "answerIndex": 1
   },
   {
@@ -2132,7 +2786,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Buu's regeneration?",
-    "options": ["Fast healing", "Nearly infinite", "Molecular level", "Magic-based"],
+    "options": [
+      "Fast healing",
+      "Nearly infinite",
+      "Molecular level",
+      "Magic-based"
+    ],
     "answerIndex": 2
   },
   {
@@ -2140,7 +2799,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Can Buu be killed normally?",
-    "options": ["Yes", "No, needs complete destruction", "With effort", "Special technique"],
+    "options": [
+      "Yes",
+      "No, needs complete destruction",
+      "With effort",
+      "Special technique"
+    ],
     "answerIndex": 1
   },
   {
@@ -2148,7 +2812,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Vegito's personality?",
-    "options": ["Goku-like", "Vegeta-like", "Cocky mix of both", "New person"],
+    "options": [
+      "Goku-like",
+      "Vegeta-like",
+      "Cocky mix of both",
+      "New person"
+    ],
     "answerIndex": 2
   },
   {
@@ -2156,7 +2825,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Gogeta's personality?",
-    "options": ["Serious", "More focused than Vegito", "Goku-like", "Balanced"],
+    "options": [
+      "Serious",
+      "More focused than Vegito",
+      "Goku-like",
+      "Balanced"
+    ],
     "answerIndex": 1
   },
   {
@@ -2164,7 +2838,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why is Vegito cockier than Gogeta?",
-    "options": ["Potara", "Vegeta's influence stronger", "Different fusion method", "Personality blend differs"],
+    "options": [
+      "Potara",
+      "Vegeta's influence stronger",
+      "Different fusion method",
+      "Personality blend differs"
+    ],
     "answerIndex": 3
   },
   {
@@ -2172,39 +2851,38 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the Namekian fusion?",
-    "options": ["Combine", "Permanent assimilation", "Merge", "Power transfer"],
+    "options": [
+      "Combine",
+      "Permanent assimilation",
+      "Merge",
+      "Power transfer"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0073",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "Who did Piccolo fuse with?",
-    "options": ["Kami", "Nail", "Both at different times", "Nobody"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_h_0074",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Piccolo's full true name?",
-    "options": ["Piccolo", "Piccolo Jr.", "Originally unnamed Namekian split into Kami and King Piccolo", "The Nameless Namekian"],
+    "options": [
+      "Piccolo",
+      "Piccolo Jr.",
+      "Originally unnamed Namekian split into Kami and King Piccolo",
+      "The Nameless Namekian"
+    ],
     "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_h_0075",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What class of Namekian is Piccolo?",
-    "options": ["Warrior", "Dragon Clan", "Both (mixed from fusion)", "Fighter"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_h_0076",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What are the two Namekian types?",
-    "options": ["Good/Evil", "Warrior and Dragon Clan", "Strong/Weak", "Old/Young"],
+    "options": [
+      "Good/Evil",
+      "Warrior and Dragon Clan",
+      "Strong/Weak",
+      "Old/Young"
+    ],
     "answerIndex": 1
   },
   {
@@ -2212,7 +2890,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the Namekian Dragon's name?",
-    "options": ["Shenron", "Porunga", "Dragon", "Zalama"],
+    "options": [
+      "Shenron",
+      "Porunga",
+      "Dragon",
+      "Zalama"
+    ],
     "answerIndex": 1
   },
   {
@@ -2220,7 +2903,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What language does Porunga speak?",
-    "options": ["English", "Namekian", "Universal", "Japanese"],
+    "options": [
+      "English",
+      "Namekian",
+      "Universal",
+      "Japanese"
+    ],
     "answerIndex": 1
   },
   {
@@ -2228,7 +2916,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is the Namekian Grand Elder?",
-    "options": ["Guru", "Moori", "Elder", "Leader"],
+    "options": [
+      "Guru",
+      "Moori",
+      "Elder",
+      "Leader"
+    ],
     "answerIndex": 0
   },
   {
@@ -2236,7 +2929,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What did Guru do for Gohan and Krillin?",
-    "options": ["Train", "Unlock potential", "Heal", "Advise"],
+    "options": [
+      "Train",
+      "Unlock potential",
+      "Heal",
+      "Advise"
+    ],
     "answerIndex": 1
   },
   {
@@ -2244,7 +2942,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What destroyed the Saiyan home world?",
-    "options": ["Meteor", "Frieza destroyed Planet Vegeta", "War", "Natural disaster"],
+    "options": [
+      "Meteor",
+      "Frieza destroyed Planet Vegeta",
+      "War",
+      "Natural disaster"
+    ],
     "answerIndex": 1
   },
   {
@@ -2252,7 +2955,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Why did Frieza destroy Planet Vegeta?",
-    "options": ["Evil", "Feared Super Saiyan legend", "Rebellion", "Accident"],
+    "options": [
+      "Evil",
+      "Feared Super Saiyan legend",
+      "Rebellion",
+      "Accident"
+    ],
     "answerIndex": 1
   },
   {
@@ -2260,7 +2968,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many Saiyans survived?",
-    "options": ["2", "Few: Goku, Vegeta, Nappa, Raditz initially", "Many", "Only Goku"],
+    "options": [
+      "2",
+      "Few: Goku, Vegeta, Nappa, Raditz initially",
+      "Many",
+      "Only Goku"
+    ],
     "answerIndex": 1
   },
   {
@@ -2268,7 +2981,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is Broly?",
-    "options": ["Saiyan", "Legendary Super Saiyan", "Villain", "Non-canon (original movies)"],
+    "options": [
+      "Saiyan",
+      "Legendary Super Saiyan",
+      "Villain",
+      "Non-canon (original movies)"
+    ],
     "answerIndex": 3
   },
   {
@@ -2276,7 +2994,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the Legendary Super Saiyan?",
-    "options": ["Myth", "Berserker form", "Broly's transformation", "Different from regular SSJ"],
+    "options": [
+      "Myth",
+      "Berserker form",
+      "Broly's transformation",
+      "Different from regular SSJ"
+    ],
     "answerIndex": 2
   },
   {
@@ -2284,7 +3007,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Super Saiyan God?",
-    "options": ["SSJ4", "Divine form from ritual", "Red hair form", "Dragon Ball Super content"],
+    "options": [
+      "SSJ4",
+      "Divine form from ritual",
+      "Red hair form",
+      "Dragon Ball Super content"
+    ],
     "answerIndex": 3
   },
   {
@@ -2292,7 +3020,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Super Saiyan Blue?",
-    "options": ["New form", "Super Saiyan God Super Saiyan", "Dragon Ball Super", "Beyond Z"],
+    "options": [
+      "New form",
+      "Super Saiyan God Super Saiyan",
+      "Dragon Ball Super",
+      "Beyond Z"
+    ],
     "answerIndex": 3
   },
   {
@@ -2300,7 +3033,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Ultra Instinct?",
-    "options": ["Transformation", "Technique/state", "Dragon Ball Super", "Goku's ultimate form"],
+    "options": [
+      "Transformation",
+      "Technique/state",
+      "Dragon Ball Super",
+      "Goku's ultimate form"
+    ],
     "answerIndex": 2
   },
   {
@@ -2308,7 +3046,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Are Super/GT part of Z?",
-    "options": ["Yes", "Sequels, separate series", "Same", "Continuations"],
+    "options": [
+      "Yes",
+      "Sequels, separate series",
+      "Same",
+      "Continuations"
+    ],
     "answerIndex": 1
   },
   {
@@ -2316,7 +3059,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Dragon Ball GT?",
-    "options": ["Sequel", "Anime-only continuation", "Non-canon", "After Z"],
+    "options": [
+      "Sequel",
+      "Anime-only continuation",
+      "Non-canon",
+      "After Z"
+    ],
     "answerIndex": 1
   },
   {
@@ -2324,7 +3072,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Dragon Ball Super?",
-    "options": ["Sequel", "Canon continuation", "Between Z and GT", "After Buu before timeskip"],
+    "options": [
+      "Sequel",
+      "Canon continuation",
+      "Between Z and GT",
+      "After Buu before timeskip"
+    ],
     "answerIndex": 3
   },
   {
@@ -2332,7 +3085,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the proper watch order?",
-    "options": ["Z then GT", "Z then Super", "Dragon Ball, Z, Super, (GT non-canon)", "Any order"],
+    "options": [
+      "Z then GT",
+      "Z then Super",
+      "Dragon Ball, Z, Super, (GT non-canon)",
+      "Any order"
+    ],
     "answerIndex": 2
   },
   {
@@ -2340,7 +3098,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's job?",
-    "options": ["Fighter", "Farmer/Radish farmer", "None", "Hero"],
+    "options": [
+      "Fighter",
+      "Farmer/Radish farmer",
+      "None",
+      "Hero"
+    ],
     "answerIndex": 1
   },
   {
@@ -2348,7 +3111,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Gohan's daughter's name?",
-    "options": ["Videl Jr.", "Pan", "Bulla", "Marron"],
+    "options": [
+      "Videl Jr.",
+      "Pan",
+      "Bulla",
+      "Marron"
+    ],
     "answerIndex": 1
   },
   {
@@ -2356,7 +3124,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Vegeta's daughter's name?",
-    "options": ["Pan", "Marron", "Bulla (Bra)", "No daughter"],
+    "options": [
+      "Pan",
+      "Marron",
+      "Bulla (Bra)",
+      "No daughter"
+    ],
     "answerIndex": 2
   },
   {
@@ -2364,7 +3137,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Krillin's daughter's name?",
-    "options": ["Pan", "Bulla", "Marron", "Android 18 Jr."],
+    "options": [
+      "Pan",
+      "Bulla",
+      "Marron",
+      "Android 18 Jr."
+    ],
     "answerIndex": 2
   },
   {
@@ -2372,15 +3150,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the significance of turtle symbols vs Saiyan armor?",
-    "options": ["Teams", "Training heritage (Roshi vs Vegeta's style)", "Fashion", "Ranks"],
-    "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_h_0098",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What does the Kanji on Goku's gi mean?",
-    "options": ["Goku", "Varies: Turtle, Kai, Go", "Power", "Saiyan"],
+    "options": [
+      "Teams",
+      "Training heritage (Roshi vs Vegeta's style)",
+      "Fashion",
+      "Ranks"
+    ],
     "answerIndex": 1
   },
   {
@@ -2388,7 +3163,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the theme of Dragon Ball Z?",
-    "options": ["Fighting", "Strength through struggle", "Good vs Evil", "Perseverance, growth, friendship"],
+    "options": [
+      "Fighting",
+      "Strength through struggle",
+      "Good vs Evil",
+      "Perseverance, growth, friendship"
+    ],
     "answerIndex": 3
   },
   {
@@ -2396,23 +3176,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What cultural influence is Dragon Ball based on?",
-    "options": ["Western", "Journey to the West (Chinese)", "Japanese", "Mix of martial arts film and Chinese myth"],
+    "options": [
+      "Western",
+      "Journey to the West (Chinese)",
+      "Japanese",
+      "Mix of martial arts film and Chinese myth"
+    ],
     "answerIndex": 3
-  },
-  {
-    "id": "dragonballz_e_0101",
-    "category": "dragonballz",
-    "difficulty": "easy",
-    "question": "How many Dragon Balls are there?",
-    "options": ["5", "7", "10", "12"],
-    "answerIndex": 1
   },
   {
     "id": "dragonballz_e_0102",
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is Vegeta's home planet called?",
-    "options": ["Earth", "Namek", "Planet Vegeta", "Planet Frieza"],
+    "options": [
+      "Earth",
+      "Namek",
+      "Planet Vegeta",
+      "Planet Frieza"
+    ],
     "answerIndex": 2
   },
   {
@@ -2420,7 +3202,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is Piccolo?",
-    "options": ["A Saiyan", "A Namekian", "A human", "An android"],
+    "options": [
+      "A Saiyan",
+      "A Namekian",
+      "A human",
+      "An android"
+    ],
     "answerIndex": 1
   },
   {
@@ -2428,7 +3215,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What does Goku use to travel instantly?",
-    "options": ["Flying", "Running", "Instant Transmission", "Teleportation Device"],
+    "options": [
+      "Flying",
+      "Running",
+      "Instant Transmission",
+      "Teleportation Device"
+    ],
     "answerIndex": 2
   },
   {
@@ -2436,7 +3228,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who is the strongest villain in the Frieza Saga?",
-    "options": ["Cell", "Buu", "Frieza", "Raditz"],
+    "options": [
+      "Cell",
+      "Buu",
+      "Frieza",
+      "Raditz"
+    ],
     "answerIndex": 2
   },
   {
@@ -2444,7 +3241,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is the Fusion Dance?",
-    "options": ["A fighting technique", "A way to combine two fighters", "A celebration", "A training method"],
+    "options": [
+      "A fighting technique",
+      "A way to combine two fighters",
+      "A celebration",
+      "A training method"
+    ],
     "answerIndex": 1
   },
   {
@@ -2452,7 +3254,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is the name of the green dragon?",
-    "options": ["Porunga", "Shenron", "Both are green", "Omega Shenron"],
+    "options": [
+      "Porunga",
+      "Shenron",
+      "Both are green",
+      "Omega Shenron"
+    ],
     "answerIndex": 1
   },
   {
@@ -2460,7 +3267,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "Who trained Gohan to fight Cell?",
-    "options": ["Goku", "Piccolo", "Vegeta", "Master Roshi"],
+    "options": [
+      "Goku",
+      "Piccolo",
+      "Vegeta",
+      "Master Roshi"
+    ],
     "answerIndex": 0
   },
   {
@@ -2468,7 +3280,12 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What is the name of Goku's wife?",
-    "options": ["Bulma", "Chi-Chi", "Android 18", "Videl"],
+    "options": [
+      "Bulma",
+      "Chi-Chi",
+      "Android 18",
+      "Videl"
+    ],
     "answerIndex": 1
   },
   {
@@ -2476,23 +3293,25 @@
     "category": "dragonballz",
     "difficulty": "easy",
     "question": "What color are the Dragon Balls?",
-    "options": ["Blue with red stars", "Orange with red stars", "Yellow with black stars", "Red with orange stars"],
+    "options": [
+      "Blue with red stars",
+      "Orange with red stars",
+      "Yellow with black stars",
+      "Red with orange stars"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0101",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is the name of the technique Goku learned from King Kai?",
-    "options": ["Kamehameha", "Spirit Bomb", "Kaio-ken", "Both Spirit Bomb and Kaio-ken"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0102",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Which form did Frieza use when he first fought Goku?",
-    "options": ["First Form", "Final Form", "Second Form", "Full Power"],
+    "options": [
+      "First Form",
+      "Final Form",
+      "Second Form",
+      "Full Power"
+    ],
     "answerIndex": 1
   },
   {
@@ -2500,7 +3319,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of the fusion between Goku and Vegeta using Potara earrings?",
-    "options": ["Gogeta", "Vegito", "Gotenks", "Veku"],
+    "options": [
+      "Gogeta",
+      "Vegito",
+      "Gotenks",
+      "Veku"
+    ],
     "answerIndex": 1
   },
   {
@@ -2508,23 +3332,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who originally killed Vegeta on Namek?",
-    "options": ["Goku", "Frieza", "Zarbon", "Dodoria"],
+    "options": [
+      "Goku",
+      "Frieza",
+      "Zarbon",
+      "Dodoria"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0105",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is Cell's Perfect Form achieved by absorbing?",
-    "options": ["Android 17 only", "Android 18 only", "Both Android 17 and 18", "Energy from cities"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_m_0106",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Which character defeated Cell with a Kamehameha?",
-    "options": ["Goku", "Gohan", "Vegeta", "Trunks"],
+    "options": [
+      "Goku",
+      "Gohan",
+      "Vegeta",
+      "Trunks"
+    ],
     "answerIndex": 1
   },
   {
@@ -2532,7 +3358,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What planet are the Namekian Dragon Balls from?",
-    "options": ["Earth", "Namek", "Vegeta", "Yardrat"],
+    "options": [
+      "Earth",
+      "Namek",
+      "Vegeta",
+      "Yardrat"
+    ],
     "answerIndex": 1
   },
   {
@@ -2540,7 +3371,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the first person to go Super Saiyan 2?",
-    "options": ["Goku", "Vegeta", "Gohan", "Trunks"],
+    "options": [
+      "Goku",
+      "Vegeta",
+      "Gohan",
+      "Trunks"
+    ],
     "answerIndex": 2
   },
   {
@@ -2548,55 +3384,51 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Trunks' signature weapon?",
-    "options": ["Staff", "Sword", "Nunchucks", "Axe"],
+    "options": [
+      "Staff",
+      "Sword",
+      "Nunchucks",
+      "Axe"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0110",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "How many forms does Frieza have?",
-    "options": ["3", "4", "5", "6"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_m_0111",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Vegeta's signature energy attack?",
-    "options": ["Kamehameha", "Final Flash", "Galick Gun", "Big Bang Attack"],
+    "options": [
+      "Kamehameha",
+      "Final Flash",
+      "Galick Gun",
+      "Big Bang Attack"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0112",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who killed Raditz?",
-    "options": ["Goku", "Piccolo", "Both Goku and Piccolo", "Vegeta"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_m_0113",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Goku's brother?",
-    "options": ["Vegeta", "Raditz", "Nappa", "Bardock"],
+    "options": [
+      "Vegeta",
+      "Raditz",
+      "Nappa",
+      "Bardock"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0114",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Which character absorbs people to become stronger?",
-    "options": ["Frieza", "Cell", "Majin Buu", "Both Cell and Majin Buu"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_m_0115",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Piccolo's attack that killed Raditz?",
-    "options": ["Special Beam Cannon", "Hellzone Grenade", "Light Grenade", "Explosive Demon Wave"],
+    "options": [
+      "Special Beam Cannon",
+      "Hellzone Grenade",
+      "Light Grenade",
+      "Explosive Demon Wave"
+    ],
     "answerIndex": 0
   },
   {
@@ -2604,7 +3436,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How long did Goku train in the Hyperbolic Time Chamber before fighting Cell?",
-    "options": ["1 day", "1 month", "1 year", "2 years"],
+    "options": [
+      "1 day",
+      "1 month",
+      "1 year",
+      "2 years"
+    ],
     "answerIndex": 2
   },
   {
@@ -2612,31 +3449,25 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the Supreme Kai?",
-    "options": ["A God of Creation", "King of all Gods", "A fighting master", "Guardian of Earth"],
+    "options": [
+      "A God of Creation",
+      "King of all Gods",
+      "A fighting master",
+      "Guardian of Earth"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_m_0118",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What does Majin Buu turn people into?",
-    "options": ["Energy", "Candy", "Stone", "Dust"],
-    "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0119",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is Gohan's wife?",
-    "options": ["Bulma", "Android 18", "Videl", "Erasa"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_m_0120",
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Goten and Trunks' fusion?",
-    "options": ["Gogeta", "Vegito", "Gotenks", "Trunkten"],
+    "options": [
+      "Gogeta",
+      "Vegito",
+      "Gotenks",
+      "Trunkten"
+    ],
     "answerIndex": 2
   },
   {
@@ -2644,7 +3475,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who created the androids?",
-    "options": ["Dr. Gero", "Dr. Briefs", "Bulma", "Red Ribbon Army"],
+    "options": [
+      "Dr. Gero",
+      "Dr. Briefs",
+      "Bulma",
+      "Red Ribbon Army"
+    ],
     "answerIndex": 0
   },
   {
@@ -2652,7 +3488,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Android 16's primary directive?",
-    "options": ["Protect nature", "Kill Goku", "Destroy Earth", "Become human"],
+    "options": [
+      "Protect nature",
+      "Kill Goku",
+      "Destroy Earth",
+      "Become human"
+    ],
     "answerIndex": 1
   },
   {
@@ -2660,7 +3501,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Which Z Fighter is married to Android 18?",
-    "options": ["Yamcha", "Tien", "Krillin", "Piccolo"],
+    "options": [
+      "Yamcha",
+      "Tien",
+      "Krillin",
+      "Piccolo"
+    ],
     "answerIndex": 2
   },
   {
@@ -2668,7 +3514,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What technique did Goku use to defeat Kid Buu?",
-    "options": ["Kamehameha", "Super Spirit Bomb", "Dragon Fist", "Instant Kamehameha"],
+    "options": [
+      "Kamehameha",
+      "Super Spirit Bomb",
+      "Dragon Fist",
+      "Instant Kamehameha"
+    ],
     "answerIndex": 1
   },
   {
@@ -2676,15 +3527,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What color is Super Saiyan 3 hair?",
-    "options": ["Black", "Blonde", "Red", "Blue"],
-    "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0126",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is Goku's father?",
-    "options": ["Raditz", "Bardock", "King Vegeta", "Paragus"],
+    "options": [
+      "Black",
+      "Blonde",
+      "Red",
+      "Blue"
+    ],
     "answerIndex": 1
   },
   {
@@ -2692,7 +3540,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Frieza's elite force?",
-    "options": ["Ginyu Force", "Frieza Force", "Elite Soldiers", "Saiyan Squad"],
+    "options": [
+      "Ginyu Force",
+      "Frieza Force",
+      "Elite Soldiers",
+      "Saiyan Squad"
+    ],
     "answerIndex": 0
   },
   {
@@ -2700,7 +3553,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is Captain Ginyu?",
-    "options": ["Leader of Ginyu Force", "Frieza's brother", "Emperor of Universe", "Supreme Kai"],
+    "options": [
+      "Leader of Ginyu Force",
+      "Frieza's brother",
+      "Emperor of Universe",
+      "Supreme Kai"
+    ],
     "answerIndex": 0
   },
   {
@@ -2708,7 +3566,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What special ability does Captain Ginyu have?",
-    "options": ["Super speed", "Body swap", "Time stop", "Mind control"],
+    "options": [
+      "Super speed",
+      "Body swap",
+      "Time stop",
+      "Mind control"
+    ],
     "answerIndex": 1
   },
   {
@@ -2716,23 +3579,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Vegeta's son's name?",
-    "options": ["Goten", "Gohan", "Trunks", "Tarble"],
-    "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_m_0131",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who destroyed Planet Vegeta?",
-    "options": ["Buu", "Cell", "Frieza", "Beerus"],
-    "answerIndex": 2
-  },
-  {
-    "id": "dragonballz_m_0132",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "What is the Guardian of Earth's name in Dragon Ball Z?",
-    "options": ["Kami", "Dende", "Both Kami and Dende", "Mr. Popo"],
+    "options": [
+      "Goten",
+      "Gohan",
+      "Trunks",
+      "Tarble"
+    ],
     "answerIndex": 2
   },
   {
@@ -2740,7 +3592,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who taught Goku the Fusion Dance?",
-    "options": ["King Kai", "Metamorans", "Whis", "Vegeta"],
+    "options": [
+      "King Kai",
+      "Metamorans",
+      "Whis",
+      "Vegeta"
+    ],
     "answerIndex": 1
   },
   {
@@ -2748,7 +3605,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What does the 'Z' in Dragon Ball Z stand for?",
-    "options": ["Zenith", "Zero", "End/Zenkai", "Zone"],
+    "options": [
+      "Zenith",
+      "Zero",
+      "End/Zenkai",
+      "Zone"
+    ],
     "answerIndex": 2
   },
   {
@@ -2756,7 +3618,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Which saga comes first chronologically?",
-    "options": ["Frieza Saga", "Saiyan Saga", "Cell Saga", "Buu Saga"],
+    "options": [
+      "Frieza Saga",
+      "Saiyan Saga",
+      "Cell Saga",
+      "Buu Saga"
+    ],
     "answerIndex": 1
   },
   {
@@ -2764,7 +3631,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Gohan's superhero alter ego?",
-    "options": ["Great Saiyaman", "Super Gohan", "The Golden Fighter", "Ultimate Warrior"],
+    "options": [
+      "Great Saiyaman",
+      "Super Gohan",
+      "The Golden Fighter",
+      "Ultimate Warrior"
+    ],
     "answerIndex": 0
   },
   {
@@ -2772,15 +3644,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of Bulma's father?",
-    "options": ["Dr. Gero", "Dr. Briefs", "Dr. Wheelo", "Master Roshi"],
-    "answerIndex": 1
-  },
-  {
-    "id": "dragonballz_m_0138",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is the prince of all Saiyans?",
-    "options": ["Goku", "Vegeta", "Gohan", "Raditz"],
+    "options": [
+      "Dr. Gero",
+      "Dr. Briefs",
+      "Dr. Wheelo",
+      "Master Roshi"
+    ],
     "answerIndex": 1
   },
   {
@@ -2788,7 +3657,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What does Saiyan hair do?",
-    "options": ["Changes color", "Grows constantly", "Never changes from birth", "Glows in dark"],
+    "options": [
+      "Changes color",
+      "Grows constantly",
+      "Never changes from birth",
+      "Glows in dark"
+    ],
     "answerIndex": 2
   },
   {
@@ -2796,7 +3670,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What happens to Saiyans when they see a full moon?",
-    "options": ["Get stronger", "Turn into Great Ape", "Go Super Saiyan", "Become calm"],
+    "options": [
+      "Get stronger",
+      "Turn into Great Ape",
+      "Go Super Saiyan",
+      "Become calm"
+    ],
     "answerIndex": 1
   },
   {
@@ -2804,7 +3683,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is a Zenkai boost?",
-    "options": ["Power increase after near-death", "Fusion power-up", "Training technique", "Meditation boost"],
+    "options": [
+      "Power increase after near-death",
+      "Fusion power-up",
+      "Training technique",
+      "Meditation boost"
+    ],
     "answerIndex": 0
   },
   {
@@ -2812,7 +3696,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who trained Gohan before the Cell Games?",
-    "options": ["Piccolo", "Goku", "Vegeta", "King Kai"],
+    "options": [
+      "Piccolo",
+      "Goku",
+      "Vegeta",
+      "King Kai"
+    ],
     "answerIndex": 1
   },
   {
@@ -2820,7 +3709,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Krillin's signature attack?",
-    "options": ["Kamehameha", "Destructo Disc", "Solar Flare", "Wolf Fang Fist"],
+    "options": [
+      "Kamehameha",
+      "Destructo Disc",
+      "Solar Flare",
+      "Wolf Fang Fist"
+    ],
     "answerIndex": 1
   },
   {
@@ -2828,7 +3722,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What technique blinds opponents with light?",
-    "options": ["Solar Flare", "Destructo Disc", "Flash Cannon", "Light Grenade"],
+    "options": [
+      "Solar Flare",
+      "Destructo Disc",
+      "Flash Cannon",
+      "Light Grenade"
+    ],
     "answerIndex": 0
   },
   {
@@ -2836,7 +3735,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who killed Frieza when he returned to Earth?",
-    "options": ["Goku", "Vegeta", "Future Trunks", "Gohan"],
+    "options": [
+      "Goku",
+      "Vegeta",
+      "Future Trunks",
+      "Gohan"
+    ],
     "answerIndex": 2
   },
   {
@@ -2844,7 +3748,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of the planet where Goku learned Instant Transmission?",
-    "options": ["Namek", "Yardrat", "Metamor", "Planet Kai"],
+    "options": [
+      "Namek",
+      "Yardrat",
+      "Metamor",
+      "Planet Kai"
+    ],
     "answerIndex": 1
   },
   {
@@ -2852,7 +3761,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "How many wishes can Porunga grant?",
-    "options": ["1", "2", "3", "Unlimited"],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Unlimited"
+    ],
     "answerIndex": 2
   },
   {
@@ -2860,15 +3774,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of the dragon summoned by Earth's Dragon Balls?",
-    "options": ["Shenron", "Porunga", "Omega Shenron", "Ultimate Shenron"],
-    "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_m_0149",
-    "category": "dragonballz",
-    "difficulty": "medium",
-    "question": "Who is Mr. Satan?",
-    "options": ["World Martial Arts Champion", "A demon", "Piccolo's father", "A god"],
+    "options": [
+      "Shenron",
+      "Porunga",
+      "Omega Shenron",
+      "Ultimate Shenron"
+    ],
     "answerIndex": 0
   },
   {
@@ -2876,7 +3787,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Gohan and Videl's daughter's name?",
-    "options": ["Bulla", "Pan", "Marron", "Launch"],
+    "options": [
+      "Bulla",
+      "Pan",
+      "Marron",
+      "Launch"
+    ],
     "answerIndex": 1
   },
   {
@@ -2884,7 +3800,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Which form of Buu is the most dangerous?",
-    "options": ["Fat Buu", "Super Buu", "Kid Buu", "Evil Buu"],
+    "options": [
+      "Fat Buu",
+      "Super Buu",
+      "Kid Buu",
+      "Evil Buu"
+    ],
     "answerIndex": 2
   },
   {
@@ -2892,7 +3813,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the Hyperbolic Time Chamber?",
-    "options": ["A time machine", "A training room where time moves faster", "A meditation chamber", "A healing tank"],
+    "options": [
+      "A time machine",
+      "A training room where time moves faster",
+      "A meditation chamber",
+      "A healing tank"
+    ],
     "answerIndex": 1
   },
   {
@@ -2900,7 +3826,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the first Saiyan to arrive on Earth in DBZ?",
-    "options": ["Goku", "Vegeta", "Raditz", "Nappa"],
+    "options": [
+      "Goku",
+      "Vegeta",
+      "Raditz",
+      "Nappa"
+    ],
     "answerIndex": 2
   },
   {
@@ -2908,7 +3839,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is Vegeta's signature technique that he used against Cell?",
-    "options": ["Final Flash", "Big Bang Attack", "Galick Gun", "Final Shine"],
+    "options": [
+      "Final Flash",
+      "Big Bang Attack",
+      "Galick Gun",
+      "Final Shine"
+    ],
     "answerIndex": 0
   },
   {
@@ -2916,7 +3852,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who becomes the new Guardian of Earth after Kami fuses with Piccolo?",
-    "options": ["Mr. Popo", "Dende", "Gohan", "Master Roshi"],
+    "options": [
+      "Mr. Popo",
+      "Dende",
+      "Gohan",
+      "Master Roshi"
+    ],
     "answerIndex": 1
   },
   {
@@ -2924,7 +3865,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What are Senzu Beans?",
-    "options": ["Magic beans that restore health", "Power-up pills", "Food from Namek", "Training supplements"],
+    "options": [
+      "Magic beans that restore health",
+      "Power-up pills",
+      "Food from Namek",
+      "Training supplements"
+    ],
     "answerIndex": 0
   },
   {
@@ -2932,7 +3878,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who grows the Senzu Beans?",
-    "options": ["Kami", "Korin", "Master Roshi", "King Kai"],
+    "options": [
+      "Kami",
+      "Korin",
+      "Master Roshi",
+      "King Kai"
+    ],
     "answerIndex": 1
   },
   {
@@ -2940,7 +3891,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What is the name of the technique where fighters combine their energy?",
-    "options": ["Spirit Bomb", "Energy Merge", "Fusion", "Power Share"],
+    "options": [
+      "Spirit Bomb",
+      "Energy Merge",
+      "Fusion",
+      "Power Share"
+    ],
     "answerIndex": 0
   },
   {
@@ -2948,7 +3904,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "Who is the tallest member of the Ginyu Force?",
-    "options": ["Captain Ginyu", "Recoome", "Burter", "Jeice"],
+    "options": [
+      "Captain Ginyu",
+      "Recoome",
+      "Burter",
+      "Jeice"
+    ],
     "answerIndex": 1
   },
   {
@@ -2956,7 +3917,12 @@
     "category": "dragonballz",
     "difficulty": "medium",
     "question": "What color is Vegeta's hair in his base form?",
-    "options": ["Blonde", "Black", "Brown", "Red"],
+    "options": [
+      "Blonde",
+      "Black",
+      "Brown",
+      "Red"
+    ],
     "answerIndex": 1
   },
   {
@@ -2964,7 +3930,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Goku's Saiyan name?",
-    "options": ["Kakarot", "Bardock", "Turles", "Raditz"],
+    "options": [
+      "Kakarot",
+      "Bardock",
+      "Turles",
+      "Raditz"
+    ],
     "answerIndex": 0
   },
   {
@@ -2972,7 +3943,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the power level Vegeta had when he first arrived on Earth?",
-    "options": ["16,000", "18,000", "20,000", "24,000"],
+    "options": [
+      "16,000",
+      "18,000",
+      "20,000",
+      "24,000"
+    ],
     "answerIndex": 1
   },
   {
@@ -2980,7 +3956,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many times can the Earth's Dragon Balls be used per year?",
-    "options": ["Once", "Twice", "Three times", "Unlimited"],
+    "options": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Unlimited"
+    ],
     "answerIndex": 0
   },
   {
@@ -2988,7 +3969,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of Frieza's race?",
-    "options": ["Frieza Race", "Frost Demons", "Arcosians", "Unknown/Never named"],
+    "options": [
+      "Frieza Race",
+      "Frost Demons",
+      "Arcosians",
+      "Unknown/Never named"
+    ],
     "answerIndex": 3
   },
   {
@@ -2996,7 +3982,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How long does fusion last with the Fusion Dance?",
-    "options": ["10 minutes", "20 minutes", "30 minutes", "1 hour"],
+    "options": [
+      "10 minutes",
+      "20 minutes",
+      "30 minutes",
+      "1 hour"
+    ],
     "answerIndex": 2
   },
   {
@@ -3004,7 +3995,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the maximum number of people who can use the Hyperbolic Time Chamber at once?",
-    "options": ["1", "2", "4", "Unlimited"],
+    "options": [
+      "1",
+      "2",
+      "4",
+      "Unlimited"
+    ],
     "answerIndex": 1
   },
   {
@@ -3012,7 +4008,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who was the first villain to kill Krillin?",
-    "options": ["Frieza", "Tambourine", "Cell", "Nappa"],
+    "options": [
+      "Frieza",
+      "Tambourine",
+      "Cell",
+      "Nappa"
+    ],
     "answerIndex": 1
   },
   {
@@ -3020,7 +4021,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of the Elder Namekian on planet Namek?",
-    "options": ["Guru", "Moori", "Nail", "Dende"],
+    "options": [
+      "Guru",
+      "Moori",
+      "Nail",
+      "Dende"
+    ],
     "answerIndex": 0
   },
   {
@@ -3028,7 +4034,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many members are in the Ginyu Force?",
-    "options": ["4", "5", "6", "7"],
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
     "answerIndex": 1
   },
   {
@@ -3036,7 +4047,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of Cell's self-destruct technique?",
-    "options": ["Self-Destruction", "Final Explosion", "Cell's Core Overload", "Perfect Bomb"],
+    "options": [
+      "Self-Destruction",
+      "Final Explosion",
+      "Cell's Core Overload",
+      "Perfect Bomb"
+    ],
     "answerIndex": 0
   },
   {
@@ -3044,7 +4060,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Which Android is fully mechanical?",
-    "options": ["Android 16", "Android 17", "Android 18", "Android 19"],
+    "options": [
+      "Android 16",
+      "Android 17",
+      "Android 18",
+      "Android 19"
+    ],
     "answerIndex": 0
   },
   {
@@ -3052,7 +4073,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of the Kaio-ken's highest multiplier Goku used against Frieza?",
-    "options": ["Kaio-ken x10", "Kaio-ken x20", "Kaio-ken x50", "Kaio-ken x100"],
+    "options": [
+      "Kaio-ken x10",
+      "Kaio-ken x20",
+      "Kaio-ken x50",
+      "Kaio-ken x100"
+    ],
     "answerIndex": 1
   },
   {
@@ -3060,23 +4086,25 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many years did Gohan spend in the Hyperbolic Time Chamber?",
-    "options": ["1 year", "2 years", "3 years", "4 years"],
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_h_0114",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What is the name of Piccolo's fusion partner?",
-    "options": ["Nail", "Kami", "Both Nail and Kami", "Dende"],
-    "answerIndex": 2
   },
   {
     "id": "dragonballz_h_0115",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What planet was Vegeta sent to as a child during Planet Vegeta's destruction?",
-    "options": ["Earth", "Namek", "Planet Arlia", "He was with Frieza"],
+    "options": [
+      "Earth",
+      "Namek",
+      "Planet Arlia",
+      "He was with Frieza"
+    ],
     "answerIndex": 3
   },
   {
@@ -3084,7 +4112,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many Cell Juniors did Perfect Cell create?",
-    "options": ["5", "7", "8", "10"],
+    "options": [
+      "5",
+      "7",
+      "8",
+      "10"
+    ],
     "answerIndex": 1
   },
   {
@@ -3092,7 +4125,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of the sword Future Trunks uses?",
-    "options": ["Brave Sword", "Z Sword", "No specific name given", "Hero's Blade"],
+    "options": [
+      "Brave Sword",
+      "Z Sword",
+      "No specific name given",
+      "Hero's Blade"
+    ],
     "answerIndex": 2
   },
   {
@@ -3100,7 +4138,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is King Kai's planet size compared to Earth?",
-    "options": ["Same size", "10x smaller", "100x smaller", "1000x smaller"],
+    "options": [
+      "Same size",
+      "10x smaller",
+      "100x smaller",
+      "1000x smaller"
+    ],
     "answerIndex": 2
   },
   {
@@ -3108,7 +4151,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the gravity on King Kai's planet?",
-    "options": ["10x Earth's", "20x Earth's", "50x Earth's", "100x Earth's"],
+    "options": [
+      "10x Earth's",
+      "20x Earth's",
+      "50x Earth's",
+      "100x Earth's"
+    ],
     "answerIndex": 0
   },
   {
@@ -3116,7 +4164,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many people has Goku killed throughout Dragon Ball Z?",
-    "options": ["Very few directly", "Over 20", "Over 50", "Over 100"],
+    "options": [
+      "Very few directly",
+      "Over 20",
+      "Over 50",
+      "Over 100"
+    ],
     "answerIndex": 0
   },
   {
@@ -3124,7 +4177,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of the Supreme Kai's attendant?",
-    "options": ["Kibito", "Popo", "Dende", "Whis"],
+    "options": [
+      "Kibito",
+      "Popo",
+      "Dende",
+      "Whis"
+    ],
     "answerIndex": 0
   },
   {
@@ -3132,7 +4190,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of Vegeta's brother?",
-    "options": ["Raditz", "Nappa", "Tarble", "Turles"],
+    "options": [
+      "Raditz",
+      "Nappa",
+      "Tarble",
+      "Turles"
+    ],
     "answerIndex": 2
   },
   {
@@ -3140,7 +4203,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many times has Krillin died during the Dragon Ball series?",
-    "options": ["Once", "Twice", "Three times", "Four times"],
+    "options": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Four times"
+    ],
     "answerIndex": 2
   },
   {
@@ -3148,7 +4216,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is Dabura's title?",
-    "options": ["King of the Demon Realm", "Prince of Darkness", "Lord of Hell", "Demon Supreme"],
+    "options": [
+      "King of the Demon Realm",
+      "Prince of Darkness",
+      "Lord of Hell",
+      "Demon Supreme"
+    ],
     "answerIndex": 0
   },
   {
@@ -3156,7 +4229,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "Who is the wizard that revived Majin Buu?",
-    "options": ["Babidi", "Bibidi", "Dabura", "Buu himself"],
+    "options": [
+      "Babidi",
+      "Bibidi",
+      "Dabura",
+      "Buu himself"
+    ],
     "answerIndex": 0
   },
   {
@@ -3164,7 +4242,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What is the name of Goku's space pod?",
-    "options": ["Attack Ball", "Saiyan Pod", "Space Pod", "No specific name"],
+    "options": [
+      "Attack Ball",
+      "Saiyan Pod",
+      "Space Pod",
+      "No specific name"
+    ],
     "answerIndex": 0
   },
   {
@@ -3172,7 +4255,12 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How many years was Goku dead after the Cell Games?",
-    "options": ["5 years", "7 years", "10 years", "3 years"],
+    "options": [
+      "5 years",
+      "7 years",
+      "10 years",
+      "3 years"
+    ],
     "answerIndex": 1
   },
   {
@@ -3180,23 +4268,445 @@
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "What does the 'M' on Majin Vegeta's forehead stand for?",
-    "options": ["Majin (controlled by Babidi)", "Master", "Monster", "Mega"],
+    "options": [
+      "Majin (controlled by Babidi)",
+      "Master",
+      "Monster",
+      "Mega"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "dragonballz_h_0129",
-    "category": "dragonballz",
-    "difficulty": "hard",
-    "question": "What is the name of the ritual that unlocks hidden potential?",
-    "options": ["Elder Kai's Ritual", "Potential Unlock", "Mystic Form", "All correct names"],
-    "answerIndex": 3
   },
   {
     "id": "dragonballz_h_0130",
     "category": "dragonballz",
     "difficulty": "hard",
     "question": "How long did Elder Kai's ritual take to unlock Gohan's potential?",
-    "options": ["1 day", "5 hours", "20-25 hours", "1 week"],
+    "options": [
+      "1 day",
+      "5 hours",
+      "20-25 hours",
+      "1 week"
+    ],
     "answerIndex": 2
+  },
+  {
+    "id": "dragonballz_curated_0001",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "In Dragon Ball Z, what does Gohan wear when he first visits Master Roshi with Goku?",
+    "options": [
+      "A king's crown",
+      "A motorcycle helmet",
+      "A chef's hat",
+      "A hat with a Dragon Ball on it"
+    ],
+    "answerIndex": 3,
+    "explanation": "Young Gohan's hat holds the four-star Dragon Ball."
+  },
+  {
+    "id": "dragonballz_curated_0002",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which Dragon Ball Z character is Gohan's younger brother?",
+    "options": [
+      "Krillin",
+      "Tien",
+      "Goten",
+      "Trunks"
+    ],
+    "answerIndex": 2,
+    "explanation": "Goten is Goku and Chi-Chi's younger son."
+  },
+  {
+    "id": "dragonballz_curated_0003",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which Dragon Ball Z character is Vegeta and Bulma's son?",
+    "options": [
+      "Uub",
+      "Trunks",
+      "Goten",
+      "Gohan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Trunks is the child of Vegeta and Bulma."
+  },
+  {
+    "id": "dragonballz_curated_0004",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "What do Goten and Trunks do together to become Gotenks?",
+    "options": [
+      "Perform the Fusion Dance",
+      "Eat the same Senzu Bean",
+      "Exchange scouters",
+      "Collect two Dragon Balls"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Fusion Dance temporarily combines two fighters into one."
+  },
+  {
+    "id": "dragonballz_curated_0005",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which small Namekian helps injured fighters by healing them on Namek?",
+    "options": [
+      "Nappa",
+      "Raditz",
+      "Guldo",
+      "Dende"
+    ],
+    "answerIndex": 3,
+    "explanation": "Dende uses healing abilities to support Gohan and the others."
+  },
+  {
+    "id": "dragonballz_curated_0006",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which Dragon Ball Z character is known for protecting nature and birds?",
+    "options": [
+      "Nappa",
+      "Babidi",
+      "Android 16",
+      "Frieza"
+    ],
+    "answerIndex": 2,
+    "explanation": "Despite his combat programming, Android 16 has a gentle love of nature."
+  },
+  {
+    "id": "dragonballz_curated_0007",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "What does Goku ask people to raise when gathering energy for a Spirit Bomb?",
+    "options": [
+      "Their shoes",
+      "Their hands",
+      "Their swords",
+      "Their scouters"
+    ],
+    "answerIndex": 1,
+    "explanation": "Raised hands signal people contributing energy to the Spirit Bomb."
+  },
+  {
+    "id": "dragonballz_curated_0008",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which Dragon Ball Z character is a talking cat who lives at the top of a tall tower?",
+    "options": [
+      "Korin",
+      "Puar",
+      "Oolong",
+      "Bubbles"
+    ],
+    "answerIndex": 0,
+    "explanation": "Korin lives in Korin Tower and provides Senzu Beans."
+  },
+  {
+    "id": "dragonballz_curated_0009",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which small animal lives on King Kai's planet with him in Dragon Ball Z?",
+    "options": [
+      "A panda named Bao",
+      "A fox named Kurama",
+      "A rabbit named Carrot",
+      "A monkey named Bubbles"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bubbles is King Kai's pet monkey and part of Goku's training."
+  },
+  {
+    "id": "dragonballz_curated_0010",
+    "category": "dragonballz",
+    "difficulty": "easy",
+    "question": "Which Dragon Ball Z character attends high school in Satan City?",
+    "options": [
+      "Piccolo",
+      "Frieza",
+      "Gohan",
+      "Vegeta"
+    ],
+    "answerIndex": 2,
+    "explanation": "Teenage Gohan attends Orange Star High School."
+  },
+  {
+    "id": "dragonballz_curated_0011",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "During the first fight with Vegeta on Earth, who cuts off Vegeta's tail?",
+    "options": [
+      "Yamcha",
+      "Yajirobe",
+      "Tien",
+      "Chiaotzu"
+    ],
+    "answerIndex": 1,
+    "explanation": "Yajirobe's sword strike ends Vegeta's Great Ape transformation."
+  },
+  {
+    "id": "dragonballz_curated_0012",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Why does Gohan use the Great Saiyaman costume?",
+    "options": [
+      "To hide his identity while helping people",
+      "To breathe underwater",
+      "To become a Namekian",
+      "To control the Dragon Balls"
+    ],
+    "answerIndex": 0,
+    "explanation": "The costume lets Gohan act as a superhero without being recognized at school."
+  },
+  {
+    "id": "dragonballz_curated_0013",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Which young fighter discovers Gohan's Great Saiyaman identity?",
+    "options": [
+      "Marron",
+      "Erasa",
+      "Bra",
+      "Videl"
+    ],
+    "answerIndex": 3,
+    "explanation": "Videl works out Gohan's secret and asks him to teach her to fly."
+  },
+  {
+    "id": "dragonballz_curated_0014",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "What does Future Trunks give Goku to help prevent a future illness?",
+    "options": [
+      "A Potara earring",
+      "A Dragon Radar",
+      "Heart medicine",
+      "A new scouter"
+    ],
+    "answerIndex": 2,
+    "explanation": "Trunks brings medicine for the heart virus that threatens Goku's life."
+  },
+  {
+    "id": "dragonballz_curated_0015",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Who helps Goku learn Instant Transmission after the battle on Namek?",
+    "options": [
+      "The Red Ribbon Army",
+      "The Yardrats",
+      "The Saiyans on Planet Vegeta",
+      "The Ginyu Force"
+    ],
+    "answerIndex": 1,
+    "explanation": "Goku learns the technique while recovering on Planet Yardrat."
+  },
+  {
+    "id": "dragonballz_curated_0016",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "In the Cell saga, who removes the explosive device from Android 16?",
+    "options": [
+      "Dr. Brief and Bulma",
+      "Master Roshi and Korin",
+      "Mr. Satan and Videl",
+      "Babidi and Dabura"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Capsule Corporation team repairs Android 16 and removes his bomb."
+  },
+  {
+    "id": "dragonballz_curated_0017",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Which character's death on Namek triggers Goku's first Super Saiyan transformation?",
+    "options": [
+      "Yamcha",
+      "Tien",
+      "Chiaotzu",
+      "Krillin"
+    ],
+    "answerIndex": 3,
+    "explanation": "Frieza's killing of Krillin pushes Goku into his first Super Saiyan transformation."
+  },
+  {
+    "id": "dragonballz_curated_0018",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Which character does Piccolo merge with before challenging Frieza on Namek?",
+    "options": [
+      "Guru",
+      "Moori",
+      "Nail",
+      "Dende"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nail joins with Piccolo, greatly increasing Piccolo's power."
+  },
+  {
+    "id": "dragonballz_curated_0019",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "Why do Earth's Dragon Balls become inactive when Piccolo dies during the Saiyan battle?",
+    "options": [
+      "Vegeta steals their stars",
+      "Kami's life is linked to Piccolo's",
+      "Goku hides them",
+      "The Moon is destroyed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Piccolo and Kami share a life connection, and Kami sustains Earth's Dragon Balls."
+  },
+  {
+    "id": "dragonballz_curated_0020",
+    "category": "dragonballz",
+    "difficulty": "medium",
+    "question": "What does Goku use to move the self-destructing Cell away from Earth?",
+    "options": [
+      "Instant Transmission",
+      "The Flying Nimbus",
+      "A space pod",
+      "The Dragon Radar"
+    ],
+    "answerIndex": 0,
+    "explanation": "Goku teleports Cell to King Kai's planet to save Earth."
+  },
+  {
+    "id": "dragonballz_curated_0021",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "Who is the first fighter Goku faces in Babidi's spaceship?",
+    "options": [
+      "Pui Pui",
+      "Dabura",
+      "Spopovich",
+      "Yakon"
+    ],
+    "answerIndex": 3,
+    "explanation": "Goku defeats Yakon after the creature absorbs too much of his Super Saiyan light."
+  },
+  {
+    "id": "dragonballz_curated_0022",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "Which opponent does Vegeta defeat inside Babidi's spaceship before Goku fights Yakon?",
+    "options": [
+      "Recoome",
+      "Jeice",
+      "Pui Pui",
+      "Guldo"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vegeta defeats Pui Pui without needing to become a Super Saiyan."
+  },
+  {
+    "id": "dragonballz_curated_0023",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "What happens to Dabura's victims when his spit touches them?",
+    "options": [
+      "They change bodies with him",
+      "They turn to stone",
+      "They become invisible",
+      "They shrink to ants"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dabura's spit has a petrifying effect."
+  },
+  {
+    "id": "dragonballz_curated_0024",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "Which character is released when Gohan breaks the Z Sword?",
+    "options": [
+      "Elder Kai",
+      "King Yemma",
+      "Babidi",
+      "Kibito"
+    ],
+    "answerIndex": 0,
+    "explanation": "Breaking the sword frees the Elder Kai who had been sealed inside it."
+  },
+  {
+    "id": "dragonballz_curated_0025",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "What does Elder Kai do for Gohan before Gohan fights Super Buu?",
+    "options": [
+      "Turns him into a cyborg",
+      "Gives him Frieza's body",
+      "Makes him a Great Ape",
+      "Unlocks his hidden potential"
+    ],
+    "answerIndex": 3,
+    "explanation": "Elder Kai's ritual draws out Gohan's latent power."
+  },
+  {
+    "id": "dragonballz_curated_0026",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "Who persuades the people of Earth to lend energy to Goku's final Spirit Bomb against Kid Buu?",
+    "options": [
+      "Master Shen",
+      "King Cold",
+      "Mr. Satan",
+      "Android 19"
+    ],
+    "answerIndex": 2,
+    "explanation": "The public trusts Mr. Satan and responds to his appeal."
+  },
+  {
+    "id": "dragonballz_curated_0027",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "What is the name of the friendly dog cared for by Majin Buu and Mr. Satan?",
+    "options": [
+      "Shu",
+      "Bee",
+      "Bubbles",
+      "Puar"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bee's friendship is part of Buu's gentler life with Mr. Satan."
+  },
+  {
+    "id": "dragonballz_curated_0028",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "Which Ginyu Force member can stop time while holding his breath?",
+    "options": [
+      "Guldo",
+      "Burter",
+      "Recoome",
+      "Jeice"
+    ],
+    "answerIndex": 0,
+    "explanation": "Guldo uses psychic powers, including time-stopping while he holds his breath."
+  },
+  {
+    "id": "dragonballz_curated_0029",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "How does Goku prevent Captain Ginyu from taking Vegeta's body?",
+    "options": [
+      "He destroys all the scouters",
+      "He uses the Dragon Radar",
+      "He transforms into an ape",
+      "He throws a frog into the path of the technique"
+    ],
+    "answerIndex": 3,
+    "explanation": "The frog intercepts Ginyu's body-changing technique."
+  },
+  {
+    "id": "dragonballz_curated_0030",
+    "category": "dragonballz",
+    "difficulty": "hard",
+    "question": "At the end of Dragon Ball Z, why does Goku leave the tournament with Uub?",
+    "options": [
+      "To join Frieza's army",
+      "To rebuild the Red Ribbon Army",
+      "To train him",
+      "To find Planet Namek"
+    ],
+    "answerIndex": 2,
+    "explanation": "Goku recognizes Uub's potential and wants to teach him."
   }
 ]

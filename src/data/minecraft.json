@@ -4,7 +4,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the main character in Minecraft called?",
-    "options": ["Alex", "Steve", "Herobrine", "Player"],
+    "options": [
+      "Alex",
+      "Steve",
+      "Herobrine",
+      "Player"
+    ],
     "answerIndex": 1
   },
   {
@@ -12,7 +17,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What tool do you use to mine stone?",
-    "options": ["Shovel", "Pickaxe", "Axe", "Sword"],
+    "options": [
+      "Shovel",
+      "Pickaxe",
+      "Axe",
+      "Sword"
+    ],
     "answerIndex": 1
   },
   {
@@ -20,7 +30,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What tool chops wood fastest?",
-    "options": ["Pickaxe", "Sword", "Axe", "Hand"],
+    "options": [
+      "Pickaxe",
+      "Sword",
+      "Axe",
+      "Hand"
+    ],
     "answerIndex": 2
   },
   {
@@ -28,7 +43,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you use to dig dirt fast?",
-    "options": ["Pickaxe", "Shovel", "Axe", "Hoe"],
+    "options": [
+      "Pickaxe",
+      "Shovel",
+      "Axe",
+      "Hoe"
+    ],
     "answerIndex": 1
   },
   {
@@ -36,7 +56,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the green explosive monster?",
-    "options": ["Zombie", "Creeper", "Skeleton", "Enderman"],
+    "options": [
+      "Zombie",
+      "Creeper",
+      "Skeleton",
+      "Enderman"
+    ],
     "answerIndex": 1
   },
   {
@@ -44,7 +69,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What sound does a Creeper make?",
-    "options": ["Growl", "Hiss", "Moan", "Nothing"],
+    "options": [
+      "Growl",
+      "Hiss",
+      "Moan",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -52,7 +82,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do Zombies drop?",
-    "options": ["Bones", "Rotten flesh", "Coal", "Iron"],
+    "options": [
+      "Bones",
+      "Rotten flesh",
+      "Coal",
+      "Iron"
+    ],
     "answerIndex": 1
   },
   {
@@ -60,7 +95,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do Skeletons shoot?",
-    "options": ["Bullets", "Arrows", "Fireballs", "Nothing"],
+    "options": [
+      "Bullets",
+      "Arrows",
+      "Fireballs",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -68,7 +108,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What mob teleports?",
-    "options": ["Creeper", "Zombie", "Enderman", "Spider"],
+    "options": [
+      "Creeper",
+      "Zombie",
+      "Enderman",
+      "Spider"
+    ],
     "answerIndex": 2
   },
   {
@@ -76,7 +121,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What can Endermen pick up?",
-    "options": ["Players", "Blocks", "Items", "Nothing"],
+    "options": [
+      "Players",
+      "Blocks",
+      "Items",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -84,7 +134,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What dimension do Endermen come from?",
-    "options": ["Overworld", "Nether", "End", "All dimensions"],
+    "options": [
+      "Overworld",
+      "Nether",
+      "End",
+      "All dimensions"
+    ],
     "answerIndex": 2
   },
   {
@@ -92,7 +147,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What color are Zombies?",
-    "options": ["Green", "Gray", "Brown", "Blue"],
+    "options": [
+      "Green",
+      "Gray",
+      "Brown",
+      "Blue"
+    ],
     "answerIndex": 0
   },
   {
@@ -100,7 +160,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do cows drop?",
-    "options": ["Wool", "Leather and beef", "Feathers", "Pork"],
+    "options": [
+      "Wool",
+      "Leather and beef",
+      "Feathers",
+      "Pork"
+    ],
     "answerIndex": 1
   },
   {
@@ -108,7 +173,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do chickens drop?",
-    "options": ["Feathers and chicken", "Eggs only", "Nothing", "Wool"],
+    "options": [
+      "Feathers and chicken",
+      "Eggs only",
+      "Nothing",
+      "Wool"
+    ],
     "answerIndex": 0
   },
   {
@@ -116,7 +186,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do sheep drop?",
-    "options": ["Leather", "Wool", "Feathers", "Beef"],
+    "options": [
+      "Leather",
+      "Wool",
+      "Feathers",
+      "Beef"
+    ],
     "answerIndex": 1
   },
   {
@@ -124,7 +199,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do pigs drop?",
-    "options": ["Beef", "Porkchop", "Bacon", "Ham"],
+    "options": [
+      "Beef",
+      "Porkchop",
+      "Bacon",
+      "Ham"
+    ],
     "answerIndex": 1
   },
   {
@@ -132,7 +212,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What food can you make from wheat?",
-    "options": ["Cookies", "Bread", "Cake", "All of these"],
+    "options": [
+      "Cookies",
+      "Bread",
+      "Cake",
+      "All of these"
+    ],
     "answerIndex": 1
   },
   {
@@ -140,7 +225,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you need to make a crafting table?",
-    "options": ["Stone", "Wood planks", "Iron", "Coal"],
+    "options": [
+      "Stone",
+      "Wood planks",
+      "Iron",
+      "Coal"
+    ],
     "answerIndex": 1
   },
   {
@@ -148,7 +238,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "How many wood planks does one log make?",
-    "options": ["2", "4", "6", "8"],
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
     "answerIndex": 1
   },
   {
@@ -156,7 +251,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the second strongest ore?",
-    "options": ["Iron", "Gold", "Diamond", "Netherite"],
+    "options": [
+      "Iron",
+      "Gold",
+      "Diamond",
+      "Netherite"
+    ],
     "answerIndex": 2
   },
   {
@@ -164,7 +264,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the strongest material?",
-    "options": ["Diamond", "Netherite", "Iron", "Gold"],
+    "options": [
+      "Diamond",
+      "Netherite",
+      "Iron",
+      "Gold"
+    ],
     "answerIndex": 1
   },
   {
@@ -172,7 +277,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What burns in a furnace?",
-    "options": ["Water", "Coal", "Stone", "Dirt"],
+    "options": [
+      "Water",
+      "Coal",
+      "Stone",
+      "Dirt"
+    ],
     "answerIndex": 1
   },
   {
@@ -180,7 +290,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens when you mine coal ore?",
-    "options": ["Get ore", "Get coal", "Get charcoal", "Nothing"],
+    "options": [
+      "Get ore",
+      "Get coal",
+      "Get charcoal",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -188,7 +303,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you get from smelting iron ore?",
-    "options": ["Iron ore", "Iron ingot", "Iron block", "Iron nugget"],
+    "options": [
+      "Iron ore",
+      "Iron ingot",
+      "Iron block",
+      "Iron nugget"
+    ],
     "answerIndex": 1
   },
   {
@@ -196,7 +316,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What block is made from 9 diamonds?",
-    "options": ["Diamond ore", "Diamond", "Diamond block", "Nothing"],
+    "options": [
+      "Diamond ore",
+      "Diamond",
+      "Diamond block",
+      "Nothing"
+    ],
     "answerIndex": 2
   },
   {
@@ -204,7 +329,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you need to go to the Nether?",
-    "options": ["Diamond", "Nether portal", "End portal", "Command"],
+    "options": [
+      "Diamond",
+      "Nether portal",
+      "End portal",
+      "Command"
+    ],
     "answerIndex": 1
   },
   {
@@ -212,7 +342,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What makes a Nether portal?",
-    "options": ["Stone", "Obsidian", "Netherrack", "Bedrock"],
+    "options": [
+      "Stone",
+      "Obsidian",
+      "Netherrack",
+      "Bedrock"
+    ],
     "answerIndex": 1
   },
   {
@@ -220,7 +355,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What lights a Nether portal?",
-    "options": ["Torch", "Flint and steel", "Lava", "Redstone"],
+    "options": [
+      "Torch",
+      "Flint and steel",
+      "Lava",
+      "Redstone"
+    ],
     "answerIndex": 1
   },
   {
@@ -228,23 +368,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What color is the Nether?",
-    "options": ["Green", "Red", "Blue", "Gray"],
+    "options": [
+      "Green",
+      "Red",
+      "Blue",
+      "Gray"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0030",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What mob shoots fireballs?",
-    "options": ["Creeper", "Ghast", "Blaze", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0031",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is a Ghast?",
-    "options": ["Flying white mob", "Zombie", "Creeper", "Skeleton"],
+    "options": [
+      "Flying white mob",
+      "Zombie",
+      "Creeper",
+      "Skeleton"
+    ],
     "answerIndex": 0
   },
   {
@@ -252,7 +394,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What dimension has the Ender Dragon?",
-    "options": ["Overworld", "Nether", "End", "Sky"],
+    "options": [
+      "Overworld",
+      "Nether",
+      "End",
+      "Sky"
+    ],
     "answerIndex": 2
   },
   {
@@ -260,7 +407,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the final boss?",
-    "options": ["Wither", "Ender Dragon", "Herobrine", "Giant"],
+    "options": [
+      "Wither",
+      "Ender Dragon",
+      "Herobrine",
+      "Giant"
+    ],
     "answerIndex": 1
   },
   {
@@ -268,7 +420,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What color is the End?",
-    "options": ["Red", "Black and purple", "White", "Green"],
+    "options": [
+      "Red",
+      "Black and purple",
+      "White",
+      "Green"
+    ],
     "answerIndex": 1
   },
   {
@@ -276,7 +433,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What block is everywhere in the End?",
-    "options": ["Stone", "End stone", "Obsidian", "Bedrock"],
+    "options": [
+      "Stone",
+      "End stone",
+      "Obsidian",
+      "Bedrock"
+    ],
     "answerIndex": 1
   },
   {
@@ -284,7 +446,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do beds do in the Nether or End?",
-    "options": ["Sleep", "Explode", "Nothing", "Save spawn"],
+    "options": [
+      "Sleep",
+      "Explode",
+      "Nothing",
+      "Save spawn"
+    ],
     "answerIndex": 1
   },
   {
@@ -292,7 +459,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What can you tame with bones?",
-    "options": ["Cat", "Wolf", "Horse", "Parrot"],
+    "options": [
+      "Cat",
+      "Wolf",
+      "Horse",
+      "Parrot"
+    ],
     "answerIndex": 1
   },
   {
@@ -300,7 +472,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What can you tame with fish?",
-    "options": ["Wolf", "Cat", "Dolphin", "Turtle"],
+    "options": [
+      "Wolf",
+      "Cat",
+      "Dolphin",
+      "Turtle"
+    ],
     "answerIndex": 1
   },
   {
@@ -308,23 +485,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you use to ride a horse?",
-    "options": ["Saddle", "Reins", "Rope", "Carrot"],
+    "options": [
+      "Saddle",
+      "Reins",
+      "Rope",
+      "Carrot"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_e_0040",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What do you use to control a pig?",
-    "options": ["Saddle", "Carrot on a stick", "Both", "Nothing"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_e_0041",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens at night?",
-    "options": ["Nothing", "Monsters spawn", "It gets cold", "It rains"],
+    "options": [
+      "Nothing",
+      "Monsters spawn",
+      "It gets cold",
+      "It rains"
+    ],
     "answerIndex": 1
   },
   {
@@ -332,7 +511,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do torches do?",
-    "options": ["Burn things", "Provide light", "Nothing special", "Smell good"],
+    "options": [
+      "Burn things",
+      "Provide light",
+      "Nothing special",
+      "Smell good"
+    ],
     "answerIndex": 1
   },
   {
@@ -340,7 +524,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What light level stops mobs from spawning?",
-    "options": ["Any light", "Light level 8+", "Torches only", "Full light"],
+    "options": [
+      "Any light",
+      "Light level 8+",
+      "Torches only",
+      "Full light"
+    ],
     "answerIndex": 1
   },
   {
@@ -348,7 +537,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you make with wood and coal?",
-    "options": ["Fire", "Torch", "Furnace", "Charcoal"],
+    "options": [
+      "Fire",
+      "Torch",
+      "Furnace",
+      "Charcoal"
+    ],
     "answerIndex": 1
   },
   {
@@ -356,7 +550,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What biome has lots of trees?",
-    "options": ["Desert", "Forest", "Ocean", "Plains"],
+    "options": [
+      "Desert",
+      "Forest",
+      "Ocean",
+      "Plains"
+    ],
     "answerIndex": 1
   },
   {
@@ -364,7 +563,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What biome has no trees?",
-    "options": ["Forest", "Jungle", "Desert", "Taiga"],
+    "options": [
+      "Forest",
+      "Jungle",
+      "Desert",
+      "Taiga"
+    ],
     "answerIndex": 2
   },
   {
@@ -372,23 +576,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What biome is all water?",
-    "options": ["River", "Ocean", "Swamp", "Beach"],
+    "options": [
+      "River",
+      "Ocean",
+      "Swamp",
+      "Beach"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0048",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What biome is cold and snowy?",
-    "options": ["Plains", "Tundra", "Ice plains", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0049",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What block can you sleep in?",
-    "options": ["Bed", "Chair", "Couch", "Hammock"],
+    "options": [
+      "Bed",
+      "Chair",
+      "Couch",
+      "Hammock"
+    ],
     "answerIndex": 0
   },
   {
@@ -396,7 +602,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you need to make a bed?",
-    "options": ["Wool and wood", "Feathers", "Leather", "Cotton"],
+    "options": [
+      "Wool and wood",
+      "Feathers",
+      "Leather",
+      "Cotton"
+    ],
     "answerIndex": 0
   },
   {
@@ -404,7 +615,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you swim in lava?",
-    "options": ["Yes safely", "Yes but you burn", "No, you die", "Only with armor"],
+    "options": [
+      "Yes safely",
+      "Yes but you burn",
+      "No, you die",
+      "Only with armor"
+    ],
     "answerIndex": 1
   },
   {
@@ -412,23 +628,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you make buckets from?",
-    "options": ["Wood", "Stone", "Iron", "Diamond"],
+    "options": [
+      "Wood",
+      "Stone",
+      "Iron",
+      "Diamond"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "minecraft_e_0053",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What can buckets hold?",
-    "options": ["Water", "Lava", "Milk", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0054",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens when water touches lava?",
-    "options": ["Explosion", "Makes obsidian or cobblestone", "Steam", "Nothing"],
+    "options": [
+      "Explosion",
+      "Makes obsidian or cobblestone",
+      "Steam",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -436,7 +654,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is TNT?",
-    "options": ["Block", "Explosive", "Trap", "Decoration"],
+    "options": [
+      "Block",
+      "Explosive",
+      "Trap",
+      "Decoration"
+    ],
     "answerIndex": 1
   },
   {
@@ -444,7 +667,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "How do you activate TNT?",
-    "options": ["Hit it", "Fire or redstone", "Break it", "Water"],
+    "options": [
+      "Hit it",
+      "Fire or redstone",
+      "Break it",
+      "Water"
+    ],
     "answerIndex": 1
   },
   {
@@ -452,23 +680,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is redstone?",
-    "options": ["Ore", "Wiring for circuits", "Decoration", "Fuel"],
+    "options": [
+      "Ore",
+      "Wiring for circuits",
+      "Decoration",
+      "Fuel"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0058",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What do you find in villages?",
-    "options": ["Villagers", "Houses", "Farms", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0059",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do villagers say?",
-    "options": ["English", "Hmmm sounds", "Nothing", "Gibberish"],
+    "options": [
+      "English",
+      "Hmmm sounds",
+      "Nothing",
+      "Gibberish"
+    ],
     "answerIndex": 1
   },
   {
@@ -476,7 +706,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you trade with villagers?",
-    "options": ["Yes", "No", "Sometimes", "Only adults"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only adults"
+    ],
     "answerIndex": 0
   },
   {
@@ -484,7 +719,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What currency do villagers use?",
-    "options": ["Diamonds", "Emeralds", "Gold", "Iron"],
+    "options": [
+      "Diamonds",
+      "Emeralds",
+      "Gold",
+      "Iron"
+    ],
     "answerIndex": 1
   },
   {
@@ -492,7 +732,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What attacks villages?",
-    "options": ["Zombies", "Pillagers", "Creepers", "Skeletons"],
+    "options": [
+      "Zombies",
+      "Pillagers",
+      "Creepers",
+      "Skeletons"
+    ],
     "answerIndex": 1
   },
   {
@@ -500,7 +745,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What protects villages?",
-    "options": ["Walls", "Iron Golems", "Guards", "Nothing"],
+    "options": [
+      "Walls",
+      "Iron Golems",
+      "Guards",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -508,7 +758,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What are Iron Golems made of?",
-    "options": ["Stone", "Iron blocks", "Metal", "Steel"],
+    "options": [
+      "Stone",
+      "Iron blocks",
+      "Metal",
+      "Steel"
+    ],
     "answerIndex": 1
   },
   {
@@ -516,23 +771,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the unbreakable block?",
-    "options": ["Obsidian", "Bedrock", "Diamond block", "Iron"],
+    "options": [
+      "Obsidian",
+      "Bedrock",
+      "Diamond block",
+      "Iron"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0066",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "Where is bedrock found?",
-    "options": ["Everywhere", "Bottom of world", "Nether ceiling", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0067",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do spiders climb?",
-    "options": ["Nothing", "Walls", "Trees", "Everything"],
+    "options": [
+      "Nothing",
+      "Walls",
+      "Trees",
+      "Everything"
+    ],
     "answerIndex": 1
   },
   {
@@ -540,7 +797,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "When are spiders neutral?",
-    "options": ["Never", "During day", "Always", "At night"],
+    "options": [
+      "Never",
+      "During day",
+      "Always",
+      "At night"
+    ],
     "answerIndex": 1
   },
   {
@@ -548,7 +810,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you make glass from?",
-    "options": ["Sand", "Stone", "Water", "Crystal"],
+    "options": [
+      "Sand",
+      "Stone",
+      "Water",
+      "Crystal"
+    ],
     "answerIndex": 0
   },
   {
@@ -556,7 +823,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens when a zombie bites a villager?",
-    "options": ["Villager dies", "Becomes zombie villager", "Nothing", "Villager runs"],
+    "options": [
+      "Villager dies",
+      "Becomes zombie villager",
+      "Nothing",
+      "Villager runs"
+    ],
     "answerIndex": 1
   },
   {
@@ -564,7 +836,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you cure zombie villagers?",
-    "options": ["No", "Yes", "Sometimes", "Only in creative"],
+    "options": [
+      "No",
+      "Yes",
+      "Sometimes",
+      "Only in creative"
+    ],
     "answerIndex": 1
   },
   {
@@ -572,31 +849,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you fish with?",
-    "options": ["Hands", "Fishing rod", "Net", "Spear"],
+    "options": [
+      "Hands",
+      "Fishing rod",
+      "Net",
+      "Spear"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0073",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What can you catch fishing?",
-    "options": ["Fish", "Treasure", "Junk", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_e_0074",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What do you make with stick and string?",
-    "options": ["Bow", "Fishing rod", "Both", "Net"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_e_0075",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you shoot with a bow?",
-    "options": ["Bullets", "Arrows", "Fire", "Nothing"],
+    "options": [
+      "Bullets",
+      "Arrows",
+      "Fire",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -604,7 +875,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Where do you find diamonds?",
-    "options": ["Surface", "Deep underground", "Nether", "End"],
+    "options": [
+      "Surface",
+      "Deep underground",
+      "Nether",
+      "End"
+    ],
     "answerIndex": 1
   },
   {
@@ -612,7 +888,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What level are diamonds most common?",
-    "options": ["Y=64", "Y=16 and below", "Y=0", "Any level"],
+    "options": [
+      "Y=64",
+      "Y=16 and below",
+      "Y=0",
+      "Any level"
+    ],
     "answerIndex": 1
   },
   {
@@ -620,7 +901,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you mine diamonds with a stone pickaxe?",
-    "options": ["Yes", "No, need iron or better", "Sometimes", "Only in creative"],
+    "options": [
+      "Yes",
+      "No, need iron or better",
+      "Sometimes",
+      "Only in creative"
+    ],
     "answerIndex": 1
   },
   {
@@ -628,7 +914,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do skeletons drop?",
-    "options": ["Rotten flesh", "Bones and arrows", "Swords", "Armor"],
+    "options": [
+      "Rotten flesh",
+      "Bones and arrows",
+      "Swords",
+      "Armor"
+    ],
     "answerIndex": 1
   },
   {
@@ -636,23 +927,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What are bones used for?",
-    "options": ["Weapons", "Bonemeal for farming", "Building", "Fuel"],
+    "options": [
+      "Weapons",
+      "Bonemeal for farming",
+      "Building",
+      "Fuel"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0081",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What makes crops grow faster?",
-    "options": ["Water", "Light", "Bonemeal", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0082",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is a slime?",
-    "options": ["Green bouncing mob", "Goo", "Monster", "Block"],
+    "options": [
+      "Green bouncing mob",
+      "Goo",
+      "Monster",
+      "Block"
+    ],
     "answerIndex": 0
   },
   {
@@ -660,7 +953,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do slimes drop?",
-    "options": ["Nothing", "Slimeballs", "Goo", "Jelly"],
+    "options": [
+      "Nothing",
+      "Slimeballs",
+      "Goo",
+      "Jelly"
+    ],
     "answerIndex": 1
   },
   {
@@ -668,7 +966,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What can you make with slimeballs?",
-    "options": ["Nothing", "Sticky pistons", "Food", "Armor"],
+    "options": [
+      "Nothing",
+      "Sticky pistons",
+      "Food",
+      "Armor"
+    ],
     "answerIndex": 1
   },
   {
@@ -676,7 +979,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you make armor from?",
-    "options": ["Wood", "Leather, iron, gold, diamond", "Stone", "Dirt"],
+    "options": [
+      "Wood",
+      "Leather, iron, gold, diamond",
+      "Stone",
+      "Dirt"
+    ],
     "answerIndex": 1
   },
   {
@@ -684,7 +992,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What pieces of armor are there?",
-    "options": ["2 pieces", "3 pieces", "4 pieces", "5 pieces"],
+    "options": [
+      "2 pieces",
+      "3 pieces",
+      "4 pieces",
+      "5 pieces"
+    ],
     "answerIndex": 2
   },
   {
@@ -692,7 +1005,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What are the armor pieces?",
-    "options": ["Helmet, chestplate, leggings, boots", "Hat and shirt", "Just chestplate", "Robe"],
+    "options": [
+      "Helmet, chestplate, leggings, boots",
+      "Hat and shirt",
+      "Just chestplate",
+      "Robe"
+    ],
     "answerIndex": 0
   },
   {
@@ -700,7 +1018,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What food restores the most hunger?",
-    "options": ["Bread", "Cooked steak", "Apple", "Cookie"],
+    "options": [
+      "Bread",
+      "Cooked steak",
+      "Apple",
+      "Cookie"
+    ],
     "answerIndex": 1
   },
   {
@@ -708,7 +1031,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens if your hunger is empty?",
-    "options": ["Nothing", "You starve and lose health", "Walk slower", "Can't jump"],
+    "options": [
+      "Nothing",
+      "You starve and lose health",
+      "Walk slower",
+      "Can't jump"
+    ],
     "answerIndex": 1
   },
   {
@@ -716,7 +1044,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you eat raw meat?",
-    "options": ["Yes", "No", "Only some", "Not safely"],
+    "options": [
+      "Yes",
+      "No",
+      "Only some",
+      "Not safely"
+    ],
     "answerIndex": 0
   },
   {
@@ -724,23 +1057,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Is cooked meat better than raw?",
-    "options": ["No", "Yes, restores more hunger", "Same", "Depends"],
+    "options": [
+      "No",
+      "Yes, restores more hunger",
+      "Same",
+      "Depends"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0092",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What do you cook meat in?",
-    "options": ["Crafting table", "Furnace", "Campfire", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0093",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What hides in the ground and attacks?",
-    "options": ["Zombie", "Silverfish", "Endermite", "Mite"],
+    "options": [
+      "Zombie",
+      "Silverfish",
+      "Endermite",
+      "Mite"
+    ],
     "answerIndex": 1
   },
   {
@@ -748,7 +1083,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What have three heads?",
-    "options": ["Ender Dragon", "Wither", "Ghast", "Boss mob"],
+    "options": [
+      "Ender Dragon",
+      "Wither",
+      "Ghast",
+      "Boss mob"
+    ],
     "answerIndex": 1
   },
   {
@@ -756,7 +1096,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Is the Wither a boss?",
-    "options": ["No", "Yes", "Mini-boss", "Not really"],
+    "options": [
+      "No",
+      "Yes",
+      "Mini-boss",
+      "Not really"
+    ],
     "answerIndex": 1
   },
   {
@@ -764,7 +1109,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "Can you summon the Wither?",
-    "options": ["No", "Yes", "Only creative", "Spawns naturally"],
+    "options": [
+      "No",
+      "Yes",
+      "Only creative",
+      "Spawns naturally"
+    ],
     "answerIndex": 1
   },
   {
@@ -772,7 +1122,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What can you ride in water?",
-    "options": ["Horse", "Boat", "Dolphin", "Turtle"],
+    "options": [
+      "Horse",
+      "Boat",
+      "Dolphin",
+      "Turtle"
+    ],
     "answerIndex": 1
   },
   {
@@ -780,7 +1135,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is the aquatic hostile mob?",
-    "options": ["Fish", "Drowned", "Dolphin", "Squid"],
+    "options": [
+      "Fish",
+      "Drowned",
+      "Dolphin",
+      "Squid"
+    ],
     "answerIndex": 1
   },
   {
@@ -788,7 +1148,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What is a Drowned?",
-    "options": ["Dead player", "Zombie underwater", "Fish", "Ghost"],
+    "options": [
+      "Dead player",
+      "Zombie underwater",
+      "Fish",
+      "Ghost"
+    ],
     "answerIndex": 1
   },
   {
@@ -796,7 +1161,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do parrots do?",
-    "options": ["Attack", "Dance to music", "Nothing", "Fly away"],
+    "options": [
+      "Attack",
+      "Dance to music",
+      "Nothing",
+      "Fly away"
+    ],
     "answerIndex": 1
   },
   {
@@ -804,7 +1174,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the X, Y, Z coordinate system?",
-    "options": ["Random", "Position in world", "Score", "Health"],
+    "options": [
+      "Random",
+      "Position in world",
+      "Score",
+      "Health"
+    ],
     "answerIndex": 1
   },
   {
@@ -812,15 +1187,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Y coordinate represent?",
-    "options": ["East-West", "Height", "North-South", "Distance"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0003",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the bedrock level?",
-    "options": ["Y=0", "Y=-64 (updated)", "Y=1", "Y=-1"],
+    "options": [
+      "East-West",
+      "Height",
+      "North-South",
+      "Distance"
+    ],
     "answerIndex": 1
   },
   {
@@ -828,7 +1200,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the height limit?",
-    "options": ["Y=128", "Y=256", "Y=320 (updated)", "Y=512"],
+    "options": [
+      "Y=128",
+      "Y=256",
+      "Y=320 (updated)",
+      "Y=512"
+    ],
     "answerIndex": 2
   },
   {
@@ -836,7 +1213,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the standard sea level?",
-    "options": ["Y=62", "Y=63", "Y=64", "Y=65"],
+    "options": [
+      "Y=62",
+      "Y=63",
+      "Y=64",
+      "Y=65"
+    ],
     "answerIndex": 2
   },
   {
@@ -844,7 +1226,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you make an enchantment table?",
-    "options": ["Diamonds", "Book, diamonds, obsidian", "Magic", "Can't craft it"],
+    "options": [
+      "Diamonds",
+      "Book, diamonds, obsidian",
+      "Magic",
+      "Can't craft it"
+    ],
     "answerIndex": 1
   },
   {
@@ -852,7 +1239,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you need to enchant?",
-    "options": ["Lapis lazuli", "Diamonds", "Gold", "Emeralds"],
+    "options": [
+      "Lapis lazuli",
+      "Diamonds",
+      "Gold",
+      "Emeralds"
+    ],
     "answerIndex": 0
   },
   {
@@ -860,7 +1252,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What increases enchantment levels?",
-    "options": ["Nothing", "Bookshelves around table", "Levels", "Experience"],
+    "options": [
+      "Nothing",
+      "Bookshelves around table",
+      "Levels",
+      "Experience"
+    ],
     "answerIndex": 1
   },
   {
@@ -868,7 +1265,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many bookshelves for max enchantment?",
-    "options": ["10", "15", "20", "30"],
+    "options": [
+      "10",
+      "15",
+      "20",
+      "30"
+    ],
     "answerIndex": 1
   },
   {
@@ -876,7 +1278,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the max enchantment level?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 1
   },
   {
@@ -884,7 +1291,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Fortune do?",
-    "options": ["More XP", "More drops from blocks", "Better loot", "Luck"],
+    "options": [
+      "More XP",
+      "More drops from blocks",
+      "Better loot",
+      "Luck"
+    ],
     "answerIndex": 1
   },
   {
@@ -892,7 +1304,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Silk Touch do?",
-    "options": ["Smooth blocks", "Mine block itself", "Soft mining", "Nothing special"],
+    "options": [
+      "Smooth blocks",
+      "Mine block itself",
+      "Soft mining",
+      "Nothing special"
+    ],
     "answerIndex": 1
   },
   {
@@ -900,7 +1317,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you have Fortune and Silk Touch together?",
-    "options": ["Yes", "No, mutually exclusive", "Sometimes", "In creative"],
+    "options": [
+      "Yes",
+      "No, mutually exclusive",
+      "Sometimes",
+      "In creative"
+    ],
     "answerIndex": 1
   },
   {
@@ -908,7 +1330,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Unbreaking do?",
-    "options": ["Unbreakable", "Lasts longer", "Repairs itself", "Never breaks"],
+    "options": [
+      "Unbreakable",
+      "Lasts longer",
+      "Repairs itself",
+      "Never breaks"
+    ],
     "answerIndex": 1
   },
   {
@@ -916,7 +1343,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Mending do?",
-    "options": ["Never breaks", "Repairs with XP", "Auto-repair", "Fixes durability"],
+    "options": [
+      "Never breaks",
+      "Repairs with XP",
+      "Auto-repair",
+      "Fixes durability"
+    ],
     "answerIndex": 1
   },
   {
@@ -924,7 +1356,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you get Mending from enchanting table?",
-    "options": ["Yes", "No, only from treasure", "Sometimes", "At high levels"],
+    "options": [
+      "Yes",
+      "No, only from treasure",
+      "Sometimes",
+      "At high levels"
+    ],
     "answerIndex": 1
   },
   {
@@ -932,7 +1369,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Sharpness do?",
-    "options": ["Makes sword sharp", "Increases damage", "Looks cool", "Cuts grass"],
+    "options": [
+      "Makes sword sharp",
+      "Increases damage",
+      "Looks cool",
+      "Cuts grass"
+    ],
     "answerIndex": 1
   },
   {
@@ -940,7 +1382,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Protection do?",
-    "options": ["Blocks attacks", "Reduces damage", "Immunity", "Shield"],
+    "options": [
+      "Blocks attacks",
+      "Reduces damage",
+      "Immunity",
+      "Shield"
+    ],
     "answerIndex": 1
   },
   {
@@ -948,7 +1395,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Efficiency do?",
-    "options": ["Uses less durability", "Mines faster", "Better drops", "More XP"],
+    "options": [
+      "Uses less durability",
+      "Mines faster",
+      "Better drops",
+      "More XP"
+    ],
     "answerIndex": 1
   },
   {
@@ -956,7 +1408,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Feather Falling do?",
-    "options": ["Fly", "Reduces fall damage", "Float", "Jump higher"],
+    "options": [
+      "Fly",
+      "Reduces fall damage",
+      "Float",
+      "Jump higher"
+    ],
     "answerIndex": 1
   },
   {
@@ -964,7 +1421,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Respiration do?",
-    "options": ["Swim faster", "Breathe underwater longer", "No drowning", "Water vision"],
+    "options": [
+      "Swim faster",
+      "Breathe underwater longer",
+      "No drowning",
+      "Water vision"
+    ],
     "answerIndex": 1
   },
   {
@@ -972,7 +1434,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Aqua Affinity do?",
-    "options": ["Swim faster", "Mine normally underwater", "Breathe water", "See underwater"],
+    "options": [
+      "Swim faster",
+      "Mine normally underwater",
+      "Breathe water",
+      "See underwater"
+    ],
     "answerIndex": 1
   },
   {
@@ -980,7 +1447,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Depth Strider do?",
-    "options": ["Swim faster", "Walk faster in water", "Dive deeper", "See better"],
+    "options": [
+      "Swim faster",
+      "Walk faster in water",
+      "Dive deeper",
+      "See better"
+    ],
     "answerIndex": 1
   },
   {
@@ -988,7 +1460,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Frost Walker do?",
-    "options": ["Walk on ice", "Freeze water under feet", "Cold resistance", "Ice powers"],
+    "options": [
+      "Walk on ice",
+      "Freeze water under feet",
+      "Cold resistance",
+      "Ice powers"
+    ],
     "answerIndex": 1
   },
   {
@@ -996,23 +1473,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you have Depth Strider and Frost Walker?",
-    "options": ["Yes", "No, mutually exclusive", "Sometimes", "Only one level"],
+    "options": [
+      "Yes",
+      "No, mutually exclusive",
+      "Sometimes",
+      "Only one level"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0026",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What does Flame do on a bow?",
-    "options": ["Fire damage", "Sets arrows on fire", "Burns enemies", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0027",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Infinity do?",
-    "options": ["Unlimited arrows", "No durability loss", "Forever enchant", "Max power"],
+    "options": [
+      "Unlimited arrows",
+      "No durability loss",
+      "Forever enchant",
+      "Max power"
+    ],
     "answerIndex": 0
   },
   {
@@ -1020,7 +1499,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you have Infinity and Mending together?",
-    "options": ["Yes", "No", "Sometimes", "In creative"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "In creative"
+    ],
     "answerIndex": 1
   },
   {
@@ -1028,7 +1512,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Power do on a bow?",
-    "options": ["More arrows", "Increases arrow damage", "Shoots farther", "Faster"],
+    "options": [
+      "More arrows",
+      "Increases arrow damage",
+      "Shoots farther",
+      "Faster"
+    ],
     "answerIndex": 1
   },
   {
@@ -1036,7 +1525,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Punch do on a bow?",
-    "options": ["More damage", "Knockback", "Penetration", "Multiple arrows"],
+    "options": [
+      "More damage",
+      "Knockback",
+      "Penetration",
+      "Multiple arrows"
+    ],
     "answerIndex": 1
   },
   {
@@ -1044,7 +1538,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Looting do?",
-    "options": ["Find treasure", "More mob drops", "Better loot", "XP boost"],
+    "options": [
+      "Find treasure",
+      "More mob drops",
+      "Better loot",
+      "XP boost"
+    ],
     "answerIndex": 1
   },
   {
@@ -1052,7 +1551,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Fire Aspect do?",
-    "options": ["Immune to fire", "Sets mobs on fire", "Fire damage", "Burns blocks"],
+    "options": [
+      "Immune to fire",
+      "Sets mobs on fire",
+      "Fire damage",
+      "Burns blocks"
+    ],
     "answerIndex": 1
   },
   {
@@ -1060,7 +1564,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Knockback do?",
-    "options": ["More damage", "Pushes enemies back", "Stun", "Knock down"],
+    "options": [
+      "More damage",
+      "Pushes enemies back",
+      "Stun",
+      "Knock down"
+    ],
     "answerIndex": 1
   },
   {
@@ -1068,7 +1577,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Thorns do?",
-    "options": ["Spiky armor", "Damages attackers", "Reflects damage", "Protection"],
+    "options": [
+      "Spiky armor",
+      "Damages attackers",
+      "Reflects damage",
+      "Protection"
+    ],
     "answerIndex": 1
   },
   {
@@ -1076,7 +1590,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What does Soul Speed do?",
-    "options": ["Run faster", "Walk faster on soul sand/soil", "Ghost speed", "Nothing"],
+    "options": [
+      "Run faster",
+      "Walk faster on soul sand/soil",
+      "Ghost speed",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1084,7 +1603,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Where do you find Netherite?",
-    "options": ["Overworld", "Nether", "End", "Everywhere"],
+    "options": [
+      "Overworld",
+      "Nether",
+      "End",
+      "Everywhere"
+    ],
     "answerIndex": 1
   },
   {
@@ -1092,23 +1616,39 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you mine for Netherite?",
-    "options": ["Netherite ore", "Ancient Debris", "Netherrack", "Soul sand"],
+    "options": [
+      "Netherite ore",
+      "Ancient Debris",
+      "Netherrack",
+      "Soul sand"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_m_0038",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "How do you make Netherite ingots?",
-    "options": ["Smelt debris", "Debris + gold", "Just find them", "Craft from scraps"],
-    "answerIndex": 1
+    "question": "What materials are combined to craft one netherite ingot?",
+    "options": [
+      "Four netherite scraps and four gold ingots",
+      "One ancient debris and one gold nugget",
+      "Four iron ingots and one diamond",
+      "Nine netherite scraps"
+    ],
+    "answerIndex": 0,
+    "explanation": "Smelting ancient debris produces netherite scrap, which is then combined with gold."
   },
   {
     "id": "minecraft_m_0039",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you make Netherite tools?",
-    "options": ["Craft from scratch", "Upgrade diamond tools", "Find them", "Smelt"],
+    "options": [
+      "Craft from scratch",
+      "Upgrade diamond tools",
+      "Find them",
+      "Smelt"
+    ],
     "answerIndex": 1
   },
   {
@@ -1116,7 +1656,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you use to upgrade to Netherite?",
-    "options": ["Crafting table", "Smithing table", "Anvil", "Furnace"],
+    "options": [
+      "Crafting table",
+      "Smithing table",
+      "Anvil",
+      "Furnace"
+    ],
     "answerIndex": 1
   },
   {
@@ -1124,31 +1669,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Does Netherite burn in lava?",
-    "options": ["Yes", "No", "Sometimes", "Only tools"],
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only tools"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0042",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What beacon power is speed?",
-    "options": ["Speed", "Haste", "Swiftness", "Both A and B are options"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_m_0043",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What do you need for a beacon?",
-    "options": ["Nether star", "Pyramid of minerals", "Both", "Glass and obsidian"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_m_0044",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you get a Nether Star?",
-    "options": ["Find it", "Kill the Wither", "Craft it", "Trade"],
+    "options": [
+      "Find it",
+      "Kill the Wither",
+      "Craft it",
+      "Trade"
+    ],
     "answerIndex": 1
   },
   {
@@ -1156,7 +1695,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you summon the Wither with?",
-    "options": ["Soul sand and wither skeleton skulls", "Magic", "Portal", "Ritual"],
+    "options": [
+      "Soul sand and wither skeleton skulls",
+      "Magic",
+      "Portal",
+      "Ritual"
+    ],
     "answerIndex": 0
   },
   {
@@ -1164,7 +1708,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Where do you find Wither Skeletons?",
-    "options": ["Overworld", "Nether fortresses", "End", "Anywhere"],
+    "options": [
+      "Overworld",
+      "Nether fortresses",
+      "End",
+      "Anywhere"
+    ],
     "answerIndex": 1
   },
   {
@@ -1172,23 +1721,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the Wither effect?",
-    "options": ["Poison", "Health drain", "Weakness", "Slowness"],
+    "options": [
+      "Poison",
+      "Health drain",
+      "Weakness",
+      "Slowness"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0048",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What structures spawn in the Nether?",
-    "options": ["Fortresses", "Bastions", "Both", "Villages"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_m_0049",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What mobs are in bastions?",
-    "options": ["Zombie Pigmen", "Piglins", "Wither Skeletons", "Blazes"],
+    "options": [
+      "Zombie Pigmen",
+      "Piglins",
+      "Wither Skeletons",
+      "Blazes"
+    ],
     "answerIndex": 1
   },
   {
@@ -1196,7 +1747,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do Piglins love?",
-    "options": ["Diamonds", "Gold", "Emeralds", "Netherite"],
+    "options": [
+      "Diamonds",
+      "Gold",
+      "Emeralds",
+      "Netherite"
+    ],
     "answerIndex": 1
   },
   {
@@ -1204,7 +1760,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens if you mine gold near Piglins?",
-    "options": ["Nothing", "They attack", "They help", "They run"],
+    "options": [
+      "Nothing",
+      "They attack",
+      "They help",
+      "They run"
+    ],
     "answerIndex": 1
   },
   {
@@ -1212,7 +1773,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What protects you from Piglins?",
-    "options": ["Diamond armor", "Gold armor", "Netherite", "Nothing"],
+    "options": [
+      "Diamond armor",
+      "Gold armor",
+      "Netherite",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1220,7 +1786,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you trade with Piglins?",
-    "options": ["No", "Yes, by giving gold", "Sometimes", "Only in peaceful"],
+    "options": [
+      "No",
+      "Yes, by giving gold",
+      "Sometimes",
+      "Only in peaceful"
+    ],
     "answerIndex": 1
   },
   {
@@ -1228,7 +1799,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is a Piglin Brute?",
-    "options": ["Bigger piglin", "Aggressive piglin with axe", "Boss piglin", "Golden piglin"],
+    "options": [
+      "Bigger piglin",
+      "Aggressive piglin with axe",
+      "Boss piglin",
+      "Golden piglin"
+    ],
     "answerIndex": 1
   },
   {
@@ -1236,7 +1812,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Do Piglin Brutes attack if you wear gold?",
-    "options": ["No", "Yes, always hostile", "Sometimes", "Only if provoked"],
+    "options": [
+      "No",
+      "Yes, always hostile",
+      "Sometimes",
+      "Only if provoked"
+    ],
     "answerIndex": 1
   },
   {
@@ -1244,7 +1825,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens to Piglins in Overworld?",
-    "options": ["Nothing", "Turn into Zombified Piglins", "Die", "Teleport back"],
+    "options": [
+      "Nothing",
+      "Turn into Zombified Piglins",
+      "Die",
+      "Teleport back"
+    ],
     "answerIndex": 1
   },
   {
@@ -1252,7 +1838,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What are Hoglins?",
-    "options": ["Pig-like hostile mobs", "Piglins", "Boars", "Nether pigs"],
+    "options": [
+      "Pig-like hostile mobs",
+      "Piglins",
+      "Boars",
+      "Nether pigs"
+    ],
     "answerIndex": 0
   },
   {
@@ -1260,7 +1851,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What scares Hoglins?",
-    "options": ["Fire", "Warped fungus", "Players", "Light"],
+    "options": [
+      "Fire",
+      "Warped fungus",
+      "Players",
+      "Light"
+    ],
     "answerIndex": 1
   },
   {
@@ -1268,7 +1864,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens to Hoglins in Overworld?",
-    "options": ["Nothing", "Turn into Zoglins", "Die", "Become passive"],
+    "options": [
+      "Nothing",
+      "Turn into Zoglins",
+      "Die",
+      "Become passive"
+    ],
     "answerIndex": 1
   },
   {
@@ -1276,7 +1877,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is a Strider?",
-    "options": ["Flying mob", "Walks on lava", "Nether spider", "Fire elemental"],
+    "options": [
+      "Flying mob",
+      "Walks on lava",
+      "Nether spider",
+      "Fire elemental"
+    ],
     "answerIndex": 1
   },
   {
@@ -1284,39 +1890,38 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you ride a Strider?",
-    "options": ["Saddle", "Saddle and warped fungus on stick", "Just hop on", "Can't ride"],
+    "options": [
+      "Saddle",
+      "Saddle and warped fungus on stick",
+      "Just hop on",
+      "Can't ride"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0062",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What do you find Eyes of Ender in?",
-    "options": ["Chests", "Strongholds", "Make them", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0063",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you make Eyes of Ender?",
-    "options": ["Find them", "Ender pearl + blaze powder", "Craft from enderman", "Magic"],
+    "options": [
+      "Find them",
+      "Ender pearl + blaze powder",
+      "Craft from enderman",
+      "Magic"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0064",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What do Eyes of Ender find?",
-    "options": ["End portal", "Strongholds", "Both", "Treasure"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_m_0065",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many Eyes of Ender for the portal?",
-    "options": ["9", "10", "12", "16"],
+    "options": [
+      "9",
+      "10",
+      "12",
+      "16"
+    ],
     "answerIndex": 2
   },
   {
@@ -1324,7 +1929,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Where is the End Portal?",
-    "options": ["Surface", "Stronghold", "Nether", "Sky"],
+    "options": [
+      "Surface",
+      "Stronghold",
+      "Nether",
+      "Sky"
+    ],
     "answerIndex": 1
   },
   {
@@ -1332,7 +1942,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What heals the Ender Dragon?",
-    "options": ["Nothing", "End crystals", "Endermen", "Magic"],
+    "options": [
+      "Nothing",
+      "End crystals",
+      "Endermen",
+      "Magic"
+    ],
     "answerIndex": 1
   },
   {
@@ -1340,23 +1955,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Where are End Crystals?",
-    "options": ["Ground", "Top of obsidian pillars", "Floating", "Dragon's nest"],
+    "options": [
+      "Ground",
+      "Top of obsidian pillars",
+      "Floating",
+      "Dragon's nest"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0069",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What drops when you kill the Dragon?",
-    "options": ["Egg", "Lots of XP", "Portal opens", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0070",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "Can you respawn the Dragon?",
-    "options": ["No", "Yes, with End Crystals", "Only once", "In creative"],
+    "options": [
+      "No",
+      "Yes, with End Crystals",
+      "Only once",
+      "In creative"
+    ],
     "answerIndex": 1
   },
   {
@@ -1364,15 +1981,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens when you kill the Dragon?",
-    "options": ["Game ends", "Credits roll, portal to surface", "Nothing", "New dimension"],
+    "options": [
+      "Game ends",
+      "Credits roll, portal to surface",
+      "Nothing",
+      "New dimension"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_m_0072",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "What rare item is in End Cities?",
-    "options": ["Dragon egg", "Elytra", "Nether star", "Beacon"],
+    "question": "What rare item is found in the treasure room of an End ship?",
+    "options": [
+      "Dragon egg",
+      "Elytra",
+      "Nether star",
+      "Beacon"
+    ],
     "answerIndex": 1
   },
   {
@@ -1380,7 +2007,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do Elytra do?",
-    "options": ["Armor", "Let you glide", "Fly", "Float"],
+    "options": [
+      "Armor",
+      "Let you glide",
+      "Fly",
+      "Float"
+    ],
     "answerIndex": 1
   },
   {
@@ -1388,7 +2020,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What powers Elytra flight?",
-    "options": ["Nothing", "Fireworks", "Just jumping", "Wind"],
+    "options": [
+      "Nothing",
+      "Fireworks",
+      "Just jumping",
+      "Wind"
+    ],
     "answerIndex": 1
   },
   {
@@ -1396,7 +2033,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What mob is in End Cities?",
-    "options": ["Endermen", "Shulkers", "End guards", "Dragon"],
+    "options": [
+      "Endermen",
+      "Shulkers",
+      "End guards",
+      "Dragon"
+    ],
     "answerIndex": 1
   },
   {
@@ -1404,7 +2046,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do Shulkers do?",
-    "options": ["Attack", "Shoot levitation projectiles", "Hide", "Teleport"],
+    "options": [
+      "Attack",
+      "Shoot levitation projectiles",
+      "Hide",
+      "Teleport"
+    ],
     "answerIndex": 1
   },
   {
@@ -1412,7 +2059,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do Shulkers drop?",
-    "options": ["Shells", "Shulker shells", "Boxes", "Nothing"],
+    "options": [
+      "Shells",
+      "Shulker shells",
+      "Boxes",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1420,23 +2072,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you make with Shulker shells?",
-    "options": ["Armor", "Shulker boxes", "Weapons", "Decoration"],
+    "options": [
+      "Armor",
+      "Shulker boxes",
+      "Weapons",
+      "Decoration"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0079",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is special about Shulker boxes?",
-    "options": ["Strong", "Keep items when broken", "Portable", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0080",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you make potions in?",
-    "options": ["Cauldron", "Brewing stand", "Furnace", "Crafting table"],
+    "options": [
+      "Cauldron",
+      "Brewing stand",
+      "Furnace",
+      "Crafting table"
+    ],
     "answerIndex": 1
   },
   {
@@ -1444,15 +2098,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What powers a brewing stand?",
-    "options": ["Coal", "Blaze powder", "Fire", "Redstone"],
+    "options": [
+      "Coal",
+      "Blaze powder",
+      "Fire",
+      "Redstone"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_m_0082",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "What is the base of all potions?",
-    "options": ["Water bottle", "Awkward potion", "Nether wart", "Glass bottle"],
+    "question": "What is the starting base for most effect potions in Minecraft?",
+    "options": [
+      "Water bottle",
+      "Awkward potion",
+      "Nether wart",
+      "Glass bottle"
+    ],
     "answerIndex": 1
   },
   {
@@ -1460,7 +2124,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes awkward potion?",
-    "options": ["Sugar", "Nether wart in water bottle", "Blaze powder", "Spider eye"],
+    "options": [
+      "Sugar",
+      "Nether wart in water bottle",
+      "Blaze powder",
+      "Spider eye"
+    ],
     "answerIndex": 1
   },
   {
@@ -1468,7 +2137,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a potion last longer?",
-    "options": ["Glowstone", "Redstone", "Sugar", "Gunpowder"],
+    "options": [
+      "Glowstone",
+      "Redstone",
+      "Sugar",
+      "Gunpowder"
+    ],
     "answerIndex": 1
   },
   {
@@ -1476,7 +2150,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a potion stronger?",
-    "options": ["Redstone", "Glowstone", "Blaze powder", "Dragon breath"],
+    "options": [
+      "Redstone",
+      "Glowstone",
+      "Blaze powder",
+      "Dragon breath"
+    ],
     "answerIndex": 1
   },
   {
@@ -1484,7 +2163,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a splash potion?",
-    "options": ["Water", "Gunpowder", "Dragon breath", "Fermented spider eye"],
+    "options": [
+      "Water",
+      "Gunpowder",
+      "Dragon breath",
+      "Fermented spider eye"
+    ],
     "answerIndex": 1
   },
   {
@@ -1492,7 +2176,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a lingering potion?",
-    "options": ["Gunpowder", "Dragon breath", "Redstone", "Glowstone"],
+    "options": [
+      "Gunpowder",
+      "Dragon breath",
+      "Redstone",
+      "Glowstone"
+    ],
     "answerIndex": 1
   },
   {
@@ -1500,7 +2189,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What ingredient makes healing potion?",
-    "options": ["Glistering melon", "Golden carrot", "Ghast tear", "Magma cream"],
+    "options": [
+      "Glistering melon",
+      "Golden carrot",
+      "Ghast tear",
+      "Magma cream"
+    ],
     "answerIndex": 0
   },
   {
@@ -1508,7 +2202,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a fire resistance potion?",
-    "options": ["Blaze powder", "Magma cream", "Lava", "Netherrack"],
+    "options": [
+      "Blaze powder",
+      "Magma cream",
+      "Lava",
+      "Netherrack"
+    ],
     "answerIndex": 1
   },
   {
@@ -1516,7 +2215,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a night vision potion?",
-    "options": ["Glowstone", "Golden carrot", "Ender eye", "Spider eye"],
+    "options": [
+      "Glowstone",
+      "Golden carrot",
+      "Ender eye",
+      "Spider eye"
+    ],
     "answerIndex": 1
   },
   {
@@ -1524,7 +2228,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes an invisibility potion?",
-    "options": ["Ender pearl", "Night vision + fermented spider eye", "Glass", "Phantom membrane"],
+    "options": [
+      "Ender pearl",
+      "Night vision + fermented spider eye",
+      "Glass",
+      "Phantom membrane"
+    ],
     "answerIndex": 1
   },
   {
@@ -1532,7 +2241,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a speed potion?",
-    "options": ["Feather", "Sugar", "Rabbit foot", "Leather"],
+    "options": [
+      "Feather",
+      "Sugar",
+      "Rabbit foot",
+      "Leather"
+    ],
     "answerIndex": 1
   },
   {
@@ -1540,7 +2254,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a jump boost potion?",
-    "options": ["Feather", "Rabbit foot", "Slime", "Phantom membrane"],
+    "options": [
+      "Feather",
+      "Rabbit foot",
+      "Slime",
+      "Phantom membrane"
+    ],
     "answerIndex": 1
   },
   {
@@ -1548,7 +2267,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a strength potion?",
-    "options": ["Diamond", "Blaze powder", "Iron", "Netherite"],
+    "options": [
+      "Diamond",
+      "Blaze powder",
+      "Iron",
+      "Netherite"
+    ],
     "answerIndex": 1
   },
   {
@@ -1556,7 +2280,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a regeneration potion?",
-    "options": ["Golden apple", "Ghast tear", "Glistering melon", "Heart"],
+    "options": [
+      "Golden apple",
+      "Ghast tear",
+      "Glistering melon",
+      "Heart"
+    ],
     "answerIndex": 1
   },
   {
@@ -1564,7 +2293,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a slow falling potion?",
-    "options": ["Feather", "Phantom membrane", "Elytra", "Cloud"],
+    "options": [
+      "Feather",
+      "Phantom membrane",
+      "Elytra",
+      "Cloud"
+    ],
     "answerIndex": 1
   },
   {
@@ -1572,7 +2306,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes a water breathing potion?",
-    "options": ["Fish", "Pufferfish", "Prismarine", "Kelp"],
+    "options": [
+      "Fish",
+      "Pufferfish",
+      "Prismarine",
+      "Kelp"
+    ],
     "answerIndex": 1
   },
   {
@@ -1580,7 +2319,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What flips a potion's effect?",
-    "options": ["Gunpowder", "Fermented spider eye", "Dragon breath", "Nothing"],
+    "options": [
+      "Gunpowder",
+      "Fermented spider eye",
+      "Dragon breath",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1588,7 +2332,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do Phantoms do?",
-    "options": ["Fly around", "Attack players who don't sleep", "Guard night", "Spawn naturally"],
+    "options": [
+      "Fly around",
+      "Attack players who don't sleep",
+      "Guard night",
+      "Spawn naturally"
+    ],
     "answerIndex": 1
   },
   {
@@ -1596,23 +2345,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How do you prevent Phantoms?",
-    "options": ["Fight them", "Sleep regularly", "Stay inside", "Use commands"],
+    "options": [
+      "Fight them",
+      "Sleep regularly",
+      "Stay inside",
+      "Use commands"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0001",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Who created Minecraft?",
-    "options": ["Notch", "Markus Persson", "Jeb", "Both A and B"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0002",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What company owns Minecraft now?",
-    "options": ["Mojang", "Microsoft", "Notch", "Independent"],
+    "options": [
+      "Mojang",
+      "Microsoft",
+      "Notch",
+      "Independent"
+    ],
     "answerIndex": 1
   },
   {
@@ -1620,7 +2371,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "When was Minecraft officially released?",
-    "options": ["2009", "2010", "2011", "2012"],
+    "options": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
     "answerIndex": 2
   },
   {
@@ -1628,7 +2384,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the internal name for experience?",
-    "options": ["XP", "EXP", "Score", "Points"],
+    "options": [
+      "XP",
+      "EXP",
+      "Score",
+      "Points"
+    ],
     "answerIndex": 0
   },
   {
@@ -1636,7 +2397,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the tick speed?",
-    "options": ["10/second", "20/second", "30/second", "Variable"],
+    "options": [
+      "10/second",
+      "20/second",
+      "30/second",
+      "Variable"
+    ],
     "answerIndex": 1
   },
   {
@@ -1644,7 +2410,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a chunk?",
-    "options": ["8x8 blocks", "16x16 blocks wide", "32x32", "64x64"],
+    "options": [
+      "8x8 blocks",
+      "16x16 blocks wide",
+      "32x32",
+      "64x64"
+    ],
     "answerIndex": 1
   },
   {
@@ -1652,7 +2423,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How high is a chunk?",
-    "options": ["256", "Full world height", "Variable", "128"],
+    "options": [
+      "256",
+      "Full world height",
+      "Variable",
+      "128"
+    ],
     "answerIndex": 1
   },
   {
@@ -1660,7 +2436,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the world border limit?",
-    "options": ["30 million blocks", "60 million blocks total", "Infinite", "100 million"],
+    "options": [
+      "30 million blocks",
+      "60 million blocks total",
+      "Infinite",
+      "100 million"
+    ],
     "answerIndex": 1
   },
   {
@@ -1668,7 +2449,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the Farlands?",
-    "options": ["Myth", "World generation bug in old versions", "Dimension", "Biome"],
+    "options": [
+      "Myth",
+      "World generation bug in old versions",
+      "Dimension",
+      "Biome"
+    ],
     "answerIndex": 1
   },
   {
@@ -1676,7 +2462,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "Do the Farlands exist in current versions?",
-    "options": ["Yes", "No, fixed", "Only Java", "Only Bedrock"],
+    "options": [
+      "Yes",
+      "No, fixed",
+      "Only Java",
+      "Only Bedrock"
+    ],
     "answerIndex": 1
   },
   {
@@ -1684,15 +2475,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the difference between Java and Bedrock?",
-    "options": ["Nothing", "Different engines and features", "Java is older", "Bedrock is beta"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0012",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Which version has better redstone?",
-    "options": ["Bedrock", "Java", "Same", "Neither"],
+    "options": [
+      "Nothing",
+      "Different engines and features",
+      "Java is older",
+      "Bedrock is beta"
+    ],
     "answerIndex": 1
   },
   {
@@ -1700,7 +2488,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is quasi-connectivity?",
-    "options": ["Java redstone quirk", "Bedrock feature", "Bug", "Intended mechanic"],
+    "options": [
+      "Java redstone quirk",
+      "Bedrock feature",
+      "Bug",
+      "Intended mechanic"
+    ],
     "answerIndex": 0
   },
   {
@@ -1708,31 +2501,25 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is BUD powering?",
-    "options": ["Battery", "Block Update Detector", "Bug", "Power source"],
+    "options": [
+      "Battery",
+      "Block Update Detector",
+      "Bug",
+      "Power source"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0015",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a comparator used for?",
-    "options": ["Compare signals", "Read containers", "Subtract signals", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0016",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a repeater used for?",
-    "options": ["Delay signal", "Extend signal", "Diode", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0017",
     "category": "minecraft",
     "difficulty": "hard",
-    "question": "What is the maximum repeater delay?",
-    "options": ["1 tick", "2 ticks", "4 ticks", "8 ticks"],
+    "question": "How many redstone ticks of delay can a repeater be set to at most?",
+    "options": [
+      "1 tick",
+      "2 ticks",
+      "4 ticks",
+      "8 ticks"
+    ],
     "answerIndex": 2
   },
   {
@@ -1740,31 +2527,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a hopper's transfer rate?",
-    "options": ["1 item/tick", "1 item per 8 ticks", "2 items/tick", "Variable"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0019",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the fastest way to transport items?",
-    "options": ["Hoppers", "Water streams with items", "Minecarts", "Depends on distance"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0020",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the spawn chunk radius?",
-    "options": ["1 chunk", "10 chunks", "Always loaded area around spawn", "23x23 chunks"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0021",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Do spawn chunks ever unload?",
-    "options": ["Yes", "No, always loaded", "Only on restart", "After time"],
+    "options": [
+      "1 item/tick",
+      "1 item per 8 ticks",
+      "2 items/tick",
+      "Variable"
+    ],
     "answerIndex": 1
   },
   {
@@ -1772,7 +2540,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the simulation distance?",
-    "options": ["Render distance", "How far game mechanics work", "View distance", "Chunk loading"],
+    "options": [
+      "Render distance",
+      "How far game mechanics work",
+      "View distance",
+      "Chunk loading"
+    ],
     "answerIndex": 1
   },
   {
@@ -1780,7 +2553,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is mob cramming?",
-    "options": ["Mobs stuck", "Entity limit in one block", "Mob farm", "Suffocation"],
+    "options": [
+      "Mobs stuck",
+      "Entity limit in one block",
+      "Mob farm",
+      "Suffocation"
+    ],
     "answerIndex": 1
   },
   {
@@ -1788,7 +2566,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the mob cramming limit?",
-    "options": ["10", "12", "24", "32"],
+    "options": [
+      "10",
+      "12",
+      "24",
+      "32"
+    ],
     "answerIndex": 2
   },
   {
@@ -1796,7 +2579,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the player's hitbox size?",
-    "options": ["1x1x1", "1x1x2", "0.6x0.6x1.8", "1x2x1"],
+    "options": [
+      "1x1x1",
+      "1x1x2",
+      "0.6x0.6x1.8",
+      "1x2x1"
+    ],
     "answerIndex": 2
   },
   {
@@ -1804,7 +2592,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "Can you crawl in Minecraft?",
-    "options": ["No", "Yes, in 1 block spaces", "Only in water", "Only with elytra"],
+    "options": [
+      "No",
+      "Yes, in 1 block spaces",
+      "Only in water",
+      "Only with elytra"
+    ],
     "answerIndex": 1
   },
   {
@@ -1812,23 +2605,25 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the sprint speed multiplier?",
-    "options": ["1.2x", "1.3x", "1.5x", "2x"],
+    "options": [
+      "1.2x",
+      "1.3x",
+      "1.5x",
+      "2x"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0028",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the fastest way to travel in Overworld?",
-    "options": ["Elytra", "Horse", "Boat on ice", "Minecart"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_h_0029",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is blue ice used for?",
-    "options": ["Decoration", "Fastest ice for boats", "Crafting", "Light source"],
+    "options": [
+      "Decoration",
+      "Fastest ice for boats",
+      "Crafting",
+      "Light source"
+    ],
     "answerIndex": 1
   },
   {
@@ -1836,7 +2631,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the Nether travel ratio?",
-    "options": ["1:4", "1:8", "1:16", "1:10"],
+    "options": [
+      "1:4",
+      "1:8",
+      "1:16",
+      "1:10"
+    ],
     "answerIndex": 1
   },
   {
@@ -1844,39 +2644,38 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How many Overworld blocks = 1 Nether block?",
-    "options": ["4", "8", "10", "16"],
+    "options": [
+      "4",
+      "8",
+      "10",
+      "16"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0032",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the best strategy for Nether travel?",
-    "options": ["Walk", "Fly", "Build paths", "Portal every 1000 blocks Nether"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0033",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is portal linking?",
-    "options": ["Connecting portals", "Portals link to nearest in other dimension", "Portal network", "Mechanic for travel"],
+    "options": [
+      "Connecting portals",
+      "Portals link to nearest in other dimension",
+      "Portal network",
+      "Mechanic for travel"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0034",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the portal search radius?",
-    "options": ["16 blocks", "128 blocks", "Depends on dimension", "256 blocks"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_h_0035",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a perimeter in Minecraft?",
-    "options": ["Border", "Cleared area for farms", "Chunk", "Spawn area"],
+    "options": [
+      "Border",
+      "Cleared area for farms",
+      "Chunk",
+      "Spawn area"
+    ],
     "answerIndex": 1
   },
   {
@@ -1884,7 +2683,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a slime chunk?",
-    "options": ["Chunk with slimes", "Specific chunks where slimes spawn", "Green chunk", "Swamp"],
+    "options": [
+      "Chunk with slimes",
+      "Specific chunks where slimes spawn",
+      "Green chunk",
+      "Swamp"
+    ],
     "answerIndex": 1
   },
   {
@@ -1892,7 +2696,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How do you find slime chunks?",
-    "options": ["Look around", "Seed-based calculation", "Random", "Check swamps"],
+    "options": [
+      "Look around",
+      "Seed-based calculation",
+      "Random",
+      "Check swamps"
+    ],
     "answerIndex": 1
   },
   {
@@ -1900,7 +2709,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the purpose of F3 screen?",
-    "options": ["Settings", "Debug information", "Map", "Inventory"],
+    "options": [
+      "Settings",
+      "Debug information",
+      "Map",
+      "Inventory"
+    ],
     "answerIndex": 1
   },
   {
@@ -1908,7 +2722,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What does F3+G show?",
-    "options": ["Grid", "Chunk borders", "Coordinates", "Hitboxes"],
+    "options": [
+      "Grid",
+      "Chunk borders",
+      "Coordinates",
+      "Hitboxes"
+    ],
     "answerIndex": 1
   },
   {
@@ -1916,7 +2735,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What does F3+N toggle?",
-    "options": ["Night vision", "Spectator/Creative", "Noclip", "Nothing"],
+    "options": [
+      "Night vision",
+      "Spectator/Creative",
+      "Noclip",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -1924,7 +2748,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a datapack?",
-    "options": ["Texture pack", "Custom content/functions", "Mod", "Resource pack"],
+    "options": [
+      "Texture pack",
+      "Custom content/functions",
+      "Mod",
+      "Resource pack"
+    ],
     "answerIndex": 1
   },
   {
@@ -1932,7 +2761,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is NBT data?",
-    "options": ["Texture format", "Named Binary Tag data format", "Network protocol", "Sound file"],
+    "options": [
+      "Texture format",
+      "Named Binary Tag data format",
+      "Network protocol",
+      "Sound file"
+    ],
     "answerIndex": 1
   },
   {
@@ -1940,7 +2774,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What file format is NBT?",
-    "options": ["Text", "Binary tree structure", "JSON", "XML"],
+    "options": [
+      "Text",
+      "Binary tree structure",
+      "JSON",
+      "XML"
+    ],
     "answerIndex": 1
   },
   {
@@ -1948,7 +2787,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is structure void used for?",
-    "options": ["Nothing", "Structure blocks - marks air", "Void", "Delete blocks"],
+    "options": [
+      "Nothing",
+      "Structure blocks - marks air",
+      "Void",
+      "Delete blocks"
+    ],
     "answerIndex": 1
   },
   {
@@ -1956,7 +2800,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the /execute command complexity?",
-    "options": ["Simple", "Can chain multiple conditions", "One action", "Basic"],
+    "options": [
+      "Simple",
+      "Can chain multiple conditions",
+      "One action",
+      "Basic"
+    ],
     "answerIndex": 1
   },
   {
@@ -1964,7 +2813,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is ray-tracing in Minecraft?",
-    "options": ["Lighting mod", "RTX graphics rendering", "Vision", "Path finding"],
+    "options": [
+      "Lighting mod",
+      "RTX graphics rendering",
+      "Vision",
+      "Path finding"
+    ],
     "answerIndex": 1
   },
   {
@@ -1972,7 +2826,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What version supports ray-tracing natively?",
-    "options": ["Java", "Bedrock with RTX", "Both", "Neither"],
+    "options": [
+      "Java",
+      "Bedrock with RTX",
+      "Both",
+      "Neither"
+    ],
     "answerIndex": 1
   },
   {
@@ -1980,7 +2839,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is OptiFine?",
-    "options": ["Mod", "Performance mod with shaders", "Texture pack", "Official"],
+    "options": [
+      "Mod",
+      "Performance mod with shaders",
+      "Texture pack",
+      "Official"
+    ],
     "answerIndex": 1
   },
   {
@@ -1988,7 +2852,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is Sodium?",
-    "options": ["Mod", "Performance mod alternative", "Chemical", "Server"],
+    "options": [
+      "Mod",
+      "Performance mod alternative",
+      "Chemical",
+      "Server"
+    ],
     "answerIndex": 1
   },
   {
@@ -1996,7 +2865,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is Fabric?",
-    "options": ["Block", "Mod loader", "Cloth", "Server software"],
+    "options": [
+      "Block",
+      "Mod loader",
+      "Cloth",
+      "Server software"
+    ],
     "answerIndex": 1
   },
   {
@@ -2004,15 +2878,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is Forge?",
-    "options": ["Furnace", "Mod loader/API", "Weapon", "Crafting"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0052",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Can Fabric and Forge mods work together?",
-    "options": ["Yes", "No, incompatible", "Sometimes", "With converter"],
+    "options": [
+      "Furnace",
+      "Mod loader/API",
+      "Weapon",
+      "Crafting"
+    ],
     "answerIndex": 1
   },
   {
@@ -2020,39 +2891,38 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a mob cap?",
-    "options": ["Hat", "Entity spawn limit", "Mob farm limit", "Cap on mobs"],
+    "options": [
+      "Hat",
+      "Entity spawn limit",
+      "Mob farm limit",
+      "Cap on mobs"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0054",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What affects mob spawning?",
-    "options": ["Light", "Biome", "Block type", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0055",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is pack spawning?",
-    "options": ["Wolves", "Mobs spawn in groups", "Farm method", "Village"],
+    "options": [
+      "Wolves",
+      "Mobs spawn in groups",
+      "Farm method",
+      "Village"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0056",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the hostile mob cap per player?",
-    "options": ["50", "70", "80", "Depends on version"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0057",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a mob switch?",
-    "options": ["Button", "Method to disable mob spawning", "Mob control", "Farm toggle"],
+    "options": [
+      "Button",
+      "Method to disable mob spawning",
+      "Mob control",
+      "Farm toggle"
+    ],
     "answerIndex": 1
   },
   {
@@ -2060,7 +2930,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the most efficient fuel?",
-    "options": ["Coal", "Lava bucket", "Blaze rod", "Kelp block"],
+    "options": [
+      "Coal",
+      "Lava bucket",
+      "Blaze rod",
+      "Kelp block"
+    ],
     "answerIndex": 1
   },
   {
@@ -2068,7 +2943,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How many items does one lava bucket smelt?",
-    "options": ["80", "100", "120", "64"],
+    "options": [
+      "80",
+      "100",
+      "120",
+      "64"
+    ],
     "answerIndex": 1
   },
   {
@@ -2076,15 +2956,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a zero-tick farm?",
-    "options": ["Fast farm", "Instant growth exploit", "AFK farm", "Auto farm"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0061",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Are zero-tick farms still working?",
-    "options": ["Yes", "No, patched", "Only Java", "Only Bedrock"],
+    "options": [
+      "Fast farm",
+      "Instant growth exploit",
+      "AFK farm",
+      "Auto farm"
+    ],
     "answerIndex": 1
   },
   {
@@ -2092,7 +2969,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is TNT duping?",
-    "options": ["Glitch", "Exploit to duplicate TNT", "Banned", "Feature"],
+    "options": [
+      "Glitch",
+      "Exploit to duplicate TNT",
+      "Banned",
+      "Feature"
+    ],
     "answerIndex": 1
   },
   {
@@ -2100,7 +2982,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "Is TNT duping intended?",
-    "options": ["Yes", "No, but kept as feature", "Ban worthy", "Fixed"],
+    "options": [
+      "Yes",
+      "No, but kept as feature",
+      "Ban worthy",
+      "Fixed"
+    ],
     "answerIndex": 1
   },
   {
@@ -2108,7 +2995,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is carpet duping?",
-    "options": ["Dupe carpets", "Item duplication exploit", "Decoration trick", "Farm method"],
+    "options": [
+      "Dupe carpets",
+      "Item duplication exploit",
+      "Decoration trick",
+      "Farm method"
+    ],
     "answerIndex": 1
   },
   {
@@ -2116,7 +3008,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a flying machine?",
-    "options": ["Aircraft", "Piston-based moving contraption", "Elytra", "Glitch"],
+    "options": [
+      "Aircraft",
+      "Piston-based moving contraption",
+      "Elytra",
+      "Glitch"
+    ],
     "answerIndex": 1
   },
   {
@@ -2124,7 +3021,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What powers a flying machine?",
-    "options": ["Redstone", "Slime + pistons + observers", "Motors", "Magic"],
+    "options": [
+      "Redstone",
+      "Slime + pistons + observers",
+      "Motors",
+      "Magic"
+    ],
     "answerIndex": 1
   },
   {
@@ -2132,7 +3034,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the piston push limit?",
-    "options": ["10 blocks", "12 blocks", "16 blocks", "Unlimited"],
+    "options": [
+      "10 blocks",
+      "12 blocks",
+      "16 blocks",
+      "Unlimited"
+    ],
     "answerIndex": 1
   },
   {
@@ -2140,111 +3047,51 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What blocks can't be pushed?",
-    "options": ["Obsidian", "Bedrock", "Many immovable blocks", "All can be pushed"],
+    "options": [
+      "Obsidian",
+      "Bedrock",
+      "Many immovable blocks",
+      "All can be pushed"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0069",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a double piston extender?",
-    "options": ["2 pistons", "Extends 2 blocks", "Redstone contraption", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0070",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is an input/output in redstone?",
-    "options": ["Wiring", "Signal source and destination", "Logic gates", "Circuits"],
+    "options": [
+      "Wiring",
+      "Signal source and destination",
+      "Logic gates",
+      "Circuits"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0071",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is an AND gate?",
-    "options": ["Logic gate", "Both inputs must be on", "Redstone circuit", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0072",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is an OR gate?",
-    "options": ["Logic gate", "Any input turns it on", "Simple circuit", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0073",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a NOT gate?",
-    "options": ["Inverter", "Flips signal", "Torch logic", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0074",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is an XOR gate?",
-    "options": ["Exclusive OR", "Only one input", "Complex gate", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0075",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a T flip-flop?",
-    "options": ["Toggle circuit", "Memory circuit", "Redstone device", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0076",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a dropper clock?",
-    "options": ["Timer", "Redstone clock using droppers", "Circuit", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0077",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the shortest possible delay?",
-    "options": ["1 tick", "1 redstone tick (2 game ticks)", "Instant", "4 ticks"],
-    "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0078",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a binary decoder?",
-    "options": ["Circuit", "Converts binary to decimal", "Redstone logic", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0079",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "Can you build a computer in Minecraft?",
-    "options": ["No", "Yes, with redstone", "Requires mods", "Only simple ones"],
+    "options": [
+      "No",
+      "Yes, with redstone",
+      "Requires mods",
+      "Only simple ones"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0080",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the largest redstone computer?",
-    "options": ["Calculator", "Working CPU", "Minecraft in Minecraft", "All exist"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0081",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is command block chaining?",
-    "options": ["Linking blocks", "Sequence of command blocks", "Circuit", "Programming"],
+    "options": [
+      "Linking blocks",
+      "Sequence of command blocks",
+      "Circuit",
+      "Programming"
+    ],
     "answerIndex": 1
   },
   {
@@ -2252,7 +3099,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What are the three command block types?",
-    "options": ["Red, blue, green", "Impulse, Chain, Repeat", "Normal, special, auto", "One type"],
+    "options": [
+      "Red, blue, green",
+      "Impulse, Chain, Repeat",
+      "Normal, special, auto",
+      "One type"
+    ],
     "answerIndex": 1
   },
   {
@@ -2260,31 +3112,25 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a spawn platform?",
-    "options": ["Obsidian platform in End", "Portal spawn", "Player spawn", "Mob spawner"],
+    "options": [
+      "Obsidian platform in End",
+      "Portal spawn",
+      "Player spawn",
+      "Mob spawner"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0084",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the void?",
-    "options": ["Empty space", "Below y=0 / above build limit", "Death zone", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0085",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "Can you survive the void?",
-    "options": ["No", "With creative/spectator", "With commands", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0086",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is block 36?",
-    "options": ["Nothing", "Piston extension (technical block)", "Hidden block", "Removed"],
+    "options": [
+      "Nothing",
+      "Piston extension (technical block)",
+      "Hidden block",
+      "Removed"
+    ],
     "answerIndex": 1
   },
   {
@@ -2292,87 +3138,64 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the update order?",
-    "options": ["Random", "Specific sequence blocks update", "North-East-South-West", "Varies"],
+    "options": [
+      "Random",
+      "Specific sequence blocks update",
+      "North-East-South-West",
+      "Varies"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0088",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is locational update order?",
-    "options": ["Position-based updates", "West-North-East-South-Up-Down", "Complex mechanic", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0089",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is a headless piston?",
-    "options": ["Broken piston", "Piston without head extension", "Bug", "Technical block"],
+    "options": [
+      "Broken piston",
+      "Piston without head extension",
+      "Bug",
+      "Technical block"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0090",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a player crafter?",
-    "options": ["Auto-crafter", "Player inventory crafting", "Dropper based crafter", "Mod"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0091",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a item sorter?",
-    "options": ["Storage system", "Hopper-based sorting", "Organization", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0092",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is overflow protection?",
-    "options": ["Water control", "Prevents item spillage", "Safety mechanism", "Sorter feature"],
+    "options": [
+      "Water control",
+      "Prevents item spillage",
+      "Safety mechanism",
+      "Sorter feature"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0093",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a chunk loader?",
-    "options": ["Loads chunks", "Keeps chunks active", "Portal-based or entity", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0094",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the most common chunk loader?",
-    "options": ["Nether portal", "Hopper", "Entity", "Command"],
+    "options": [
+      "Nether portal",
+      "Hopper",
+      "Entity",
+      "Command"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0095",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is entity cramming used for in farms?",
-    "options": ["Killing mobs", "Mob damage/killing method", "Efficiency", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0096",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is a trident killer?",
-    "options": ["Player weapon", "Automated mob killer", "Farm component", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0097",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What enchantment makes trident return?",
-    "options": ["Loyalty", "Return", "Boomerang", "Recall"],
+    "options": [
+      "Loyalty",
+      "Return",
+      "Boomerang",
+      "Recall"
+    ],
     "answerIndex": 0
   },
   {
@@ -2380,7 +3203,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is Riptide used for?",
-    "options": ["Damage", "Propulsion in water/rain", "Swimming", "Flying"],
+    "options": [
+      "Damage",
+      "Propulsion in water/rain",
+      "Swimming",
+      "Flying"
+    ],
     "answerIndex": 1
   },
   {
@@ -2388,23 +3216,25 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "Can you have Loyalty and Riptide together?",
-    "options": ["Yes", "No, mutually exclusive", "Sometimes", "Only in creative"],
+    "options": [
+      "Yes",
+      "No, mutually exclusive",
+      "Sometimes",
+      "Only in creative"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0100",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the seed?",
-    "options": ["Plant", "World generation number", "Random value", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_e_0101",
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What color is a Creeper?",
-    "options": ["Blue", "Green", "Red", "Brown"],
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Brown"
+    ],
     "answerIndex": 1
   },
   {
@@ -2412,7 +3242,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What animal gives you wool?",
-    "options": ["Cow", "Pig", "Sheep", "Chicken"],
+    "options": [
+      "Cow",
+      "Pig",
+      "Sheep",
+      "Chicken"
+    ],
     "answerIndex": 2
   },
   {
@@ -2420,7 +3255,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do you use to make torches?",
-    "options": ["Coal and sticks", "Wood and stone", "Iron and sticks", "Redstone and sticks"],
+    "options": [
+      "Coal and sticks",
+      "Wood and stone",
+      "Iron and sticks",
+      "Redstone and sticks"
+    ],
     "answerIndex": 0
   },
   {
@@ -2428,15 +3268,25 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What happens when you sleep in a bed?",
-    "options": ["Nothing", "Skip to day", "Heal health", "Gain XP"],
+    "options": [
+      "Nothing",
+      "Skip to day",
+      "Heal health",
+      "Gain XP"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_e_0105",
     "category": "minecraft",
     "difficulty": "easy",
-    "question": "What food do you get from chickens?",
-    "options": ["Beef", "Porkchop", "Eggs", "Mutton"],
+    "question": "What item do adult chickens periodically lay?",
+    "options": [
+      "Beef",
+      "Porkchop",
+      "Eggs",
+      "Mutton"
+    ],
     "answerIndex": 2
   },
   {
@@ -2444,7 +3294,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What blocks can you grow trees on?",
-    "options": ["Stone", "Sand", "Dirt or grass", "Gravel"],
+    "options": [
+      "Stone",
+      "Sand",
+      "Dirt or grass",
+      "Gravel"
+    ],
     "answerIndex": 2
   },
   {
@@ -2452,7 +3307,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What do pigs drop when killed?",
-    "options": ["Beef", "Porkchop", "Bacon", "Leather"],
+    "options": [
+      "Beef",
+      "Porkchop",
+      "Bacon",
+      "Leather"
+    ],
     "answerIndex": 1
   },
   {
@@ -2460,7 +3320,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What dimension is purple and dark?",
-    "options": ["Nether", "The End", "Overworld", "Sky dimension"],
+    "options": [
+      "Nether",
+      "The End",
+      "Overworld",
+      "Sky dimension"
+    ],
     "answerIndex": 1
   },
   {
@@ -2468,15 +3333,12 @@
     "category": "minecraft",
     "difficulty": "easy",
     "question": "What tool do you use to catch fish?",
-    "options": ["Net", "Fishing rod", "Bucket", "Sword"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_e_0110",
-    "category": "minecraft",
-    "difficulty": "easy",
-    "question": "What do you make glass from?",
-    "options": ["Stone", "Sand", "Water", "Ice"],
+    "options": [
+      "Net",
+      "Fishing rod",
+      "Bucket",
+      "Sword"
+    ],
     "answerIndex": 1
   },
   {
@@ -2484,7 +3346,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many planks do you get from one log?",
-    "options": ["2", "3", "4", "6"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
     "answerIndex": 2
   },
   {
@@ -2492,7 +3359,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What biome has purple grass?",
-    "options": ["Jungle", "Taiga", "Swamp", "Mushroom fields"],
+    "options": [
+      "Jungle",
+      "Taiga",
+      "Swamp",
+      "Mushroom fields"
+    ],
     "answerIndex": 3
   },
   {
@@ -2500,7 +3372,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you craft with blaze rods?",
-    "options": ["Ender pearls", "Blaze powder", "Fire charge", "TNT"],
+    "options": [
+      "Ender pearls",
+      "Blaze powder",
+      "Fire charge",
+      "TNT"
+    ],
     "answerIndex": 1
   },
   {
@@ -2508,7 +3385,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What villager trades emeralds for enchanted books?",
-    "options": ["Farmer", "Blacksmith", "Librarian", "Cleric"],
+    "options": [
+      "Farmer",
+      "Blacksmith",
+      "Librarian",
+      "Cleric"
+    ],
     "answerIndex": 2
   },
   {
@@ -2516,7 +3398,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many eyes of ender are needed to activate the End portal?",
-    "options": ["9", "10", "12", "16"],
+    "options": [
+      "9",
+      "10",
+      "12",
+      "16"
+    ],
     "answerIndex": 2
   },
   {
@@ -2524,31 +3411,39 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What block do you need to make a beacon work?",
-    "options": ["Diamond blocks", "Iron, gold, diamond, emerald, or netherite blocks", "Glass blocks", "Obsidian"],
+    "options": [
+      "Diamond blocks",
+      "Iron, gold, diamond, emerald, or netherite blocks",
+      "Glass blocks",
+      "Obsidian"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_m_0107",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "What enchantment prevents you from burning items when mining?",
-    "options": ["Fortune", "Silk Touch", "Fire Protection", "Flame"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0108",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the rarest ore in Minecraft?",
-    "options": ["Diamond", "Emerald", "Ancient Debris", "Lapis Lazuli"],
-    "answerIndex": 1
+    "question": "Which enchantment can make mined blocks drop themselves instead of their usual drops?",
+    "options": [
+      "Silk Touch",
+      "Fortune",
+      "Fire Protection",
+      "Mending"
+    ],
+    "answerIndex": 0,
+    "explanation": "Silk Touch allows suitable blocks, such as glass and ore, to be collected intact."
   },
   {
     "id": "minecraft_m_0109",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What mob drops an Ender Pearl?",
-    "options": ["Enderman", "Ender Dragon", "Shulker", "Phantom"],
+    "options": [
+      "Enderman",
+      "Ender Dragon",
+      "Shulker",
+      "Phantom"
+    ],
     "answerIndex": 0
   },
   {
@@ -2556,7 +3451,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you use to tame a horse?",
-    "options": ["Wheat", "Apple", "Saddle", "Keep trying to ride it"],
+    "options": [
+      "Wheat",
+      "Apple",
+      "Saddle",
+      "Keep trying to ride it"
+    ],
     "answerIndex": 3
   },
   {
@@ -2564,23 +3464,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the maximum enchantment level in survival?",
-    "options": ["20", "30", "40", "50"],
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0112",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What food gives the most hunger points?",
-    "options": ["Cooked beef", "Golden carrot", "Cooked porkchop", "Cake"],
-    "answerIndex": 0
   },
   {
     "id": "minecraft_m_0113",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens when you name a mob 'Dinnerbone'?",
-    "options": ["It grows bigger", "It turns upside down", "It becomes friendly", "Nothing special"],
+    "options": [
+      "It grows bigger",
+      "It turns upside down",
+      "It becomes friendly",
+      "Nothing special"
+    ],
     "answerIndex": 1
   },
   {
@@ -2588,7 +3490,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What blocks can Endermen NOT pick up?",
-    "options": ["Dirt", "Grass", "Obsidian", "Sand"],
+    "options": [
+      "Dirt",
+      "Grass",
+      "Obsidian",
+      "Sand"
+    ],
     "answerIndex": 2
   },
   {
@@ -2596,7 +3503,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you feed to breed pandas?",
-    "options": ["Bamboo", "Sugar cane", "Leaves", "Apples"],
+    "options": [
+      "Bamboo",
+      "Sugar cane",
+      "Leaves",
+      "Apples"
+    ],
     "answerIndex": 0
   },
   {
@@ -2604,7 +3516,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What potion effect does milk remove?",
-    "options": ["Only bad effects", "Only good effects", "All effects", "None"],
+    "options": [
+      "Only bad effects",
+      "Only good effects",
+      "All effects",
+      "None"
+    ],
     "answerIndex": 2
   },
   {
@@ -2612,7 +3529,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many blocks high can a player jump?",
-    "options": ["0.5 blocks", "1 block", "1.25 blocks", "2 blocks"],
+    "options": [
+      "0.5 blocks",
+      "1 block",
+      "1.25 blocks",
+      "2 blocks"
+    ],
     "answerIndex": 2
   },
   {
@@ -2620,7 +3542,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you need to craft a brewing stand?",
-    "options": ["3 iron ingots and 4 cobblestone", "1 blaze rod and 3 cobblestone", "3 gold ingots and 4 stone", "2 blaze rods and 3 stone"],
+    "options": [
+      "3 iron ingots and 4 cobblestone",
+      "1 blaze rod and 3 cobblestone",
+      "3 gold ingots and 4 stone",
+      "2 blaze rods and 3 stone"
+    ],
     "answerIndex": 1
   },
   {
@@ -2628,47 +3555,38 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the blast resistance of obsidian?",
-    "options": ["600", "1200", "1800", "2400"],
+    "options": [
+      "600",
+      "1200",
+      "1800",
+      "2400"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0120",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What mob is immune to lava?",
-    "options": ["Zombie Piglin", "Strider", "Blaze", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_m_0121",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What biome has the most villages?",
-    "options": ["Plains", "Desert", "Savanna", "They spawn equally"],
-    "answerIndex": 0
   },
   {
     "id": "minecraft_m_0122",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What block makes mobs spawn faster in dungeons?",
-    "options": ["Cobblestone", "Mossy cobblestone", "Spawner", "Stone bricks"],
+    "options": [
+      "Cobblestone",
+      "Mossy cobblestone",
+      "Spawner",
+      "Stone bricks"
+    ],
     "answerIndex": 2
-  },
-  {
-    "id": "minecraft_m_0123",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the Y-level where diamonds are most common?",
-    "options": ["Y=12", "Y=-59", "Y=16", "Y=0"],
-    "answerIndex": 1
   },
   {
     "id": "minecraft_m_0124",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you use to repair an iron golem?",
-    "options": ["Iron ingots", "Iron blocks", "Healing potion", "Golden apples"],
+    "options": [
+      "Iron ingots",
+      "Iron blocks",
+      "Healing potion",
+      "Golden apples"
+    ],
     "answerIndex": 0
   },
   {
@@ -2676,7 +3594,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What structure is found only in the Deep Dark biome?",
-    "options": ["Stronghold", "Ancient City", "Dungeon", "Mineshaft"],
+    "options": [
+      "Stronghold",
+      "Ancient City",
+      "Dungeon",
+      "Mineshaft"
+    ],
     "answerIndex": 1
   },
   {
@@ -2684,7 +3607,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What enchantment allows you to walk on lava?",
-    "options": ["Frost Walker", "Fire Protection", "None exists", "Lava Walker"],
+    "options": [
+      "Frost Walker",
+      "Fire Protection",
+      "None exists",
+      "Lava Walker"
+    ],
     "answerIndex": 2
   },
   {
@@ -2692,7 +3620,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the maximum stack size for Ender Pearls?",
-    "options": ["1", "16", "32", "64"],
+    "options": [
+      "1",
+      "16",
+      "32",
+      "64"
+    ],
     "answerIndex": 1
   },
   {
@@ -2700,7 +3633,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What block is needed to respawn in the Nether?",
-    "options": ["Bed", "Respawn anchor", "Campfire", "Ender chest"],
+    "options": [
+      "Bed",
+      "Respawn anchor",
+      "Campfire",
+      "Ender chest"
+    ],
     "answerIndex": 1
   },
   {
@@ -2708,39 +3646,52 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you feed wolves to heal them?",
-    "options": ["Bones", "Any meat", "Rotten flesh", "Bread"],
+    "options": [
+      "Bones",
+      "Any meat",
+      "Rotten flesh",
+      "Bread"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0130",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What mob drops prismarine shards?",
-    "options": ["Drowned", "Guardian", "Elder Guardian", "Both B and C"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0131",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How many uses does a diamond pickaxe have?",
-    "options": ["1024", "1561", "2031", "3000"],
+    "options": [
+      "1024",
+      "1561",
+      "2031",
+      "3000"
+    ],
     "answerIndex": 1
   },
   {
     "id": "minecraft_m_0132",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "What light level prevents hostile mobs from spawning?",
-    "options": ["7 or less", "8 or more", "1 or more", "15 only"],
-    "answerIndex": 1
+    "question": "At what block light level can most ordinary hostile mobs spawn in modern Minecraft?",
+    "options": [
+      "0",
+      "5",
+      "8",
+      "15"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most ordinary hostile mobs require complete block-light darkness; special spawn rules can differ."
   },
   {
     "id": "minecraft_m_0133",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What advancement do you get for visiting all biomes?",
-    "options": ["Adventuring Time", "Explorer", "World Traveler", "Biome Hopper"],
+    "options": [
+      "Adventuring Time",
+      "Explorer",
+      "World Traveler",
+      "Biome Hopper"
+    ],
     "answerIndex": 0
   },
   {
@@ -2748,7 +3699,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What material makes the fastest beacon?",
-    "options": ["Diamond", "Emerald", "Iron", "All are the same speed"],
+    "options": [
+      "Diamond",
+      "Emerald",
+      "Iron",
+      "All are the same speed"
+    ],
     "answerIndex": 3
   },
   {
@@ -2756,7 +3712,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What tool do you use to mine ice without breaking it?",
-    "options": ["Diamond pickaxe", "Silk Touch pickaxe", "Iron shovel", "Any tool works"],
+    "options": [
+      "Diamond pickaxe",
+      "Silk Touch pickaxe",
+      "Iron shovel",
+      "Any tool works"
+    ],
     "answerIndex": 1
   },
   {
@@ -2764,7 +3725,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the maximum level for the Respiration enchantment?",
-    "options": ["I", "II", "III", "IV"],
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
     "answerIndex": 2
   },
   {
@@ -2772,7 +3738,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What happens when lightning strikes a villager?",
-    "options": ["Dies", "Becomes witch", "Gains powers", "Nothing"],
+    "options": [
+      "Dies",
+      "Becomes witch",
+      "Gains powers",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -2780,31 +3751,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you combine with a Netherite upgrade template to upgrade diamond gear?",
-    "options": ["Netherite scrap", "Netherite ingot", "Ancient debris", "Diamond"],
+    "options": [
+      "Netherite scrap",
+      "Netherite ingot",
+      "Ancient debris",
+      "Diamond"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0139",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the spawn radius around the world spawn?",
-    "options": ["10 blocks", "20 blocks", "50 blocks", "Varies"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0140",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What block do you use to smelt items faster?",
-    "options": ["Furnace", "Blast furnace", "Smoker", "B for ores, C for food"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0141",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What mob can teleport and is found in the End?",
-    "options": ["Enderman", "Shulker", "Endermite", "Ender Dragon"],
+    "options": [
+      "Enderman",
+      "Shulker",
+      "Endermite",
+      "Ender Dragon"
+    ],
     "answerIndex": 0
   },
   {
@@ -2812,7 +3777,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the hardest naturally occurring block?",
-    "options": ["Bedrock", "Obsidian", "Ancient Debris", "End Stone"],
+    "options": [
+      "Bedrock",
+      "Obsidian",
+      "Ancient Debris",
+      "End Stone"
+    ],
     "answerIndex": 0
   },
   {
@@ -2820,7 +3790,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you feed to breed turtles?",
-    "options": ["Fish", "Seagrass", "Kelp", "Coral"],
+    "options": [
+      "Fish",
+      "Seagrass",
+      "Kelp",
+      "Coral"
+    ],
     "answerIndex": 1
   },
   {
@@ -2828,47 +3803,38 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the maximum number of bookshelves for enchanting?",
-    "options": ["10", "15", "20", "30"],
+    "options": [
+      "10",
+      "15",
+      "20",
+      "30"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0145",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What effect does a conduit give?",
-    "options": ["Water breathing", "Night vision", "Haste", "All of these"],
-    "answerIndex": 3
-  },
-  {
-    "id": "minecraft_m_0146",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What mob drops ink sacs?",
-    "options": ["Squid", "Glow squid", "Guardian", "Both A and B"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0147",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the durability of a shield?",
-    "options": ["250", "336", "500", "1000"],
+    "options": [
+      "250",
+      "336",
+      "500",
+      "1000"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0148",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What block do Piglins love?",
-    "options": ["Gold blocks", "Nether gold ore", "Both", "Neither"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_m_0149",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is suspicious stew made from?",
-    "options": ["Mushrooms and bowl", "Bowl, red mushroom, brown mushroom, and flower", "Beetroot and mushrooms", "Carrots and potatoes"],
+    "options": [
+      "Mushrooms and bowl",
+      "Bowl, red mushroom, brown mushroom, and flower",
+      "Beetroot and mushrooms",
+      "Carrots and potatoes"
+    ],
     "answerIndex": 1
   },
   {
@@ -2876,7 +3842,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "How long does it take for a baby villager to grow up?",
-    "options": ["10 minutes", "20 minutes", "30 minutes", "1 hour"],
+    "options": [
+      "10 minutes",
+      "20 minutes",
+      "30 minutes",
+      "1 hour"
+    ],
     "answerIndex": 1
   },
   {
@@ -2884,15 +3855,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What enchantment makes crossbows shoot further?",
-    "options": ["Power", "Punch", "None exists", "Piercing"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_m_0152",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the rarest structure in Minecraft?",
-    "options": ["Stronghold", "Woodland Mansion", "Modified Jungle Edge biome", "Ancient City"],
+    "options": [
+      "Power",
+      "Punch",
+      "None exists",
+      "Piercing"
+    ],
     "answerIndex": 2
   },
   {
@@ -2900,23 +3868,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you get when you cure a zombie villager?",
-    "options": ["A grateful villager with discounts", "A regular villager", "XP", "Nothing special"],
+    "options": [
+      "A grateful villager with discounts",
+      "A regular villager",
+      "XP",
+      "Nothing special"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_m_0154",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What is the maximum distance for a Nether portal to link?",
-    "options": ["128 blocks", "1024 blocks", "Infinite", "Depends on coordinates"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_m_0155",
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do cats scare away?",
-    "options": ["Zombies", "Creepers and Phantoms", "Skeletons", "Nothing"],
+    "options": [
+      "Zombies",
+      "Creepers and Phantoms",
+      "Skeletons",
+      "Nothing"
+    ],
     "answerIndex": 1
   },
   {
@@ -2924,7 +3894,12 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What is the maximum level for Looting?",
-    "options": ["II", "III", "IV", "V"],
+    "options": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
     "answerIndex": 1
   },
   {
@@ -2932,15 +3907,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What do you use to make a map bigger?",
-    "options": ["More paper", "Combine with paper in crafting table", "Combine with compass", "Use cartography table"],
+    "options": [
+      "More paper",
+      "Combine with paper in crafting table",
+      "Combine with compass",
+      "Use cartography table"
+    ],
     "answerIndex": 3
   },
   {
     "id": "minecraft_m_0158",
     "category": "minecraft",
     "difficulty": "medium",
-    "question": "What are the three components of a piston?",
-    "options": ["Wood, cobblestone, redstone", "Iron, wood, redstone", "Planks, cobblestone, iron ingot, redstone", "Stone, iron, redstone"],
+    "question": "Which materials are used to craft a piston?",
+    "options": [
+      "Wood, cobblestone, redstone",
+      "Iron, wood, redstone",
+      "Planks, cobblestone, iron ingot, redstone",
+      "Stone, iron, redstone"
+    ],
     "answerIndex": 2
   },
   {
@@ -2948,23 +3933,25 @@
     "category": "minecraft",
     "difficulty": "medium",
     "question": "What makes sculk sensors activate?",
-    "options": ["Light", "Vibrations", "Redstone", "Sound"],
+    "options": [
+      "Light",
+      "Vibrations",
+      "Redstone",
+      "Sound"
+    ],
     "answerIndex": 1
-  },
-  {
-    "id": "minecraft_m_0160",
-    "category": "minecraft",
-    "difficulty": "medium",
-    "question": "What food has a small chance to poison you?",
-    "options": ["Raw chicken", "Pufferfish", "Spider eye", "All of these"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0101",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the exact blast resistance of End Stone?",
-    "options": ["9", "12", "18", "45"],
+    "options": [
+      "9",
+      "12",
+      "18",
+      "45"
+    ],
     "answerIndex": 0
   },
   {
@@ -2972,23 +3959,26 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How many ancient debris do you need for a full set of Netherite armor?",
-    "options": ["16", "24", "32", "36"],
-    "answerIndex": 1
+    "options": [
+      "16",
+      "24",
+      "32",
+      "36"
+    ],
+    "answerIndex": 0,
+    "explanation": "Four armor pieces need four netherite ingots, each made with four scraps from four ancient debris."
   },
   {
     "id": "minecraft_h_0103",
     "category": "minecraft",
     "difficulty": "hard",
-    "question": "What is the tick speed of a normal repeater?",
-    "options": ["1-4 ticks", "2-8 ticks", "1-2 ticks", "2-4 ticks"],
-    "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0104",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact spawn rate of a chicken jockey?",
-    "options": ["0.25%", "0.5%", "1%", "5%"],
+    "question": "What is a redstone repeater's adjustable delay range, in redstone ticks?",
+    "options": [
+      "1-4 ticks",
+      "2-8 ticks",
+      "1-2 ticks",
+      "2-4 ticks"
+    ],
     "answerIndex": 0
   },
   {
@@ -2996,15 +3986,12 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How many total portal frames exist in a stronghold?",
-    "options": ["9", "10", "12", "Varies"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0106",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the maximum render distance in Bedrock Edition?",
-    "options": ["32 chunks", "64 chunks", "96 chunks", "128 chunks"],
+    "options": [
+      "9",
+      "10",
+      "12",
+      "Varies"
+    ],
     "answerIndex": 2
   },
   {
@@ -3012,103 +3999,38 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How much damage does a fully charged trident with Riptide III do in rain?",
-    "options": ["8", "9", "12", "Same as normal"],
+    "options": [
+      "8",
+      "9",
+      "12",
+      "Same as normal"
+    ],
     "answerIndex": 3
-  },
-  {
-    "id": "minecraft_h_0108",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact chance of getting a mending book from fishing?",
-    "options": ["0.8%", "1.9%", "2.5%", "5%"],
-    "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0109",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many blocks per second does a fully charged Riptide III trident move you in water?",
-    "options": ["20 blocks/sec", "33.5 blocks/sec", "40 blocks/sec", "50 blocks/sec"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0110",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact damage of a critical hit with a Sharpness V diamond sword?",
-    "options": ["13.5 hearts", "14.25 hearts", "15 hearts", "16.5 hearts"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0111",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many different villager workstations exist?",
-    "options": ["10", "13", "14", "15"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0112",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the block ID for command blocks in Java Edition?",
-    "options": ["minecraft:command_block", "command_block", "minecraft:commandblock", "minecraft:cmd_block"],
-    "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0113",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the maximum NBT level for items in survival?",
-    "options": ["255", "32767", "2147483647", "No limit"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0114",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many music discs exist in Minecraft?",
-    "options": ["12", "15", "16", "17"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_h_0115",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the exact hunger restoration of golden carrots?",
-    "options": ["3 hunger (6 points)", "4 hunger (8 points)", "5 hunger (10 points)", "6 hunger (12 points)"],
+    "options": [
+      "3 hunger (6 points)",
+      "4 hunger (8 points)",
+      "5 hunger (10 points)",
+      "6 hunger (12 points)"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0116",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many possible enchantment combinations exist for a diamond sword?",
-    "options": ["32", "64", "128", "256"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0117",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact spawn weight of diamond ore at Y=-59?",
-    "options": ["0", "1", "2", "Varies by seed"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0118",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many total advancement are in Java Edition?",
-    "options": ["80", "102", "122", "Varies by version"],
-    "answerIndex": 3
   },
   {
     "id": "minecraft_h_0119",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the range of a fully powered beacon with a 4-level pyramid?",
-    "options": ["50 blocks", "64 blocks", "100 blocks", "Infinite"],
+    "options": [
+      "50 blocks",
+      "64 blocks",
+      "100 blocks",
+      "Infinite"
+    ],
     "answerIndex": 0
   },
   {
@@ -3116,87 +4038,459 @@
     "category": "minecraft",
     "difficulty": "hard",
     "question": "How many emeralds does a full beacon pyramid cost if made entirely of emerald blocks?",
-    "options": ["1476", "1500", "1584", "1620"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0121",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the internal name for the Wither's charging attack?",
-    "options": ["wither_charge", "skull_dangerous", "wither_attack", "blue_skull"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0122",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many total different banner patterns exist?",
-    "options": ["16", "20", "38", "42"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0123",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact mining speed multiplier of Efficiency V?",
-    "options": ["5x", "26x", "30x", "32x"],
-    "answerIndex": 1
-  },
-  {
-    "id": "minecraft_h_0124",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many different wood types can be used to craft boats?",
-    "options": ["6", "8", "9", "10"],
-    "answerIndex": 2
+    "options": [
+      "1476",
+      "1500",
+      "1584",
+      "1620"
+    ],
+    "answerIndex": 0,
+    "explanation": "A full four-layer pyramid contains 164 blocks, requiring 164 × 9 = 1,476 emeralds."
   },
   {
     "id": "minecraft_h_0125",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the maximum XP level cost for anvil repairs before 'Too Expensive'?",
-    "options": ["39", "40", "63", "64"],
+    "options": [
+      "39",
+      "40",
+      "63",
+      "64"
+    ],
     "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0126",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many distinct cave biomes exist in 1.18+?",
-    "options": ["3", "4", "5", "6"],
-    "answerIndex": 2
-  },
-  {
-    "id": "minecraft_h_0127",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "What is the exact probability of a skeleton spawning with armor?",
-    "options": ["8.5%", "15%", "19%", "25%"],
-    "answerIndex": 0
-  },
-  {
-    "id": "minecraft_h_0128",
-    "category": "minecraft",
-    "difficulty": "hard",
-    "question": "How many unique item ids existed in Java Edition 1.12?",
-    "options": ["256", "400", "758", "1000+"],
-    "answerIndex": 2
   },
   {
     "id": "minecraft_h_0129",
     "category": "minecraft",
     "difficulty": "hard",
     "question": "What is the world border size limit?",
-    "options": ["29,999,984 blocks", "30,000,000 blocks", "59,999,968 blocks", "Infinite"],
+    "options": [
+      "29,999,984 blocks",
+      "30,000,000 blocks",
+      "59,999,968 blocks",
+      "Infinite"
+    ],
     "answerIndex": 2
   },
   {
-    "id": "minecraft_h_0130",
+    "id": "minecraft_curated_0001",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft tool gently uncovers items in suspicious sand?",
+    "options": [
+      "Hoe",
+      "Shears",
+      "Fishing rod",
+      "Brush"
+    ],
+    "answerIndex": 3,
+    "explanation": "A brush uncovers archaeology loot without breaking the suspicious block."
+  },
+  {
+    "id": "minecraft_curated_0002",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft animal can carry two riders at the same time?",
+    "options": [
+      "Horse",
+      "Wolf",
+      "Camel",
+      "Pig"
+    ],
+    "answerIndex": 2,
+    "explanation": "A saddled camel has room for two players."
+  },
+  {
+    "id": "minecraft_curated_0003",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft mob can sniff up ancient plant seeds?",
+    "options": [
+      "Snow golem",
+      "Sniffer",
+      "Allay",
+      "Axolotl"
+    ],
+    "answerIndex": 1,
+    "explanation": "Adult sniffers search the ground for torchflower seeds and pitcher pods."
+  },
+  {
+    "id": "minecraft_curated_0004",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "What color are the leaves of Minecraft's cherry trees?",
+    "options": [
+      "Pink",
+      "Blue",
+      "Black",
+      "Orange"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cherry groves contain trees with distinctive pink leaves."
+  },
+  {
+    "id": "minecraft_curated_0005",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft mob curls into a ball when it feels threatened?",
+    "options": [
+      "Panda",
+      "Camel",
+      "Rabbit",
+      "Armadillo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Armadillos roll up defensively when they detect certain threats."
+  },
+  {
+    "id": "minecraft_curated_0006",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft block lets you display a written book on a stand?",
+    "options": [
+      "Composter",
+      "Stonecutter",
+      "Lectern",
+      "Loom"
+    ],
+    "answerIndex": 2,
+    "explanation": "A lectern holds a book that players can read."
+  },
+  {
+    "id": "minecraft_curated_0007",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft mob brings back items similar to one you give it?",
+    "options": [
+      "Endermite",
+      "Allay",
+      "Vex",
+      "Silverfish"
+    ],
+    "answerIndex": 1,
+    "explanation": "An allay searches nearby for matching dropped items."
+  },
+  {
+    "id": "minecraft_curated_0008",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft item can you use to look at distant objects more closely?",
+    "options": [
+      "Spyglass",
+      "Compass",
+      "Clock",
+      "Lead"
+    ],
+    "answerIndex": 0,
+    "explanation": "A spyglass zooms the player's view."
+  },
+  {
+    "id": "minecraft_curated_0009",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "Which Minecraft plant can be grown into scaffolding materials?",
+    "options": [
+      "Kelp",
+      "Cactus",
+      "Sugar cane",
+      "Bamboo"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bamboo and string are used to craft scaffolding."
+  },
+  {
+    "id": "minecraft_curated_0010",
+    "category": "minecraft",
+    "difficulty": "easy",
+    "question": "What happens to exposed copper blocks in Minecraft over time?",
+    "options": [
+      "They melt into lava",
+      "They become wool",
+      "They turn green through oxidation",
+      "They turn into diamond"
+    ],
+    "answerIndex": 2,
+    "explanation": "Copper passes through oxidation stages unless protected with wax."
+  },
+  {
+    "id": "minecraft_curated_0011",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which item prevents a Minecraft copper block from oxidizing further?",
+    "options": [
+      "Glow ink sac",
+      "Honeycomb",
+      "Sugar",
+      "Slimeball"
+    ],
+    "answerIndex": 1,
+    "explanation": "Applying honeycomb waxes the copper and preserves its oxidation stage."
+  },
+  {
+    "id": "minecraft_curated_0012",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which tool removes wax from a Minecraft copper block?",
+    "options": [
+      "Axe",
+      "Pickaxe",
+      "Shovel",
+      "Hoe"
+    ],
+    "answerIndex": 0,
+    "explanation": "Using an axe can scrape wax off copper."
+  },
+  {
+    "id": "minecraft_curated_0013",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "What do you combine with copper ingots to craft a spyglass?",
+    "options": [
+      "Prismarine shard",
+      "Quartz",
+      "Flint",
+      "Amethyst shard"
+    ],
+    "answerIndex": 3,
+    "explanation": "A spyglass uses two copper ingots and one amethyst shard."
+  },
+  {
+    "id": "minecraft_curated_0014",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which Minecraft material is used to craft wolf armor?",
+    "options": [
+      "Turtle scutes",
+      "Phantom membranes",
+      "Armadillo scutes",
+      "Rabbit hide"
+    ],
+    "answerIndex": 2,
+    "explanation": "Armadillo scutes are the crafting ingredient for wolf armor."
+  },
+  {
+    "id": "minecraft_curated_0015",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "What makes a Minecraft sniffer egg hatch faster?",
+    "options": [
+      "Putting it inside a chest",
+      "Placing it on a moss block",
+      "Placing it on obsidian",
+      "Throwing it into lava"
+    ],
+    "answerIndex": 1,
+    "explanation": "A sniffer egg hatches more quickly when resting on moss."
+  },
+  {
+    "id": "minecraft_curated_0016",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "What can Minecraft pottery sherds decorate?",
+    "options": [
+      "The sides of a decorated pot",
+      "The pages of a book",
+      "The faces of a clock",
+      "The wings of an elytra"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pottery sherds add patterns to the sides of a decorated pot."
+  },
+  {
+    "id": "minecraft_curated_0017",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which Minecraft block detects nearby vibrations?",
+    "options": [
+      "Target block",
+      "Daylight detector",
+      "Note block",
+      "Sculk sensor"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sculk sensors respond to vibrations such as footsteps and other events."
+  },
+  {
+    "id": "minecraft_curated_0018",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "What material can block vibrations from reaching a sculk sensor?",
+    "options": [
+      "Stone",
+      "Copper",
+      "Wool",
+      "Glass"
+    ],
+    "answerIndex": 2,
+    "explanation": "Wool can prevent vibrations from traveling to sculk sensors."
+  },
+  {
+    "id": "minecraft_curated_0019",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which Minecraft mob is blind and reacts to sound and smell?",
+    "options": [
+      "Ravager",
+      "Warden",
+      "Wither",
+      "Ghast"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Warden locates nearby creatures without using sight."
+  },
+  {
+    "id": "minecraft_curated_0020",
+    "category": "minecraft",
+    "difficulty": "medium",
+    "question": "Which Minecraft item lets a player change the appearance of armor using a smithing table?",
+    "options": [
+      "Armor trim smithing template",
+      "Banner pattern",
+      "Enchanted book",
+      "Pottery sherd"
+    ],
+    "answerIndex": 0,
+    "explanation": "Armor trim templates add decorative patterns without increasing protection."
+  },
+  {
+    "id": "minecraft_curated_0021",
     "category": "minecraft",
     "difficulty": "hard",
-    "question": "How many total status effects exist in Minecraft?",
-    "options": ["27", "30", "33", "Varies by version"],
-    "answerIndex": 3
+    "question": "Which Minecraft structure introduced in the Tricky Trials update contains trial spawners?",
+    "options": [
+      "Woodland mansion",
+      "Ocean monument",
+      "Desert well",
+      "Trial chamber"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trial chambers are underground structures with combat challenges and rewards."
+  },
+  {
+    "id": "minecraft_curated_0022",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which hostile Minecraft mob fires wind charges in trial chambers?",
+    "options": [
+      "Bogged",
+      "Stray",
+      "Breeze",
+      "Blaze"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Breeze uses wind-based attacks and jumps around the chamber."
+  },
+  {
+    "id": "minecraft_curated_0023",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which two items craft a Minecraft mace?",
+    "options": [
+      "Diamond and end rod",
+      "Heavy core and breeze rod",
+      "Nether star and blaze rod",
+      "Iron block and stick"
+    ],
+    "answerIndex": 1,
+    "explanation": "The mace recipe combines a heavy core with a breeze rod."
+  },
+  {
+    "id": "minecraft_curated_0024",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which Minecraft enchantment increases a mace's smash damage per block fallen?",
+    "options": [
+      "Density",
+      "Loyalty",
+      "Channeling",
+      "Impaling"
+    ],
+    "answerIndex": 0,
+    "explanation": "Density strengthens the mace's falling smash attack."
+  },
+  {
+    "id": "minecraft_curated_0025",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which type of skeleton added in Tricky Trials shoots poisonous arrows?",
+    "options": [
+      "Stray",
+      "Wither skeleton",
+      "Skeleton horse",
+      "Bogged"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bogged are moss-covered skeletons that fire poison arrows."
+  },
+  {
+    "id": "minecraft_curated_0026",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which Minecraft block automatically crafts items when triggered by redstone?",
+    "options": [
+      "Barrel",
+      "Grindstone",
+      "Crafter",
+      "Fletching table"
+    ],
+    "answerIndex": 2,
+    "explanation": "A crafter uses a configured recipe and a redstone pulse to create an item."
+  },
+  {
+    "id": "minecraft_curated_0027",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "What does a trial key open in Minecraft trial chambers?",
+    "options": [
+      "A shulker box",
+      "A vault",
+      "An End portal",
+      "An iron door"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vaults exchange trial keys for rewards and track which players have used them."
+  },
+  {
+    "id": "minecraft_curated_0028",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "How does a Minecraft chiseled bookshelf differ from an ordinary bookshelf?",
+    "options": [
+      "It can store individual books",
+      "It always gives double enchanting power",
+      "It generates emeralds",
+      "It can only hold maps"
+    ],
+    "answerIndex": 0,
+    "explanation": "A chiseled bookshelf has six slots for books and can interact with redstone."
+  },
+  {
+    "id": "minecraft_curated_0029",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "Which Minecraft tree grows from a propagule rather than a sapling item?",
+    "options": [
+      "Oak",
+      "Spruce",
+      "Birch",
+      "Mangrove"
+    ],
+    "answerIndex": 3,
+    "explanation": "Mangrove propagules can grow into mangrove trees, including when planted underwater."
+  },
+  {
+    "id": "minecraft_curated_0030",
+    "category": "minecraft",
+    "difficulty": "hard",
+    "question": "What ingredient breeds Minecraft sniffers?",
+    "options": [
+      "Beetroot seeds",
+      "Sweet berries",
+      "Torchflower seeds",
+      "Wheat"
+    ],
+    "answerIndex": 2,
+    "explanation": "Torchflower seeds can feed and breed sniffers."
   }
 ]

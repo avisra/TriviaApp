@@ -2,10 +2,10 @@
   "name": "Trivia Time - Kid-Friendly Quiz Game",
   "short_name": "Trivia Time",
   "description": "A fun, kid-friendly multiplayer trivia game",
-  "theme_color": "#667eea",
-  "background_color": "#ffffff",
+  "theme_color": "#6554c0",
+  "background_color": "#f6f5fb",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "start_url": "/",
   "scope": "/",
   "icons": [
